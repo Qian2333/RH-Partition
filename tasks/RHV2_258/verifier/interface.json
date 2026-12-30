@@ -1,0 +1,62 @@
+{
+  "modules": [
+    "Lib.Adelic.Unitary.WeakApproximation"
+  ],
+  "upstream": [
+    "Lib.Adelic.Adeles.AdditiveCharacter",
+    "Lib.Adelic.Adeles.Basic",
+    "Lib.Adelic.Adeles.IdeleModulus",
+    "Lib.Adelic.Adeles.StrongApproximation",
+    "Lib.Adelic.Hecke.Basic",
+    "Lib.Adelic.QuotientMeasure.Basic",
+    "Lib.Adelic.Unitary.ComponentsAndBlockSums",
+    "Lib.Adelic.Unitary.Defs",
+    "Lib.Adelic.Unitary.GramMatrix",
+    "Lib.Adelic.Witt.WittTheorem",
+    "Lib.Base",
+    "Lib.ClassField.GaloisCohomology.ContinuousCocycles",
+    "Lib.ClassField.Places.GaloisDefs",
+    "Lib.ClassField.Places.Ideles",
+    "Lib.GaloisRep.BaseChange.Defs",
+    "Lib.GaloisRep.Hilbert90.TameActions",
+    "Lib.GaloisRep.Hilbert90.UnitaryGroups",
+    "Lib.General.Analysis.FourierTransforms",
+    "Lib.General.Groups.BesselGroups",
+    "Lib.General.Groups.CongruenceSubgroups",
+    "Lib.General.Groups.ProfiniteCharacters",
+    "Lib.General.LinearAlgebra.HermiteForm",
+    "Lib.General.LinearAlgebra.IntegralLattices",
+    "Lib.General.LinearAlgebra.MatrixPolynomials",
+    "Lib.General.LinearAlgebra.PartnerAlgebra",
+    "Lib.General.Measure.HaarModulus",
+    "Lib.General.Measure.IdempotentKernel",
+    "Lib.General.NumberTheory.EmbeddingsAndDifferent",
+    "Lib.General.Topology",
+    "Lib.Speed",
+    "Lib.Weil.DualPair.Kronecker"
+  ],
+  "required": {
+    "Lib.Adelic.Unitary.WeakApproximation": [
+      "New.G.continuous_iff",
+      "New.G.ext_adeleMatrix",
+      "New.G.isClosedEmbedding_adeleMatrix",
+      "New.G.tendsto_componentOn",
+      "New.Space.cayleyMap",
+      "New.Space.conjTranspose_formSkewPart_mul",
+      "New.Space.eventually_tendsto_cayleyMap",
+      "New.Space.formSkewPart",
+      "New.Space.instInfiniteSubtypeMemSubmonoidUnitary",
+      "New.Space.smul_cayleyTransform_isometry",
+      "New.Space.weak_approximation",
+      "New.cayleyTransform",
+      "New.cayleyTransform_cayleyTransform",
+      "New.cayleyTransform_eq_inv_mul",
+      "New.cayleyTransform_map",
+      "New.cayleyTransform_mul_eq_neg",
+      "New.continuousAt_cayleyTransform",
+      "New.idem_mul_eq_sum_singleAdele",
+      "New.instDiscreteTopologySubtypeGfMemSubgroupΓf",
+      "New.map_nonsing_inv"
+    ]
+  }
+}

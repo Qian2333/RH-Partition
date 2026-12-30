@@ -1,0 +1,73 @@
+{
+  "title_en": "Class-unipotent elements, reduced points and box partitions of unity for CM fillings",
+  "title_zh": "CM 填充的类幺幂元素、约化点与盒式单位分解",
+  "mathematical_techniques": [
+    "Hermitian and skew-adjoint matrix identities over CM fields",
+    "Unitriangular and class-unipotent subgroup actions",
+    "Adelic integrality of matrices and lattice submodule indices",
+    "Counting bounds for weighted sums via colourings and relative indices",
+    "Residue domains, reduced points and partitions of unity"
+  ],
+  "task_id": "RHV2_514",
+  "difficulty_tier": "L4",
+  "part": "New.Spanning",
+  "modules": [
+    "New.Spanning.Unfolding.ReducedPoints"
+  ],
+  "dag_layer": 25,
+  "upstream_interfaces": [
+    "RHV2_497"
+  ],
+  "exported_targets": [
+    "New.Filling.IsResidueDomain.exists_mul_mem_reducedPoints_iff_rightCoset",
+    "New.Filling.IsResidueDomain.isBoxPartitionOfUnity",
+    "New.Filling.exists_eichler_classUnipotent",
+    "New.Filling.exists_mem_classUnipotent_eq_one_add_smul",
+    "New.Filling.submoduleIndex_smul_intVectors",
+    "New.Filling.submoduleIndex_smul_ne_zero",
+    "New.Filling.tsum_le_of_encard_range_le",
+    "New.Filling.tsum_le_relIndex_pow_mul"
+  ],
+  "required_targets": [
+    "New.Filling.conjTranspose_eichler_mul_mul",
+    "New.Filling.eichler_apply_eq_zero_of_level_le",
+    "New.Filling.isIntMatrix_ideleM_inv_smul_eichler",
+    "New.Filling.exists_mem_classUnipotent_eq_one_add_smul",
+    "New.Filling.exists_eichler_classUnipotent",
+    "New.Filling.exists_integral_form_besselFrame",
+    "New.Filling.exists_classUnipotent_frameMatrix_eq",
+    "New.Filling.exists_frameMatrix_classUnipotent_eq_mul",
+    "New.Filling.tsum_le_of_encard_range_le",
+    "New.Filling.tsum_le_relIndex_pow_mul",
+    "New.Filling.submoduleIndex_smul_intVectors",
+    "New.Filling.submoduleIndex_smul_ne_zero",
+    "New.Filling.existsUnique_mul_unitriangular_mem",
+    "New.Filling.ratTriangle_eq_sum",
+    "New.Filling.IsResidueDomain.exists_mul_mem_reducedPoints_iff_rightCoset",
+    "New.Filling.IsResidueDomain.isBoxPartitionOfUnity"
+  ],
+  "obligation_count": 16,
+  "proof_loc": 403,
+  "kernel_upstream": [
+    "RHV2_002",
+    "RHV2_014",
+    "RHV2_031",
+    "RHV2_046",
+    "RHV2_055",
+    "RHV2_061",
+    "RHV2_070",
+    "RHV2_120",
+    "RHV2_170",
+    "RHV2_197",
+    "RHV2_239",
+    "RHV2_272",
+    "RHV2_275",
+    "RHV2_322",
+    "RHV2_383",
+    "RHV2_406",
+    "RHV2_407",
+    "RHV2_433",
+    "RHV2_455",
+    "RHV2_497"
+  ]
+}

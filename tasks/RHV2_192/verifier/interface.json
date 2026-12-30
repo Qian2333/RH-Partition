@@ -1,0 +1,51 @@
+{
+  "modules": [
+    "Lib.CM.FiniteLattices"
+  ],
+  "upstream": [
+    "Lib.Adelic.Adeles.AdditiveCharacter",
+    "Lib.Adelic.Adeles.Basic",
+    "Lib.Adelic.Adeles.StrongApproximation",
+    "Lib.Adelic.Hecke.Basic",
+    "Lib.Adelic.QuotientMeasure.Basic",
+    "Lib.Adelic.Unitary.Defs",
+    "Lib.Base",
+    "Lib.CM.GoodReduction",
+    "Lib.CM.Sigma.Basic",
+    "Lib.CM.Sigma.ThetaSections",
+    "Lib.ClassField.GaloisCohomology.ContinuousCocycles",
+    "Lib.ClassField.Places.GaloisDefs",
+    "Lib.ClassField.Places.Ideles",
+    "Lib.General.Analysis.FourierTransforms",
+    "Lib.General.Analysis.GaussianIntegral",
+    "Lib.General.Analysis.HolomorphicIntegrals",
+    "Lib.General.Analysis.MeanValueAndTaylor",
+    "Lib.General.Groups.BesselGroups",
+    "Lib.General.Groups.CongruenceSubgroups",
+    "Lib.General.Groups.ProfiniteCharacters",
+    "Lib.General.LinearAlgebra.IntegralLattices",
+    "Lib.General.Measure.HaarModulus",
+    "Lib.General.Measure.HaarNormalisation",
+    "Lib.General.Measure.IdempotentKernel",
+    "Lib.General.NumberTheory.EmbeddingsAndDifferent",
+    "Lib.General.NumberTheory.ImaginaryQuadraticField",
+    "Lib.General.NumberTheory.SUnitsAndClassNumber",
+    "Lib.General.Topology",
+    "Lib.Shimura.ComplexTheta.AppellHumbertData",
+    "Lib.Shimura.ComplexTheta.DimensionFormula",
+    "Lib.Speed"
+  ],
+  "required": {
+    "Lib.CM.FiniteLattices": [
+      "New.CMLattice.IsInClass.exists_pow_four_eq_one_and_eq_scaledIdeal_mul",
+      "New.CMLattice.area_eq_of_latticeModule_eq",
+      "New.CMLattice.exists_norm_twistedTranslate_theta_le",
+      "New.CMLattice.finite_range_latticeModule",
+      "New.CMLattice.mul_t_sub_t_mem",
+      "New.CMLattice.pow_four_eq_one_of_mul_mem_iff",
+      "New.CMLattice.six_mul_sumInvPow_t",
+      "New.CMLattice.theta_eq_of_latticeModule_eq",
+      "New.sumInvPow_four_of_mul_mem_iff"
+    ]
+  }
+}

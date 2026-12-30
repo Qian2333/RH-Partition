@@ -1,0 +1,81 @@
+{
+  "title_en": "Level modulus ideals, residue matrices, and Weil vacuum decomposition over CM number fields",
+  "title_zh": "CM 数域上的水平模理想、剩余矩阵与 Weil 真空分解",
+  "mathematical_techniques": [
+    "adelic moduli and finite places of number fields",
+    "residue fields and residue maps at places",
+    "CM fields and conjugation on places",
+    "Schwartz-Bruhat functions on finite adeles",
+    "Weil representation and Fock vacuum vectors",
+    "polynomial evaluation descent in one variable"
+  ],
+  "task_id": "RHV2_563",
+  "difficulty_tier": "L2",
+  "part": "Lib.General",
+  "modules": [
+    "Lib.General.Algebra.LevelModulus"
+  ],
+  "dag_layer": 28,
+  "upstream_interfaces": [
+    "RHV2_461",
+    "RHV2_535",
+    "RHV2_543",
+    "RHV2_544"
+  ],
+  "exported_targets": [
+    "New.GaloisRep.eval₂_prod_eq_zero_of_mul_pow",
+    "New.LevelPlaces.ideal_levelModulus_one",
+    "New.LevelPlaces.ideal_levelModulus_one_false",
+    "New.LevelPlaces.levelModulus",
+    "New.Modulus.matrix_eq_iff_map_modulusResidue_eq",
+    "New.Modulus.mem_places_of_ideal_eq_prod",
+    "New.Rows.levelResidueAt",
+    "New.Rows.liftFn_eq_residueDatum",
+    "New.Rows.places_levelModulus",
+    "New.Rows.prod_places_le_iff",
+    "New.Rows.reductionGL_map_modulusResidue",
+    "New.exists_modulus_places_eq",
+    "New.exists_rho_finVec_vacElem_eq_sum_modDatum",
+    "New.isSchwartzBruhat_residueDatum",
+    "New.modDatum_vacVector"
+  ],
+  "required_targets": [
+    "New.Rows.prod_places_le_iff",
+    "New.LevelPlaces.ideal_levelModulus_one",
+    "New.LevelPlaces.ideal_levelModulus_one_false",
+    "New.Rows.places_levelModulus",
+    "New.Modulus.mem_places_of_ideal_eq_prod",
+    "New.Modulus.matrix_eq_iff_map_modulusResidue_eq",
+    "New.Rows.reductionGL_map_modulusResidue",
+    "New.Rows.liftFn_eq_residueDatum",
+    "New.exists_modulus_places_eq",
+    "New.isSchwartzBruhat_residueDatum",
+    "New.modDatum_vacVector",
+    "New.exists_rho_finVec_vacElem_eq_sum_modDatum",
+    "New.GaloisRep.aeval_prod_eq_zero_of_mul_pow",
+    "New.GaloisRep.eval₂_prod_eq_zero_of_mul_pow"
+  ],
+  "obligation_count": 14,
+  "proof_loc": 156,
+  "kernel_upstream": [
+    "RHV2_002",
+    "RHV2_011",
+    "RHV2_014",
+    "RHV2_061",
+    "RHV2_075",
+    "RHV2_116",
+    "RHV2_207",
+    "RHV2_253",
+    "RHV2_269",
+    "RHV2_304",
+    "RHV2_330",
+    "RHV2_353",
+    "RHV2_375",
+    "RHV2_426",
+    "RHV2_448",
+    "RHV2_461",
+    "RHV2_535",
+    "RHV2_543",
+    "RHV2_544"
+  ]
+}

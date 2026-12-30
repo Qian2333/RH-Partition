@@ -1,0 +1,30 @@
+{
+  "modules": [
+    "Lib.ClassField.GaloisCohomology.TateIndexFormula"
+  ],
+  "upstream": [
+    "Lib.Base",
+    "Lib.ClassField.GaloisCohomology.ContinuousCocycles",
+    "Lib.ClassField.Places.DecompositionCyclotomic",
+    "Lib.ClassField.Places.GaloisDefs",
+    "Lib.ClassField.Places.ProfiniteGalois",
+    "Lib.General.Topology",
+    "Lib.Speed"
+  ],
+  "required": {
+    "Lib.ClassField.GaloisCohomology.TateIndexFormula": [
+      "New.Tate.index_formula",
+      "New.card_hom_lattice_eq_card_equivariant",
+      "New.card_invariants_linHom",
+      "New.cokerKerIndex",
+      "New.cokerKerIndex_comp",
+      "New.cokerKerIndex_eq_pow_finrank",
+      "New.cokerKerIndex_mul_of_exact",
+      "New.cokerKerIndex_natCast_eq_of_ne_zero",
+      "New.cokerKerIndex_natCast_eq_pow_finrank",
+      "New.cokerKerIndex_natCast_ne_zero",
+      "New.tate_index_formula_norm",
+      "_private.Lib.ClassField.GaloisCohomology.TateIndexFormula.0.New.charpoly_sum_kronecker_eq_of_perm"
+    ]
+  }
+}

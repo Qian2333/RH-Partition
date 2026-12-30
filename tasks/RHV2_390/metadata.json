@@ -1,0 +1,68 @@
+{
+  "title_en": "Line formula for locally constant coefficients on the projective line",
+  "title_zh": "射影直线上局部常值系数的直线公式",
+  "mathematical_techniques": [
+    "Etale cohomology of the projective line",
+    "Leray-Hirsch basis theorem",
+    "Torsion coefficient systems and cup products",
+    "Zariski descent and comparison of coefficient functors",
+    "Pre-valuation rings and residue field points"
+  ],
+  "task_id": "RHV2_390",
+  "difficulty_tier": "L3",
+  "part": "Lib.Cohomology",
+  "modules": [
+    "Lib.Cohomology.ProjectiveLine.ConstantLineFormula"
+  ],
+  "dag_layer": 20,
+  "upstream_interfaces": [
+    "RHV2_224",
+    "RHV2_364"
+  ],
+  "exported_targets": [
+    "New.Variety.TestOver.ofSelf",
+    "New.Variety.TestOver.restrictScalars",
+    "New.Variety.TestOver.structurePt",
+    "New.Variety.hasLineFormula_locallyConstant",
+    "New.Variety.hasUniversalPoints_structurePt",
+    "New.Variety.pointMap_ofSelf_bijective"
+  ],
+  "required_targets": [
+    "New.Variety.isLerayHirschBasis_lineBasis_of_basis",
+    "New.Variety.map_etaOneClass",
+    "New.Variety.comp_restrict_pull_map",
+    "New.Variety.comp_pull_etaOneClass_eq_pullbackAlong_oneLocConst",
+    "New.Variety.etaOneClass_eq_zero_of_hasUniversalPoints",
+    "New.Variety.hasUniversalPoints_structurePt",
+    "New.Variety.pointMap_ofSelf_bijective",
+    "New.Variety.lerayHirsch_lineBasis_single_false_eq_zero_of_etaOneClass_eq_zero",
+    "New.Variety.etaOneClass_residueTest_bot_eq_zero",
+    "New.Variety.hasLineFormula_of_lerayHirsch_ne_zero",
+    "New.Variety.hasLineFormula_locallyConstant"
+  ],
+  "obligation_count": 11,
+  "proof_loc": 256,
+  "kernel_upstream": [
+    "RHV2_008",
+    "RHV2_009",
+    "RHV2_026",
+    "RHV2_065",
+    "RHV2_082",
+    "RHV2_083",
+    "RHV2_092",
+    "RHV2_104",
+    "RHV2_105",
+    "RHV2_107",
+    "RHV2_111",
+    "RHV2_160",
+    "RHV2_180",
+    "RHV2_181",
+    "RHV2_182",
+    "RHV2_196",
+    "RHV2_202",
+    "RHV2_211",
+    "RHV2_224",
+    "RHV2_324",
+    "RHV2_364"
+  ]
+}

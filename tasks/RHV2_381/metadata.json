@@ -1,0 +1,83 @@
+{
+  "title_en": "Twisted lattices: integral vectors, p-adic index bounds, and covolume inequalities",
+  "title_zh": "扭曲格：整向量、p 进指数界与协体积不等式",
+  "mathematical_techniques": [
+    "geometry of numbers over lattices in inner product spaces",
+    "p-adic places, valuation subrings, and integral lattices",
+    "Gram determinants and covolume bounds",
+    "colength divisibility of submodules over valuation rings",
+    "heights of complex numbers at p-adic places",
+    "block matrix determinants and index of finitely generated families"
+  ],
+  "task_id": "RHV2_381",
+  "difficulty_tier": "L2",
+  "part": "New.Reduction",
+  "modules": [
+    "New.Reduction.Lattices.TwistedLattice"
+  ],
+  "dag_layer": 19,
+  "upstream_interfaces": [
+    "RHV2_108",
+    "RHV2_254",
+    "RHV2_355"
+  ],
+  "exported_targets": [
+    "New.PrimePadicIso.conj",
+    "New.PrimePadicIso.integers",
+    "New.PrimePadicIso.norm_place",
+    "New.PrimePadicIso.place",
+    "New.TwistedLattice",
+    "New.TwistedLattice.CovolumeLe",
+    "New.TwistedLattice.IndexLe",
+    "New.TwistedLattice.IndexLe.mono",
+    "New.TwistedLattice.Space",
+    "New.TwistedLattice.covolumeLe_of_normSqAt_le",
+    "New.TwistedLattice.covolume_add_index_nonneg",
+    "New.TwistedLattice.indexLe_card_mul",
+    "New.TwistedLattice.indexLe_of_colengthDvd",
+    "New.TwistedLattice.innerProductSpace",
+    "New.TwistedLattice.integralVectors",
+    "New.TwistedLattice.lift",
+    "New.TwistedLattice.mem_integralVectors",
+    "New.TwistedLattice.mk",
+    "New.TwistedLattice.normSqAt",
+    "New.TwistedLattice.normedAddCommGroup",
+    "New.TwistedLattice.volume"
+  ],
+  "required_targets": [
+    "New.PrimePadicIso.conj_snd_apply",
+    "New.PrimePadicIso.norm_place",
+    "New.PrimePadicIso.inv_pow_le_norm_of_dvd",
+    "New.PrimePadicIso.Carries.fromBlocks",
+    "New.TwistedLattice.mem_integralVectors",
+    "New.TwistedLattice.IndexLe.mono",
+    "New.TwistedLattice.IndexLe.of_comp_equiv",
+    "New.TwistedLattice.indexLe_of_colengthDvd",
+    "New.TwistedLattice.IndexLe.sumElim",
+    "New.TwistedLattice.indexLe_card_mul",
+    "New.TwistedLattice.toBlocks₁₁_formGram_sumElim",
+    "New.TwistedLattice.toBlocks₂₂_formGram_sumElim",
+    "New.TwistedLattice.map_inner_lift_one",
+    "New.TwistedLattice.CovolumeLe.norm_map_det_gram_le",
+    "New.TwistedLattice.covolumeLe_of_normSqAt_le",
+    "New.TwistedLattice.CovolumeLe.sumElim",
+    "New.TwistedLattice.volume_eq_det_adjoint_comp",
+    "New.TwistedLattice.volume_ne_zero",
+    "New.TwistedLattice.norm_det_mul_det_gram_le_one",
+    "New.TwistedLattice.exists_matrix_elim_mem_lattice",
+    "New.TwistedLattice.norm_pow_mul_det_gram_le",
+    "New.TwistedLattice.heightLe_pow_mul_det_gram",
+    "New.TwistedLattice.covolume_add_index_nonneg"
+  ],
+  "obligation_count": 23,
+  "proof_loc": 163,
+  "kernel_upstream": [
+    "RHV2_009",
+    "RHV2_064",
+    "RHV2_090",
+    "RHV2_091",
+    "RHV2_108",
+    "RHV2_254",
+    "RHV2_355"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "modules": [
+    "Lib.SiegelWeil.Tower.PrincipalIdeles"
+  ],
+  "upstream": [
+    "Lib.Adelic.Adeles.AdditiveCharacter",
+    "Lib.Adelic.Adeles.Basic",
+    "Lib.Adelic.QuotientMeasure.Basic",
+    "Lib.Base",
+    "Lib.General.Groups.CongruenceSubgroups",
+    "Lib.General.Measure.IdempotentKernel",
+    "Lib.Speed"
+  ],
+  "required": {
+    "Lib.SiegelWeil.Tower.PrincipalIdeles": [
+      "New.instDiscreteTopologySubtypeUnits𝔸MemSubgroupPrincipalAdeleUnits",
+      "New.integrable_prod_inv_one_add_log_sq",
+      "New.piUnits_val_apply_ne_zero",
+      "New.piUnits_val_apply_ne_zero._simp_1",
+      "New.principalAdeleUnits"
+    ]
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "modules": [
+    "Lib.PadicHodge.Kisin.Bicommutant"
+  ],
+  "upstream": [
+    "Lib.Base",
+    "Lib.ClassField.GaloisCohomology.ContinuousCocycles",
+    "Lib.ClassField.Places.DecompositionCyclotomic",
+    "Lib.ClassField.Places.GaloisDefs",
+    "Lib.ClassField.Places.ProfiniteGalois",
+    "Lib.General.Algebra.AbsIntegrallyClosed",
+    "Lib.General.Algebra.AdicCompletion",
+    "Lib.General.Topology",
+    "Lib.PadicHodge.Kisin.Charts",
+    "Lib.PadicHodge.PeriodRings.Ainf",
+    "Lib.PadicHodge.PeriodRings.AxTheorem",
+    "Lib.PadicHodge.PeriodRings.CrystallineRings",
+    "Lib.PadicHodge.PeriodRings.DeRhamPeriods",
+    "Lib.Speed"
+  ],
+  "required": {
+    "Lib.PadicHodge.Kisin.Bicommutant": [
+      "New.Lift.Chart.adjoinEDivP",
+      "New.Lift.Chart.adjoinEDivPClosure",
+      "New.Lift.Chart.adjoinEDivPClosure_eq_bicommutant",
+      "New.Lift.Chart.adjoinEDivP_le_bicommutant",
+      "New.Lift.Chart.ainfToBPlus",
+      "New.Lift.Chart.ainfToBPlus_mem_bicommutant",
+      "New.Lift.Chart.ainfToBPlus_mem_bicommutant._simp_1",
+      "New.Lift.Chart.bicommutant",
+      "New.Lift.Chart.dvd_of_dvd_E_pow_mul",
+      "New.Lift.Chart.eq_zero_of_map_ainfToBPlus_eq_zero",
+      "New.Lift.Chart.eq_zero_of_z_pow_dvd",
+      "New.Lift.Chart.eventually_approx_sum_extendedCoord",
+      "New.Lift.Chart.eventually_exists_pow_mul_eq_add_z_mul",
+      "New.Lift.Chart.exists_bicommutant_mul_p_eq_one",
+      "New.Lift.Chart.exists_bicommutant_mul_phi_E_eq_one",
+      "New.Lift.Chart.exists_extendToBPlus",
+      "New.Lift.Chart.exists_pow_mul_extendedCoord_eq_add",
+      "New.Lift.Chart.extendToBPlus",
+      "New.Lift.Chart.extendToBPlus_ainfToBPlus",
+      "New.Lift.Chart.extendToBPlus_mem_amaxImage",
+      "New.Lift.Chart.extendToBPlus_mul",
+      "New.Lift.Chart.extendedCoord",
+      "New.Lift.Chart.extendedCoord_mem_bicommutant",
+      "New.Lift.Chart.extendedCoord_oneIndex_aeval_mem_adjoinEDivP",
+      "New.Lift.Chart.extendedCoord_oneIndex_eq_self",
+      "New.Lift.Chart.frobEnd_mem_bicommutant",
+      "New.Lift.Chart.mem_bicommutant_iff",
+      "New.Lift.Chart.mem_bicommutant_of_mul",
+      "New.Lift.Chart.smul_extendToBPlus_mem_bicommutant",
+      "New.Lift.Chart.theta_z_dvd_p",
+      "New.Lift.Chart.theta_z_ne_zero",
+      "New.Lift.Chart.z_dvd_of_dvd_E_pow_mul",
+      "New.Lift.Chart.z_dvd_sub",
+      "New.Lift.eq_zero_of_p_pow_amaxImage",
+      "New.Lift.map_p_pow_mul",
+      "New.Lift.smul_mem_amaxImage"
+    ]
+  }
+}

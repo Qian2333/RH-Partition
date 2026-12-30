@@ -1,0 +1,41 @@
+{
+  "modules": [
+    "Lib.ClassField.LocalDuality.DualityInequality"
+  ],
+  "upstream": [
+    "Lib.Adelic.Adeles.Basic",
+    "Lib.Adelic.Hecke.Basic",
+    "Lib.Adelic.Hecke.ClassSums",
+    "Lib.Adelic.QuotientMeasure.Basic",
+    "Lib.Base",
+    "Lib.ClassField.GaloisCohomology.ContinuousCocycles",
+    "Lib.ClassField.GaloisCohomology.KummerCyclicClasses",
+    "Lib.ClassField.GaloisCohomology.ShapiroCorestriction",
+    "Lib.ClassField.GaloisCohomology.TateIndexFormula",
+    "Lib.ClassField.Local.InvariantMap",
+    "Lib.ClassField.LocalDuality.KummerFiniteness",
+    "Lib.ClassField.Places.DecompositionCyclotomic",
+    "Lib.ClassField.Places.GaloisDefs",
+    "Lib.ClassField.Places.LocalFields",
+    "Lib.ClassField.Places.ProfiniteGalois",
+    "Lib.ClassField.Places.ValuationSubrings",
+    "Lib.General.Algebra.AdicCompletion",
+    "Lib.General.Algebra.CartanMap",
+    "Lib.General.Groups.ProfiniteCharacters",
+    "Lib.General.Measure.IdempotentKernel",
+    "Lib.General.Topology",
+    "Lib.Speed"
+  ],
+  "required": {
+    "Lib.ClassField.LocalDuality.DualityInequality": [
+      "New.Cohomology.char_eq_zero_of_cyclicClass_eq_zero",
+      "New.DiscreteModule.HoldsCorestrictions.pairingAnnihilator_le",
+      "New.DiscreteModule.local_duality_card_dvd",
+      "New.card_dual_cocycles_le_of_trivial",
+      "New.card_mul_card_le_of_le_pairingAnnihilator",
+      "New.card_mul_card_le_of_orthogonal",
+      "New.cupProduct.congr_simp",
+      "New.eq_zero_of_evalCup_eq_zero_of_trivialOn"
+    ]
+  }
+}

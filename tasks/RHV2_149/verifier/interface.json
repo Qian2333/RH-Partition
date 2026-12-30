@@ -1,0 +1,42 @@
+{
+  "modules": [
+    "Lib.ClassField.Local.InvariantMap"
+  ],
+  "upstream": [
+    "Lib.Adelic.Adeles.Basic",
+    "Lib.Adelic.Hecke.Basic",
+    "Lib.Adelic.Hecke.ClassSums",
+    "Lib.Adelic.QuotientMeasure.Basic",
+    "Lib.Base",
+    "Lib.ClassField.GaloisCohomology.ContinuousCocycles",
+    "Lib.ClassField.GaloisCohomology.KummerCyclicClasses",
+    "Lib.ClassField.GaloisCohomology.ShapiroCorestriction",
+    "Lib.ClassField.GaloisCohomology.TateIndexFormula",
+    "Lib.ClassField.LocalDuality.KummerFiniteness",
+    "Lib.ClassField.Places.DecompositionCyclotomic",
+    "Lib.ClassField.Places.GaloisDefs",
+    "Lib.ClassField.Places.LocalFields",
+    "Lib.ClassField.Places.ProfiniteGalois",
+    "Lib.ClassField.Places.ValuationSubrings",
+    "Lib.General.Algebra.AdicCompletion",
+    "Lib.General.Groups.ProfiniteCharacters",
+    "Lib.General.Measure.IdempotentKernel",
+    "Lib.General.Topology",
+    "Lib.Speed"
+  ],
+  "required": {
+    "Lib.ClassField.Local.InvariantMap": [
+      "New.Cohomology.resH2_classOfInvariant",
+      "New.IsLocalGalois.classOfInvariant_bijective",
+      "New.IsLocalGalois.exists_isClassOfInvariant",
+      "New.IsLocalGalois.exists_resH2_classOfInvariant_eq",
+      "New.IsLocalGalois.isClassOfInvariant_classOfInvariant",
+      "New.IsLocalGalois.mem_zmultiples_of_index_prime",
+      "New.IsLocalGalois.mem_zmultiples_of_resH2_eq_zero",
+      "New.IsLocalGalois.pairMapH2_classOfInvariant",
+      "New.IsLocalGalois.pairMapH2_classOfInvariant_of_ordRat_eq",
+      "New.IsLocalGalois.resH2_classOfInvariant_eq_zero",
+      "_private.Lib.ClassField.Local.InvariantMap.0.Nat.eq_of_pow_sub_one_mul_eq_mul_pow"
+    ]
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "title_en": "Length bound for the dual Selmer module at tied auxiliary primes",
+  "title_zh": "绑定辅助素数处对偶 Selmer 模的长度上界",
+  "mathematical_techniques": [
+    "Selmer modules of Galois representations over CM number fields",
+    "Character modules and duality of discrete modules",
+    "Galois cocycle relations and locally constant cocycles",
+    "Module length bounds over p-adic integer rings",
+    "Chebotarev density and auxiliary Frobenius primes",
+    "Complex conjugation symmetry and tame inertia generators"
+  ],
+  "task_id": "RHV2_494",
+  "difficulty_tier": "L4",
+  "part": "New.Congruences",
+  "modules": [
+    "New.Congruences.Selmer.Mirror"
+  ],
+  "dag_layer": 24,
+  "upstream_interfaces": [
+    "RHV2_472"
+  ],
+  "exported_targets": [
+    "New.Selmer.SelmerDatum.frobInTameImage",
+    "New.Selmer.SelmerDatum.length_dualSelmer_le"
+  ],
+  "required_targets": [
+    "New.Selmer.isTameGeneratorFor_conjGal_inv",
+    "New.Selmer.characterModule_add_apply",
+    "New.Selmer.characterModule_zero_apply",
+    "New.Selmer.characterModule_eq_zero_of_span",
+    "New.Selmer.SelmerDatum.mem_reductionKerInfConj",
+    "New.Selmer.SelmerDatum.isOpen_reductionKerInfConj",
+    "New.Selmer.SelmerDatum.sahGroup_le_reductionKerInfConj",
+    "New.Selmer.SelmerDatum.mem_reductionKerInfConj_of_mem_inertiaGroup",
+    "New.Selmer.SelmerDatum.γ₀_mem_reductionKerInfConj",
+    "New.Selmer.SelmerDatum.γ₀_mul_mem_normalClosure_inertiaAbove",
+    "New.Selmer.SelmerDatum.exists_isNewAuxiliaryPrime",
+    "New.Selmer.SelmerDatum.exists_apply_pair_eq_nsmul",
+    "New.Selmer.SelmerDatum.apply_conj_of_mem_dualSelmer",
+    "New.Selmer.SelmerDatum.apply_first_tameGenerator_eq_zero_of_mem_dualSelmer",
+    "New.Selmer.SelmerDatum.eq_zero_of_mem_dualSelmer_of_forall_sahGroup",
+    "New.Selmer.SelmerDatum.dualSelmer_frob_add_conj_frob_eq_zero",
+    "New.Selmer.SelmerDatum.mirrorForm_self_eq_zero",
+    "New.Selmer.SelmerDatum.mirrorForm_add_swap_eq_zero",
+    "New.Selmer.SelmerDatum.mirrorForm_conj_γ_left",
+    "New.Selmer.SelmerDatum.mirrorForm_conj_γ_right",
+    "New.Selmer.SelmerDatum.mirrorForm_eq_zero",
+    "New.Selmer.SelmerDatum.exists_linearMap_apply_eq_dualSelmer_conj",
+    "New.Selmer.SelmerDatum.mem_conjDualHom_of_apply_eq",
+    "New.Selmer.SelmerDatum.length_dualSelmer_le"
+  ],
+  "obligation_count": 24,
+  "proof_loc": 371,
+  "kernel_upstream": [
+    "RHV2_002",
+    "RHV2_006",
+    "RHV2_009",
+    "RHV2_025",
+    "RHV2_045",
+    "RHV2_063",
+    "RHV2_064",
+    "RHV2_100",
+    "RHV2_101",
+    "RHV2_189",
+    "RHV2_194",
+    "RHV2_217",
+    "RHV2_236",
+    "RHV2_299",
+    "RHV2_339",
+    "RHV2_361",
+    "RHV2_362",
+    "RHV2_378",
+    "RHV2_387",
+    "RHV2_404",
+    "RHV2_436",
+    "RHV2_472"
+  ]
+}

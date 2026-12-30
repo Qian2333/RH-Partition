@@ -1,0 +1,75 @@
+{
+  "title_en": "Weighted moments and Schwartz vectors in the Fock space",
+  "title_zh": "Fock 空间中的加权矩与 Schwartz 向量",
+  "mathematical_techniques": [
+    "Fock space of entire functions with Gaussian measure",
+    "Weighted L1 moments in extended nonnegative reals",
+    "Bochner integration and vector-valued integral inequalities",
+    "Heisenberg translation operators on Fock space",
+    "Weil representation and its operator norms",
+    "Polynomial vector approximation of Schwartz vectors"
+  ],
+  "task_id": "RHV2_143",
+  "difficulty_tier": "L4",
+  "part": "Lib.Weil",
+  "modules": [
+    "Lib.Weil.Fock.WeightedNorms"
+  ],
+  "dag_layer": 8,
+  "upstream_interfaces": [
+    "RHV2_116"
+  ],
+  "exported_targets": [
+    "New.Exchange.IsSchwartzVector",
+    "New.Fock.exists_enorm_le_mul_fockMoment_of_norm_sub_le",
+    "New.Fock.exists_tendsto_fockMoment",
+    "New.Fock.fockMoment",
+    "New.Fock.fockMoment_eq",
+    "New.Fock.fockMoment_integral_le",
+    "New.Fock.fockMoment_polyVector_ne_top",
+    "New.Fock.fockMoment_realHeisenbergOp_le",
+    "New.Fock.fockMoment_realWeil_le",
+    "New.Fock.fockMoment_smul",
+    "New.Fock.fockMoment_zero",
+    "New.Fock.isSchwartzVector_integral",
+    "New.Fock.isSchwartzVector_vacVector",
+    "New.Fock.lintegral_fockMoment_smul_le",
+    "New.Fock.one_add_enorm_mulVec_le",
+    "New.Fock.pow_mul_realVac_le"
+  ],
+  "required_targets": [
+    "_private.Lib.Weil.Fock.WeightedNorms.0.New.Fock.integrable_fockVector",
+    "_private.Lib.Weil.Fock.WeightedNorms.0.New.Fock.enorm_eq_lintegral_enorm",
+    "New.Fock.fockMoment_zero",
+    "New.Fock.fockMoment_smul",
+    "New.Fock.fockMoment_eq",
+    "New.Fock.fockMoment_realHeisenbergOp_le",
+    "New.Fock.enorm_le_mul_fockMoment",
+    "New.Fock.fockMoment_polyVector_ne_top",
+    "New.Fock.isSchwartzVector_vacVector",
+    "New.Fock.fockMoment_integral_le",
+    "New.Fock.isSchwartzVector_integral",
+    "New.Fock.lintegral_fockMoment_smul_le",
+    "New.Fock.pow_mul_realVac_le",
+    "New.Fock.pow_mul_realVac_mul_realVac_mul_exp_le",
+    "_private.Lib.Weil.Fock.WeightedNorms.0.New.Fock.smul_one_sub_partialKernelOp_apply",
+    "_private.Lib.Weil.Fock.WeightedNorms.0.New.Fock.norm_smul_mul_sum_le",
+    "New.Fock.exists_tendsto_fockMoment",
+    "New.Fock.one_add_enorm_mulVec_le",
+    "_private.Lib.Weil.Fock.WeightedNorms.0.New.Fock.realWeil_eq_integral",
+    "New.Fock.fockMoment_realWeil_le",
+    "New.Fock.hasDerivAt_realHeisenbergOp_realHeisenbergOp",
+    "New.Fock.exists_norm_realHeisenbergOp_polyVector_le",
+    "New.Fock.exists_enorm_le_mul_fockMoment_of_norm_sub_le"
+  ],
+  "obligation_count": 23,
+  "proof_loc": 358,
+  "kernel_upstream": [
+    "RHV2_011",
+    "RHV2_014",
+    "RHV2_052",
+    "RHV2_075",
+    "RHV2_095",
+    "RHV2_116"
+  ]
+}

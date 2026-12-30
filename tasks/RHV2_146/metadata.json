@@ -1,0 +1,42 @@
+{
+  "title_en": "Nonvanishing and logarithmic derivative bounds for regularized and entire Dirichlet L-functions",
+  "title_zh": "正则化与整 Dirichlet L 函数的非零性和对数导数估计",
+  "mathematical_techniques": [
+    "Dirichlet L-functions and Dirichlet characters",
+    "complex analysis of entire and meromorphic functions",
+    "logarithmic derivatives of L-functions",
+    "zero-free region estimates near s = 1",
+    "quantitative lower bounds for L-function moduli",
+    "asymptotic analysis with the parameter l tending to infinity"
+  ],
+  "task_id": "RHV2_146",
+  "difficulty_tier": "L1",
+  "part": "Lib.Analytic",
+  "modules": [
+    "Lib.Analytic.PrimeNumberTheorem.ZeroFreeRegion"
+  ],
+  "dag_layer": 9,
+  "upstream_interfaces": [
+    "RHV2_122"
+  ],
+  "exported_targets": [
+    "New.eventually_le_norm_regularL",
+    "New.eventually_norm_logDeriv_entireL_le",
+    "New.norm_logDeriv_entireL_le"
+  ],
+  "required_targets": [
+    "New.eventually_le_norm_regularL",
+    "New.pow_three_le_mul_norm_regularL_pow",
+    "New.div_pow_le_norm_regularL",
+    "New.norm_logDeriv_regularL_le",
+    "New.norm_logDeriv_entireL_le",
+    "New.eventually_norm_logDeriv_entireL_le"
+  ],
+  "obligation_count": 6,
+  "proof_loc": 129,
+  "kernel_upstream": [
+    "RHV2_091",
+    "RHV2_098",
+    "RHV2_122"
+  ]
+}

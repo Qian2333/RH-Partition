@@ -1,0 +1,78 @@
+{
+  "title_en": "Conjugation identities and weight bounds for Frobenius substitution operators",
+  "title_zh": "Frobenius 代换算子的共轭恒等式与权界",
+  "mathematical_techniques": [
+    "Symmetric powers of matrices",
+    "Kronecker products of matrix families",
+    "Transpose adjugates over commutative rings",
+    "Frobenius twists of generic matrices",
+    "Gauss and adic filtrations on multivariate polynomial rings",
+    "Weighted degree bounds for monomial exponents"
+  ],
+  "task_id": "RHV2_097",
+  "difficulty_tier": "L4",
+  "part": "New.UpperBound",
+  "modules": [
+    "New.UpperBound.ElementaryDivisors.FrobeniusFactors"
+  ],
+  "dag_layer": 6,
+  "upstream_interfaces": [
+    "RHV2_078"
+  ],
+  "exported_targets": [
+    "New.FrobeniusCycle.abs_defect_sub_copyWeight_le",
+    "New.FrobeniusCycle.conjFrobGenericMatrix",
+    "New.FrobeniusCycle.conjFrobGenericMatrix_one",
+    "New.FrobeniusCycle.copyWeight",
+    "New.FrobeniusCycle.degree_le_of_coeff_substitutionOperator",
+    "New.FrobeniusCycle.frobGenericMatrix",
+    "New.FrobeniusCycle.letterConj",
+    "New.FrobeniusCycle.substitutionOperator",
+    "New.FrobeniusCycle.substitutionOperator_frobeniusCycle_map",
+    "New.FrobeniusCycle.substitutionOperator_map_eq_conj",
+    "New.FrobeniusCycle.substitutionOperator_one",
+    "New.rootVector"
+  ],
+  "required_targets": [
+    "New.mul_adjugate_conj_mul",
+    "New.FrobeniusCycle.letterMatrix_mul_parityCofactor_letterConj_mul",
+    "New.FrobeniusCycle.parityCofactor_map",
+    "New.FrobeniusCycle.letterMatrix_inv_apply_eq_zero",
+    "New.FrobeniusCycle.substitutionLetterMatrix_map",
+    "New.FrobeniusCycle.substitutionOperator_map_eq_conj",
+    "New.FrobeniusCycle.substitutionOperator_frobeniusCycle_map",
+    "New.FrobeniusCycle.substitutionOperator_one",
+    "New.adjugate_transpose_mem",
+    "New.symPowMatrix_mem",
+    "New.reverse_prod_map_range_mem",
+    "New.FrobeniusCycle.parityCofactor_mem",
+    "New.FrobeniusCycle.substitutionOperator_mem",
+    "New.FrobeniusCycle.abs_indexWeight_le",
+    "New.FrobeniusCycle.mul_defectWeight_eq_indexWeight_mul",
+    "New.mem_gaussFiltration_adicFiltration_iff",
+    "New.le_weight_of_mem_gaussFiltration_zero",
+    "New.FrobeniusCycle.X_mem_gaussFiltration",
+    "New.FrobeniusCycle.p_dvd_letterConj_pow_sub",
+    "New.FrobeniusCycle.conjFrobGenericMatrix_one",
+    "New.FrobeniusCycle.letterConj_mem_gaussFiltration",
+    "New.FrobeniusCycle.conjFrobGenericMatrix_mem_gaussFiltration",
+    "New.FrobeniusCycle.weight_entryWeight",
+    "New.FrobeniusCycle.abs_scaledIndexWeight_le",
+    "New.FrobeniusCycle.abs_entryWeight_le",
+    "New.FrobeniusCycle.abs_scaledIndexWeight_sub_scaledIndexWeight_sub_entryWeight_le",
+    "New.FrobeniusCycle.substitutionOperator_conj_mem_gaussFiltration",
+    "New.FrobeniusCycle.abs_defect_sub_mul_le_one",
+    "New.FrobeniusCycle.abs_defect_sub_copyWeight_le",
+    "New.FrobeniusCycle.degree_le_of_coeff_substitutionOperator"
+  ],
+  "obligation_count": 30,
+  "proof_loc": 386,
+  "kernel_upstream": [
+    "RHV2_007",
+    "RHV2_031",
+    "RHV2_060",
+    "RHV2_077",
+    "RHV2_078",
+    "RHV2_169"
+  ]
+}

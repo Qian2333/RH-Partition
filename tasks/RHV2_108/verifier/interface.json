@@ -1,0 +1,30 @@
+{
+  "modules": [
+    "Lib.General.LinearAlgebra.GramDeterminant"
+  ],
+  "upstream": [
+    "Lib.Adelic.Hecke.Basic",
+    "Lib.Base",
+    "Lib.DiscreteSeries.FlenstedJensen.Defs",
+    "Lib.DiscreteSeries.Haar.CayleyChart",
+    "Lib.General.Analysis.GaussianIntegral",
+    "Lib.General.Analysis.HolomorphicIntegrals",
+    "Lib.General.Groups.CongruenceSubgroups",
+    "Lib.General.LinearAlgebra.HermitianMatrices",
+    "Lib.General.LinearAlgebra.MinorProducts",
+    "Lib.General.Measure.HaarNormalisation",
+    "Lib.General.Topology",
+    "Lib.Speed"
+  ],
+  "required": {
+    "Lib.General.LinearAlgebra.GramDeterminant": [
+      "New.det_gram_comp",
+      "New.exists_extend_basis_of_span_eq_top",
+      "New.formGram",
+      "New.norm_det_formGram_le",
+      "New.norm_det_mul_det_gram_mul_det_le_one",
+      "New.norm_det_pairing_sq_le",
+      "New.posSemidef_formGram"
+    ]
+  }
+}

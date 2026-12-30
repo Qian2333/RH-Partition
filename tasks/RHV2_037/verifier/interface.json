@@ -1,0 +1,18 @@
+{
+  "modules": [
+    "Lib.Weil.DualPair.Kronecker"
+  ],
+  "upstream": [
+    "Lib.Base",
+    "Lib.General.Groups.CongruenceSubgroups",
+    "Lib.Speed"
+  ],
+  "required": {
+    "Lib.Weil.DualPair.Kronecker": [
+      "New.U.kroneckerHom",
+      "New.U.val_kroneckerHom_apply_coe",
+      "New.kroneckerGL",
+      "New.map_kronecker"
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "modules": [
+    "Lib.General.Algebra.IntegralPowerSeries"
+  ],
+  "upstream": [
+    "Lib.Adelic.Adeles.AdditiveCharacter",
+    "Lib.Adelic.Adeles.Basic",
+    "Lib.Adelic.Hecke.Basic",
+    "Lib.Adelic.QuotientMeasure.Basic",
+    "Lib.Base",
+    "Lib.CM.Sigma.Basic",
+    "Lib.GLn.SchurModule.Basic",
+    "Lib.General.Algebra.AdicCompletion",
+    "Lib.General.Analysis.FourierTransforms",
+    "Lib.General.Analysis.GaussianIntegral",
+    "Lib.General.Analysis.HolomorphicIntegrals",
+    "Lib.General.Groups.CongruenceSubgroups",
+    "Lib.General.Measure.HaarNormalisation",
+    "Lib.General.Measure.IdempotentKernel",
+    "Lib.General.NumberTheory.EmbeddingsAndDifferent",
+    "Lib.General.NumberTheory.ImaginaryQuadraticField",
+    "Lib.General.Topology",
+    "Lib.Shimura.ComplexTheta.AppellHumbertData",
+    "Lib.Shimura.ComplexTheta.DimensionFormula",
+    "Lib.Speed"
+  ],
+  "required": {
+    "Lib.General.Algebra.IntegralPowerSeries": [
+      "New.constantCoeff_linearSeries",
+      "New.constantCoeff_subst_of_constantCoeff_eq_zero",
+      "New.continuous_pderiv_of_continuousMul",
+      "New.expSubst",
+      "New.expSubst_add",
+      "New.expSubst_sum",
+      "New.isUnit_integer_iff_norm_eq_one",
+      "New.isUnit_integer_iff_norm_eq_one._simp_1",
+      "New.jet_rename",
+      "New.jet_subst_linearSeries",
+      "New.map_pderiv",
+      "New.mem_range_seriesToCp",
+      "New.norm_natCast_eq_inv_pow_padicValNat",
+      "New.padicValNat_factorial_mem_Icc",
+      "New.pderiv_subst",
+      "New.rpow_le_norm_factorial",
+      "New.seriesToCp",
+      "New.seriesToCp_smul",
+      "New.subst_rescale_eq_subst_smul"
+    ]
+  }
+}

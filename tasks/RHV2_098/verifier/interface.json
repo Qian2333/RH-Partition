@@ -1,0 +1,34 @@
+{
+  "modules": [
+    "Lib.Analytic.EntireLFunction"
+  ],
+  "upstream": [
+    "Lib.Adelic.Adeles.AdditiveCharacter",
+    "Lib.Adelic.Adeles.Basic",
+    "Lib.Adelic.QuotientMeasure.Basic",
+    "Lib.Base",
+    "Lib.General.Groups.CongruenceSubgroups",
+    "Lib.General.Measure.IdempotentKernel",
+    "Lib.General.NumberTheory.EmbeddingsAndDifferent",
+    "Lib.General.NumberTheory.ImaginaryQuadraticField",
+    "Lib.Speed"
+  ],
+  "required": {
+    "Lib.Analytic.EntireLFunction": [
+      "New.IsPolar",
+      "New.LSeriesHasSum_mul_vonMangoldt",
+      "New.analyticAt_entireL",
+      "New.analyticOrderAt_entireL_ne_top",
+      "New.analyticOrderNatAt_entireL_eq_zero_iff",
+      "New.entireL.congr_simp",
+      "New.entireL_ne_zero",
+      "New.integrableOn_laplace_of_abs_le",
+      "New.laplace_pow",
+      "New.quadTwist.congr_simp",
+      "New.quadTwist_apply",
+      "New.quadTwist_ne_one",
+      "New.tendsto_sub_mul_logDeriv_entireL_analyticOrderNatAt",
+      "New.tendsto_sub_mul_of_continuousAt"
+    ]
+  }
+}

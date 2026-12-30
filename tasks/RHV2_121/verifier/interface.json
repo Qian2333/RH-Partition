@@ -1,0 +1,28 @@
+{
+  "modules": [
+    "Lib.Analytic.Landau"
+  ],
+  "upstream": [
+    "Lib.Adelic.Adeles.AdditiveCharacter",
+    "Lib.Adelic.Adeles.Basic",
+    "Lib.Adelic.QuotientMeasure.Basic",
+    "Lib.Analytic.EntireLFunction",
+    "Lib.Base",
+    "Lib.General.Groups.CongruenceSubgroups",
+    "Lib.General.Measure.IdempotentKernel",
+    "Lib.General.NumberTheory.EmbeddingsAndDifferent",
+    "Lib.General.NumberTheory.ImaginaryQuadraticField",
+    "Lib.Speed"
+  ],
+  "required": {
+    "Lib.Analytic.Landau": [
+      "New.IsPolar.landau",
+      "New.eventuallyEq_of_eq_far_right",
+      "New.exists_Ioi_subset_integrableExpSet",
+      "New.exists_Ioi_subset_integrableExpSet_of_analyticAt",
+      "New.exists_measure_laplace_eq",
+      "New.exists_mul_exp_le",
+      "New.mem_integrableExpSet_of_summable_taylor"
+    ]
+  }
+}

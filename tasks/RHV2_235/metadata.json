@@ -1,0 +1,80 @@
+{
+  "title_en": "Integral even expansions and theta-power Taylor factorization of CM lattice sections",
+  "title_zh": "复乘格截面的整性偶展开与 theta 幂 Taylor 分解",
+  "mathematical_techniques": [
+    "p-adic analysis over the p-adic complex field",
+    "Complex multiplication lattices and torsion points",
+    "Translated Weierstrass coordinates",
+    "Theta functions and sections of weight m",
+    "Formal groups and integral power series rings",
+    "p-adic norm bounds on polynomial coefficients"
+  ],
+  "task_id": "RHV2_235",
+  "difficulty_tier": "L3",
+  "part": "Lib.CM",
+  "modules": [
+    "Lib.CM.Integrality.IntegralSections"
+  ],
+  "dag_layer": 13,
+  "upstream_interfaces": [
+    "RHV2_208"
+  ],
+  "exported_targets": [
+    "New.CMLattice.IsIntegralEvenExpansion",
+    "New.CMLattice.IsIntegralEvenExpansion.norm_coeff_le_one",
+    "New.CMLattice.IsIntegralEvenExpansion.taylorVia_eq",
+    "New.CMLattice.IsIntegralEvenExpansion.two_mul_natDegree_le",
+    "New.CMLattice.exists_polynomial_of_even",
+    "New.CMLattice.exists_taylorVia_eq_theta_pow_mul"
+  ],
+  "required_targets": [
+    "New.norm_coeff_le_one_of_norm_eval_le_one",
+    "New.CMLattice.translatedY_sub_translatedY_neg",
+    "New.CMLattice.exists_eq_theta_pow_mul_eval",
+    "New.CMLattice.exists_translatedX_eq",
+    "New.CMLattice.eq_zero_of_even_of_eq_theta_pow_mul_eval",
+    "New.CMLattice.exists_eq_theta_pow_mul_eval_of_even",
+    "New.CMLattice.monomialDeg_sub_sub",
+    "New.CMLattice.eq_of_mem_sections_of_eq_off_translate",
+    "New.CMLattice.theta_pow_mul_eval_eq_sum",
+    "New.CMLattice.theta_pow_mul_eval_eq_sum_range",
+    "New.CMLattice.exists_mem_span_monomialSection_eq_theta_pow_mul_eval",
+    "New.CMLattice.taylorVia_eq_of_eq_theta_pow_mul_eval",
+    "New.CMLattice.torsionValue_theta_neg",
+    "New.CMLattice.HasIntegralValues.norm_le_one_of_eq_theta_pow_mul",
+    "New.CMLattice.squarePair_snd",
+    "New.CMLattice.two_pow_mul_halvingPoint",
+    "New.CMLattice.two_mul_halvingPoint_succ",
+    "New.CMLattice.two_pow_mul_two_t_mem",
+    "New.CMLattice.two_pow_mul_halvingPoint_mem",
+    "New.CMLattice.isTorsion_halvingPoint",
+    "New.CMLattice.eq_one_of_sq_mul_eq_one",
+    "New.CMLattice.norm_det_squarePair_halvingPoint",
+    "New.CMLattice.norm_torsionValue_theta_halvingPoint",
+    "New.CMLattice.norm_torsionValue_sigma_halvingPoint",
+    "New.CMLattice.add_t_notMem_of_norm_eq_one",
+    "New.CMLattice.norm_translatedX_le_one",
+    "New.CMLattice.norm_translatedY_le_one",
+    "New.CMLattice.norm_translatedX_halvingPoint_sub",
+    "New.CMLattice.norm_deriv_translatedX_halvingPoint",
+    "New.CMLattice.norm_coeff_le_one_of_norm_eval_halvingPoint_le_one",
+    "New.CMLattice.norm_coeff_le_one_of_hasIntegralValues",
+    "New.CMLattice.mem_span_monomialSection",
+    "New.CMLattice.exists_polynomial_of_even",
+    "New.CMLattice.exists_taylorVia_eq_theta_pow_mul_of_mem_span",
+    "New.CMLattice.exists_taylorVia_eq_theta_pow_mul"
+  ],
+  "obligation_count": 35,
+  "proof_loc": 281,
+  "kernel_upstream": [
+    "RHV2_009",
+    "RHV2_073",
+    "RHV2_091",
+    "RHV2_099",
+    "RHV2_136",
+    "RHV2_147",
+    "RHV2_173",
+    "RHV2_193",
+    "RHV2_208"
+  ]
+}

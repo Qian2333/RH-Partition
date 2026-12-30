@@ -1,0 +1,64 @@
+{
+  "title_en": "Weight identity and Weyl norm bound for GLn branching vectors",
+  "title_zh": "GLn 分支向量的权恒等式与 Weyl 范数界",
+  "mathematical_techniques": [
+    "Schur modules and polynomial representations of general linear groups",
+    "Weyl kernels, Weyl index families and determinant polynomials",
+    "Minors and leading minors of matrices under row substitutions",
+    "Weight vectors for diagonal torus actions on matrix polynomials",
+    "Gram matrices and quadratic-form norm inequalities",
+    "Integral expansions with explicit scalar bounds"
+  ],
+  "task_id": "RHV2_243",
+  "difficulty_tier": "L4",
+  "part": "Lib.GLn",
+  "modules": [
+    "Lib.GLn.Branching.NormBound"
+  ],
+  "dag_layer": 13,
+  "upstream_interfaces": [
+    "RHV2_216"
+  ],
+  "exported_targets": [
+    "New.GL.branchVector",
+    "New.GL.exists_smul_weylKernel_mul_eq_toPoly",
+    "New.GL.newRowOrder",
+    "New.GL.rowSubst_branchVector",
+    "New.GL.weylNormSq_mulVec_le_of_equivariant"
+  ],
+  "required_targets": [
+    "New.GL.rowSubst_branchVector",
+    "New.GL.weylKernel_permArray_eq_prod_minor",
+    "New.GL.rowSubst_permMatrix_minor",
+    "New.GL.frontPermutation_val",
+    "New.GL.finRotate_val",
+    "New.GL.weylKernel_mul_weylKernel_eq_prod_minor",
+    "New.GL.leadingWedge_extremalFilling",
+    "New.GL.exists_minor_extremalRows_eq_smul",
+    "New.GL.exists_smul_rowSubst_extremalFilling",
+    "New.GL.exists_smul_weylKernel_mul_eq_toPoly",
+    "New.GL.branchVector_eq_prod_tableauPoly",
+    "New.GL.newRowOrder_symm_of_val_eq_succAbove",
+    "New.GL.leadingMinorAlong_newRowOrder_zero",
+    "New.GL.leadingMinorAlong_newRowOrder_top",
+    "New.GL.prod_det_blockScalar_branchRows",
+    "New.GL.extendedTensor_dotProduct",
+    "New.GL.weylEval_dotProduct_weylGram_mulVec_weylEval",
+    "New.GL.det_mul_dotProduct_mulVec_eq_extendedTensor",
+    "New.GL.span_weylEval_eq_top",
+    "New.GL.star_extendedTensor",
+    "New.GL.re_dotProduct_mulVec_le_of_forall_dotProduct_eq",
+    "New.GL.weylNormSq_mulVec_le_of_equivariant"
+  ],
+  "obligation_count": 22,
+  "proof_loc": 328,
+  "kernel_upstream": [
+    "RHV2_007",
+    "RHV2_014",
+    "RHV2_047",
+    "RHV2_106",
+    "RHV2_132",
+    "RHV2_199",
+    "RHV2_216"
+  ]
+}

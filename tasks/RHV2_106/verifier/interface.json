@@ -1,0 +1,49 @@
+{
+  "modules": [
+    "Lib.GLn.SchurModule.TensorModel"
+  ],
+  "upstream": [
+    "Lib.Adelic.Hecke.Basic",
+    "Lib.Base",
+    "Lib.DiscreteSeries.FlenstedJensen.Defs",
+    "Lib.DiscreteSeries.Haar.CayleyChart",
+    "Lib.GLn.SchurModule.Basic",
+    "Lib.GLn.SchurModule.MinorBasis",
+    "Lib.GLn.SchurModule.SchurMatrix",
+    "Lib.General.Analysis.GaussianIntegral",
+    "Lib.General.Analysis.HolomorphicIntegrals",
+    "Lib.General.Groups.CongruenceSubgroups",
+    "Lib.General.LinearAlgebra.HermitianMatrices",
+    "Lib.General.LinearAlgebra.MinorProducts",
+    "Lib.General.Measure.HaarNormalisation",
+    "Lib.General.Topology",
+    "Lib.Speed"
+  ],
+  "required": {
+    "Lib.GLn.SchurModule.TensorModel": [
+      "New.ColumnFilling",
+      "New.IncreasingMap",
+      "New.det_mul_eq_sum_increasing",
+      "New.det_sum_smul_X",
+      "New.exists_fillingMatrix_leftInverse",
+      "New.exists_fillingMatrix_mulVec_eq_iff_mem_span",
+      "New.fillingMatrix",
+      "New.fillingMatrixOver",
+      "New.fillingMatrixOver_int",
+      "New.fillingMatrixOver_mulVec_weylEval",
+      "New.fillingMatrixOver_mul_schur",
+      "New.fillingPoly",
+      "New.fillingRows",
+      "New.minorsMatrix",
+      "New.minorsMatrix_transpose",
+      "New.nablaCombination_fillingMatrixOver",
+      "New.nablaCombination_schur_row",
+      "New.nablaCombination_transpose_mulVec",
+      "New.range_fillingMatrixOver_eq_span",
+      "New.rowSubst_fillingPoly",
+      "New.rowSubst_minor_comp_sigmaMk",
+      "New.rowSubst_prod_tableauPoly",
+      "New.span_fillingPoly"
+    ]
+  }
+}

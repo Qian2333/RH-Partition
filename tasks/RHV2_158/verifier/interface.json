@@ -1,0 +1,56 @@
+{
+  "modules": [
+    "Lib.LocalGL.Shintani.CosetRootChoice"
+  ],
+  "upstream": [
+    "Lib.Adelic.Adeles.AdditiveCharacter",
+    "Lib.Adelic.Adeles.Basic",
+    "Lib.Adelic.Hecke.Basic",
+    "Lib.Adelic.QuotientMeasure.Basic",
+    "Lib.Adelic.Unitary.Defs",
+    "Lib.Base",
+    "Lib.GaloisRep.BaseChange.Defs",
+    "Lib.GaloisRep.Hilbert90.TameActions",
+    "Lib.General.Groups.BesselGroups",
+    "Lib.General.Groups.CharacterTheory",
+    "Lib.General.Groups.CongruenceSubgroups",
+    "Lib.General.LinearAlgebra.MatrixPolynomials",
+    "Lib.General.Measure.IdempotentKernel",
+    "Lib.General.Topology",
+    "Lib.LocalGL.Green.HallAlgebra",
+    "Lib.Speed"
+  ],
+  "required": {
+    "Lib.LocalGL.Shintani.CosetRootChoice": [
+      "New.DescendsOnCoset",
+      "New.DescendsOnCoset.induce",
+      "New.IsIrreducibleChar.extend_semidirect",
+      "New.IsRootChoice",
+      "New.IsRootChoice.apply_emb_eq_one",
+      "New.IsRootChoice.descendsOnCoset_comp",
+      "New.IsRootChoice.exists_conj_eq_of_map_eq",
+      "New.IsRootChoice.index_mul_finMean_eq_classInner",
+      "New.IsRootChoice.injective",
+      "New.IsRootChoice.map_apply",
+      "New.IsRootChoice.map_conj",
+      "New.IsRootChoice.mem_range_of_conj",
+      "New.IsRootChoice.mk",
+      "New.IsRootChoice.pow_orderOf",
+      "New.IsRootChoice.restrict_subgroup",
+      "New.classInner_induceClassFn_of_surjective",
+      "New.conjCount",
+      "New.conjCount_conj",
+      "New.exists_isRootChoice",
+      "New.finMean_ite",
+      "New.induceClassFn",
+      "New.induceClassFn_mem_virtualChars",
+      "New.instFiniteSemidirectProduct_lib",
+      "_private.Lib.LocalGL.Shintani.CosetRootChoice.0.New.IsRootChoice.bijective_conjRoot",
+      "_private.Lib.LocalGL.Shintani.CosetRootChoice.0.New.IsRootChoice.card_preimage_eq",
+      "_private.Lib.LocalGL.Shintani.CosetRootChoice.0.New.IsRootChoice.conjCount_root",
+      "_private.Lib.LocalGL.Shintani.CosetRootChoice.0.New.IsRootChoice.conjRoot",
+      "_private.Lib.LocalGL.Shintani.CosetRootChoice.0.New.IsRootChoice.rangeInKer",
+      "_private.Lib.LocalGL.Shintani.CosetRootChoice.0.New.equivProd_symm_mk_one"
+    ]
+  }
+}

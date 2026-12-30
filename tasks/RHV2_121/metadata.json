@@ -1,0 +1,39 @@
+{
+  "title_en": "Landau's theorem on the vanishing of a polar function in a right half-plane",
+  "title_zh": "极性函数在右半平面消失的 Landau 定理",
+  "mathematical_techniques": [
+    "complex moment generating functions",
+    "Laplace transforms of exponentially weighted measures",
+    "meromorphic continuation in half-planes",
+    "Taylor expansions of analytic functions",
+    "integrability domains of exponential weights",
+    "Landau's theorem in analytic number theory"
+  ],
+  "task_id": "RHV2_121",
+  "difficulty_tier": "L1",
+  "part": "Lib.Analytic",
+  "modules": [
+    "Lib.Analytic.Landau"
+  ],
+  "dag_layer": 8,
+  "upstream_interfaces": [
+    "RHV2_098"
+  ],
+  "exported_targets": [
+    "New.IsPolar.landau"
+  ],
+  "required_targets": [
+    "New.mem_integrableExpSet_of_summable_taylor",
+    "New.exists_mul_exp_le",
+    "New.exists_measure_laplace_eq",
+    "New.eventuallyEq_of_eq_far_right",
+    "New.exists_Ioi_subset_integrableExpSet_of_analyticAt",
+    "New.exists_Ioi_subset_integrableExpSet",
+    "New.IsPolar.landau"
+  ],
+  "obligation_count": 7,
+  "proof_loc": 156,
+  "kernel_upstream": [
+    "RHV2_098"
+  ]
+}

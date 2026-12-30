@@ -1,0 +1,45 @@
+{
+  "modules": [
+    "Lib.General.LinearAlgebra.Eigenvalues"
+  ],
+  "upstream": [
+    "Lib.Base",
+    "Lib.General.Groups.CongruenceSubgroups",
+    "Lib.Speed"
+  ],
+  "required": {
+    "Lib.General.LinearAlgebra.Eigenvalues": [
+      "New.Variety.exists_words_comb_eq_zero",
+      "New.amitsur_charpoly_mem_of_span",
+      "New.apply_mem_iInf_maxGenEigenspace_of_commute",
+      "New.apply_mem_inf_iInf_maxGenEigenspace_of_commute_restrict",
+      "New.charpoly_eq_mul_of_trace_pow_add",
+      "New.charpoly_smul_coeff",
+      "New.det_aeval_neg_eq_prod_roots",
+      "New.det_one_sub_smul_eq_prod_roots",
+      "New.det_one_sub_smul_eq_prod_roots_of_isAlgClosed",
+      "New.eq_zero_of_pow_apply_eq_zero_of_mem_maxGenEigenspace",
+      "New.exists_adjugate_of_charpoly_mem",
+      "New.exists_antitone_of_swap",
+      "New.exists_eigencharacter",
+      "New.exists_eigencharacter_of_ne_bot",
+      "New.exists_eigenvector_and_forall_eigenvalue_eq",
+      "New.exists_eigenvector_mem_range_of_commute",
+      "New.exists_eigenvector_of_commute",
+      "New.exists_eigenvector_of_functional",
+      "New.exists_eigenvector_of_trace_identity",
+      "New.exists_eigenvector_of_trace_mul_eq",
+      "New.exists_pow_sub_smul_mul_eq_zero_of_commute",
+      "New.isConj_diagonal_of_isRoot_charpoly",
+      "New.mk_mul_mem_traceIdentityMultipliers",
+      "New.sylvester_law_of_inertia",
+      "New.traceIdentityMultipliers",
+      "New.trace_eq_rank_of_isIdempotentElem",
+      "New.trace_mul_mul_eq_of_mul_eq_mul",
+      "New.trace_pow_eq_sum_roots",
+      "New.trace_restrict_iInf_maxGenEigenspace_ne_zero",
+      "New.trace_restrict_ne_zero",
+      "New.zero_sub_mul_mem_traceIdentityMultipliers"
+    ]
+  }
+}

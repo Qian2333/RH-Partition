@@ -1,0 +1,83 @@
+{
+  "title_en": "Faithfully Flat Descent of Almost Acyclicity on Perfect Algebras",
+  "title_zh": "完美代数上几乎无环性的忠实平坦下降",
+  "mathematical_techniques": [
+    "almost mathematics over the valuation ring OFlat",
+    "p-typical Witt vectors and the period ring Ainf",
+    "faithfully flat descent",
+    "cohomology of abstract abelian functors on étale-type sites",
+    "perfect algebras and their tilts",
+    "p-regularity and torsion-freeness of tensor products"
+  ],
+  "task_id": "RHV2_202",
+  "difficulty_tier": "L5",
+  "part": "Lib.PadicComparison",
+  "modules": [
+    "Lib.PadicComparison.Descent.AlmostDescent"
+  ],
+  "dag_layer": 11,
+  "upstream_interfaces": [
+    "RHV2_104",
+    "RHV2_181"
+  ],
+  "exported_targets": [
+    "New.Variety.Comparison.IsBijective.transfer",
+    "New.Variety.IsAcyclicOnPerfect",
+    "New.Variety.almostCoeff",
+    "New.Variety.instAlgebraAinfCarrierOFlat",
+    "New.Variety.instIsScalarTowerAinfOFlatCarrier",
+    "New.Variety.isAcyclicOnPerfect_almostCoeff",
+    "New.Variety.isSMulRegular_tensor_witt",
+    "New.Variety.tensorCoeff",
+    "New.Variety.wittConstCoeff"
+  ],
+  "required_targets": [
+    "New.Variety.MaxIdealFlat.exists_smul_eq",
+    "New.Variety.isSMulRegular_tensor_witt",
+    "New.Variety.exists_faithfullyFlat_padicTest",
+    "_private.Lib.PadicComparison.Descent.AlmostDescent.0.New.Variety.coeffMap_comp",
+    "_private.Lib.PadicComparison.Descent.AlmostDescent.0.New.Variety.coeffMap_id",
+    "_private.Lib.PadicComparison.Descent.AlmostDescent.0.New.Variety.tensorCoeffMap_comp",
+    "_private.Lib.PadicComparison.Descent.AlmostDescent.0.New.Variety.tensorCoeffMap_id",
+    "New.Variety.tensorPush_apply",
+    "New.Variety.tensorPush_comp",
+    "New.Variety.eq_of_tensorPush_eq",
+    "New.Variety.exists_repr_cech",
+    "New.Variety.one_tmul_eq_zero_of_tensorPush",
+    "_private.Lib.PadicComparison.Descent.AlmostDescent.0.New.Variety.exists_tensorPush_ne_zero_of_isChain",
+    "New.Variety.exists_maximal_tensorPush_ne_zero",
+    "New.Variety.exists_perfect_valuationRing_factor",
+    "New.Variety.tensorPush_quotient_ne_zero",
+    "New.Variety.faithfullyFlat_descent",
+    "New.Variety.exists_tensorPush_ne_zero_and_dvd_total",
+    "_private.Lib.PadicComparison.Descent.AlmostDescent.0.New.Variety.isCover_reprMap_of_forall_subsingleton",
+    "New.Variety.isCover_of_points",
+    "New.Variety.Comparison.IsBijective.transfer",
+    "_private.Lib.PadicComparison.Descent.AlmostDescent.0.New.Variety.exists_isPointwiseSurjective_and_isAcyclicAt",
+    "New.Variety.isAcyclicAt_perfectTilt",
+    "New.Variety.isAcyclicOnPerfect_almostCoeff",
+    "New.Variety.instIsScalarTowerAinfOFlatCarrier",
+    "New.Variety.MaxIdealTensor.isTorsionFree_of_isReduced",
+    "New.Variety.instIsScalarTower_lib",
+    "New.Variety.instIsScalarTowerCarrierObjCommAlgPerfectRing"
+  ],
+  "obligation_count": 28,
+  "proof_loc": 503,
+  "kernel_upstream": [
+    "RHV2_008",
+    "RHV2_009",
+    "RHV2_026",
+    "RHV2_049",
+    "RHV2_065",
+    "RHV2_072",
+    "RHV2_082",
+    "RHV2_083",
+    "RHV2_092",
+    "RHV2_104",
+    "RHV2_107",
+    "RHV2_111",
+    "RHV2_134",
+    "RHV2_160",
+    "RHV2_181"
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "title_en": "Peaks away from the cusp and first minima of adelic lattices",
+  "title_zh": "远离尖点的峰点与 adelic 格的第一极小值",
+  "mathematical_techniques": [
+    "holomorphic discrete series of unitary groups",
+    "adelic automorphic forms of rapid decay and level structure",
+    "transvections and unitary-triangular factorization of matrices",
+    "geometry of numbers and first minima of lattices",
+    "CM number fields and weights at infinite places",
+    "sup-norm peak estimates for holomorphic functions"
+  ],
+  "task_id": "RHV2_603",
+  "difficulty_tier": "L4",
+  "part": "Lib.DiscreteSeries",
+  "modules": [
+    "Lib.DiscreteSeries.Holomorphic.PeaksAwayFromCusp"
+  ],
+  "dag_layer": 30,
+  "upstream_interfaces": [
+    "RHV2_589"
+  ],
+  "exported_targets": [
+    "New.Rows.IsPeak",
+    "New.Rows.IsPeak.le_firstMinimum",
+    "New.Rows.IsPeak.ne_zero",
+    "New.Rows.IsPeak.norm_le",
+    "New.Rows.IsPeak.of_norm_le",
+    "New.Rows.exists_isPeak_of_mem_rapidOfLevel"
+  ],
+  "required_targets": [
+    "New.Rows.exists_int_separating",
+    "New.Rows.sum_filter_lt_add_one",
+    "New.Rows.transvection_gram",
+    "New.Rows.exists_unitary_mul_triangular_of_pos",
+    "New.Rows.sum_mul_le_of_sign_mul_nonneg",
+    "New.Rows.sum_mul_le_of_sign_mul_nonpos",
+    "New.Rows.one_sub_mul_sum_filter_pos",
+    "New.Rows.sum_log_sub_log_eq",
+    "New.Rows.mul_log_sub_log_nonneg",
+    "New.Rows.exists_unitary_mul_triangular",
+    "New.Rows.transvection_mul",
+    "New.Rows.exists_unitary_mul_triangular_upperHalfPlane",
+    "New.Rows.norm_I_le_of_periodic",
+    "New.Rows.IsPeak.norm_le",
+    "New.Rows.IsPeak.ne_zero",
+    "New.Rows.IsPeak.of_norm_le",
+    "New.Rows.exists_isPeak",
+    "New.Rows.exists_isPeak_of_mem_rapidOfLevel",
+    "New.Rows.tendsto_prod_div_sqrt_atImInfty",
+    "New.Rows.norm_le_of_transvection_invariant",
+    "New.Rows.ofMatrix_transvection_mem_Gamma",
+    "New.Rows.ofMatrix_transvection_snd_mem_principalLevel",
+    "New.Rows.IsPeak.le_firstMinimum"
+  ],
+  "obligation_count": 23,
+  "proof_loc": 369,
+  "kernel_upstream": [
+    "RHV2_002",
+    "RHV2_014",
+    "RHV2_033",
+    "RHV2_061",
+    "RHV2_066",
+    "RHV2_090",
+    "RHV2_116",
+    "RHV2_189",
+    "RHV2_207",
+    "RHV2_234",
+    "RHV2_242",
+    "RHV2_276",
+    "RHV2_291",
+    "RHV2_357",
+    "RHV2_477",
+    "RHV2_589"
+  ]
+}

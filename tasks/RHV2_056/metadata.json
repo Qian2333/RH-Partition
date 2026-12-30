@@ -1,0 +1,70 @@
+{
+  "title_en": "Sublevel growth bounds, cocompact integrability, and L2-contraction for product kernels",
+  "title_zh": "次水平集增长界、余紧可积性与乘积核的 L2 压缩",
+  "mathematical_techniques": [
+    "Product measures and factorization of integrals",
+    "Negative moment estimates from sublevel set growth",
+    "ENNReal-valued integration and norm estimates",
+    "Integration of functions invariant under cocompact subgroups",
+    "Parameter-dependent integration and measurability",
+    "L2-contraction bounds for families of kernels",
+    "Unit groups of topological monoids and continuity at units"
+  ],
+  "task_id": "RHV2_056",
+  "difficulty_tier": "L2",
+  "part": "Lib.General",
+  "modules": [
+    "Lib.General.Measure.IntegralOperators"
+  ],
+  "dag_layer": 4,
+  "upstream_interfaces": [
+    "RHV2_022"
+  ],
+  "exported_targets": [
+    "New.DiscreteSeries.integral_rpow_neg_le_of_measure_le",
+    "New.IsL2Contraction",
+    "New.IsL2Contraction.pi",
+    "New.continuousAt_unitOrOne",
+    "New.enorm_toReal_smul_le",
+    "New.integrable_of_isCocompact",
+    "New.integrable_toReal_smul",
+    "New.integral_rpow_neg_le_of_measure_sublevel_le",
+    "New.isCocompact_prod",
+    "New.lintegral_pi_prod",
+    "New.lintegral_rpow_neg_le_of_measure_sublevel_le",
+    "New.measurable_integral",
+    "New.measurePreserving_curry",
+    "New.measurePreserving_flip",
+    "New.measurePreserving_sigma",
+    "New.padTuple",
+    "New.unitOrOne",
+    "New.unitOrOne_val"
+  ],
+  "required_targets": [
+    "New.measurePreserving_sigma",
+    "New.measurePreserving_curry",
+    "New.measurePreserving_flip",
+    "New.lintegral_Ioc_rpow_sub_one",
+    "New.lintegral_rpow_neg_le_of_measure_sublevel_le",
+    "New.integrable_rpow_neg_of_measure_sublevel_le",
+    "New.integral_rpow_neg_le_of_measure_sublevel_le",
+    "New.DiscreteSeries.integral_rpow_neg_le_of_measure_le",
+    "New.integrable_of_isCocompact",
+    "New.isCocompact_prod",
+    "New.lintegral_pi_prod",
+    "New.enorm_toReal_smul_le",
+    "New.integrable_toReal_smul",
+    "New.measurable_integral",
+    "New.IsL2Contraction.prod",
+    "New.IsL2Contraction.of_comp_equiv",
+    "New.IsL2Contraction.pi_fin",
+    "New.IsL2Contraction.pi",
+    "New.unitOrOne_val",
+    "New.continuousAt_unitOrOne"
+  ],
+  "obligation_count": 20,
+  "proof_loc": 217,
+  "kernel_upstream": [
+    "RHV2_022"
+  ]
+}

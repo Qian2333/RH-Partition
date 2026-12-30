@@ -1,0 +1,55 @@
+{
+  "title_en": "Descent of clopen basic opens and ZMod l-valued locally constant functions along a square of rings",
+  "title_zh": "沿环方块的开闭基本开集与 ZMod ℓ 值局部常值函数的下降",
+  "mathematical_techniques": [
+    "commutative algebra of integral ring extensions",
+    "clopen subsets of prime spectra and principal basic opens",
+    "descent and gluing along squares of rings",
+    "locally constant functions on prime spectra",
+    "cyclotomic polynomials and roots of unity in absolutely integrally closed rings",
+    "idempotent lifting modulo ideals"
+  ],
+  "task_id": "RHV2_129",
+  "difficulty_tier": "L4",
+  "part": "Lib.Cohomology",
+  "modules": [
+    "Lib.Cohomology.ProperBaseChange.LineCharts"
+  ],
+  "dag_layer": 8,
+  "upstream_interfaces": [
+    "RHV2_050",
+    "RHV2_111"
+  ],
+  "exported_targets": [
+    "New.Variety.IsLineChartCase",
+    "New.Variety.exists_eq_basicOpen_of_isClopen_of_preimage_eq",
+    "New.Variety.exists_eq_locConstSpec_map_sub_map"
+  ],
+  "required_targets": [
+    "New.Variety.eventually_mem_span_closure",
+    "_private.Lib.Cohomology.ProperBaseChange.LineCharts.0.New.Variety.eventually_zpow_mul_mem_range",
+    "_private.Lib.Cohomology.ProperBaseChange.LineCharts.0.New.Variety.mem_span_range_zpowers_of_mem_adjoin",
+    "_private.Lib.Cohomology.ProperBaseChange.LineCharts.0.New.Variety.exists_finset_subset_span_of_isIntegral",
+    "_private.Lib.Cohomology.ProperBaseChange.LineCharts.0.New.Variety.exists_pow_le_of_mul_le",
+    "_private.Lib.Cohomology.ProperBaseChange.LineCharts.0.New.Variety.exists_pow_smul_mem_range_of_pow_succ_smul_mem_range",
+    "_private.Lib.Cohomology.ProperBaseChange.LineCharts.0.New.Variety.Icc_subset_Icc_union_Icc_union_Icc",
+    "New.Variety.exists_isNoetherian_pow_le_fg",
+    "New.Variety.exists_common_lift_of_isIdempotentElem",
+    "New.Variety.exists_pow_eq_mul_of_local",
+    "_private.Lib.Cohomology.ProperBaseChange.LineCharts.0.New.Variety.isPrimitiveRoot_map_of_isRoot_cyclotomic",
+    "_private.Lib.Cohomology.ProperBaseChange.LineCharts.0.New.Variety.exists_locallyConstant_sub_pow_mem_of_pow_eq_one",
+    "New.Variety.exists_locallyConstant_eq_sub_of_pow_eq_mul",
+    "_private.Lib.Cohomology.ProperBaseChange.LineCharts.0.New.Variety.exists_pow_eq_mul_of_away",
+    "New.Variety.exists_eq_basicOpen_of_isClopen_of_preimage_eq",
+    "New.Variety.exists_eq_locConstSpec_map_sub_map"
+  ],
+  "obligation_count": 16,
+  "proof_loc": 408,
+  "kernel_upstream": [
+    "RHV2_008",
+    "RHV2_009",
+    "RHV2_026",
+    "RHV2_050",
+    "RHV2_111"
+  ]
+}

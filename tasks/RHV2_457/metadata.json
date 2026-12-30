@@ -1,0 +1,72 @@
+{
+  "title_en": "Level-invariant adelic test functions and a majorant sum bound over a CM field",
+  "title_zh": "CM 域上的水平不变阿代尔测试函数与控制函数求和估计",
+  "mathematical_techniques": [
+    "Adelic groups and restricted products over number fields",
+    "Level subgroups and congruence conditions at finite places",
+    "Haar measure and translation-invariant integration",
+    "Archimedean norm estimates for unitary sign groups",
+    "Height functions and lattice geometry for adelic groups",
+    "Majorant functions and summability of kernel expansions"
+  ],
+  "task_id": "RHV2_457",
+  "difficulty_tier": "L2",
+  "part": "Lib.Adelic",
+  "modules": [
+    "Lib.Adelic.TraceFormula.KernelBound"
+  ],
+  "dag_layer": 23,
+  "upstream_interfaces": [
+    "RHV2_293",
+    "RHV2_314",
+    "RHV2_435"
+  ],
+  "exported_targets": [
+    "New.Space.exists_tsum_majorant_le",
+    "New.Space.instCountableGeneralLinearGroup",
+    "New.Space.majorant",
+    "New.TestFunction.exists_isLevel_invariant"
+  ],
+  "required_targets": [
+    "New.tsum_mul_measure_le_lintegral",
+    "New.TestFunction.exists_isLevel_invariant",
+    "New.norm_le_two_of_norm_sub_one_le",
+    "New.norm_mul_inv_sub_one_le",
+    "New.mem_levelBox",
+    "New.measurableSet_levelBox",
+    "New.exists_le_mul_volume_levelBox",
+    "New.Space.mulVec_eq_self_of_norm_sub_one_le",
+    "New.Space.exists_eq_one_of_norm_sub_one_le",
+    "New.Space.exists_levelBox_disjoint",
+    "New.Space.majorant_le_mul_majorant_mul",
+    "New.Space.integrable_majorant",
+    "New.Space.exists_tsum_majorant_le",
+    "New.Space.instCountableGeneralLinearGroup"
+  ],
+  "obligation_count": 14,
+  "proof_loc": 194,
+  "kernel_upstream": [
+    "RHV2_002",
+    "RHV2_014",
+    "RHV2_033",
+    "RHV2_039",
+    "RHV2_046",
+    "RHV2_061",
+    "RHV2_071",
+    "RHV2_073",
+    "RHV2_084",
+    "RHV2_189",
+    "RHV2_198",
+    "RHV2_207",
+    "RHV2_214",
+    "RHV2_291",
+    "RHV2_293",
+    "RHV2_308",
+    "RHV2_314",
+    "RHV2_334",
+    "RHV2_357",
+    "RHV2_365",
+    "RHV2_435",
+    "RHV2_468"
+  ]
+}

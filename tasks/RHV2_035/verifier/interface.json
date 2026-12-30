@@ -1,0 +1,31 @@
+{
+  "modules": [
+    "Lib.General.NumberTheory.FrobeniusOrbits"
+  ],
+  "upstream": [
+    "Lib.Adelic.Adeles.Basic",
+    "Lib.Base",
+    "Lib.Speed"
+  ],
+  "required": {
+    "Lib.General.NumberTheory.FrobeniusOrbits": [
+      "New.DiscreteSeries.zpow_sum_of_ne_zero",
+      "New.HasPrimitiveRoot5040.exists_sq_eq_q_of_inert",
+      "New.HasPrimitiveRoot5040.isSplit_of_two_mem",
+      "New.algebraMap_pow_card_pred_eq_one",
+      "New.aroots_eq_frobenius_orbit",
+      "New.aroots_pow_eq_frobenius_orbit",
+      "New.card_selfAdjoint",
+      "New.exists_pow_card_pow_eq_of_root",
+      "New.exists_sq_eq_q_of_star_eq",
+      "New.finite_prime_q_star_eq",
+      "New.isSplit_of_q_prime",
+      "New.pow_pred_eq_one_iff",
+      "New.pow_pred_eq_one_iff._simp_1",
+      "New.root_pow_card_pow_eq_iff_modEq",
+      "New.root_pow_card_pow_eq_self_iff",
+      "New.sum_eq_add_sum_units",
+      "New.two_notMem_of_star_eq"
+    ]
+  }
+}

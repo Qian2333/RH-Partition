@@ -1,0 +1,39 @@
+{
+  "modules": [
+    "Lib.Cohomology.Etale.EllAdicCohomology"
+  ],
+  "upstream": [
+    "Lib.Base",
+    "Lib.ClassField.GaloisCohomology.ContinuousCocycles",
+    "Lib.ClassField.Places.GaloisDefs",
+    "Lib.ClassField.Places.ProfiniteGalois",
+    "Lib.Cohomology.Etale.Basic",
+    "Lib.Cohomology.Etale.BijectiveComparisons",
+    "Lib.Cohomology.Etale.DenseSubfunctors",
+    "Lib.Cohomology.Etale.FilteredLimits",
+    "Lib.General.Algebra.AbsIntegrallyClosed",
+    "Lib.General.Algebra.AdicCompletion",
+    "Lib.General.Algebra.CohomologyBaseChange",
+    "Lib.General.Algebra.LongExactSequences",
+    "Lib.PadicComparison.Completion",
+    "Lib.PadicComparison.Descent.TestCategory",
+    "Lib.PadicHodge.PeriodRings.Ainf",
+    "Lib.PadicHodge.PeriodRings.AxTheorem",
+    "Lib.Speed"
+  ],
+  "required": {
+    "Lib.Cohomology.Etale.EllAdicCohomology": [
+      "New.Variety.IsCohomEquiv.bijective_ellAdicPull",
+      "New.Variety.ellAdicCoeff",
+      "New.Variety.ellAdicCohom",
+      "New.Variety.ellAdicCohom.galoisAction",
+      "New.Variety.ellAdicCohom.map_galoisAction",
+      "New.Variety.ellAdicPull",
+      "New.Variety.ellAdicPull.comp",
+      "New.Variety.exists_ellAdicCoeff_modShortExact",
+      "New.Variety.exists_ellAdicCoeff_modShortExact_pow",
+      "New.Variety.finite_H_ellAdicCoeff",
+      "New.Variety.geomPoints"
+    ]
+  }
+}

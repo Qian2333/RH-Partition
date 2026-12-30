@@ -1,0 +1,59 @@
+{
+  "title_en": "Averaging Matrix in Defect Conditions with Divisible Pairing Error",
+  "title_zh": "缺陷条件中的平均化矩阵与可整除配对误差",
+  "mathematical_techniques": [
+    "Duality for multivariate polynomial rings",
+    "Tensor constructions over cyclic index sets",
+    "Frobenius substitution operators on exponent matrices",
+    "Valuation-theoretic divisibility estimates",
+    "Weights on multi-indices and defect thresholds",
+    "Elementary divisor bounds for integral matrices"
+  ],
+  "task_id": "RHV2_257",
+  "difficulty_tier": "L3",
+  "part": "New.UpperBound",
+  "modules": [
+    "New.UpperBound.ElementaryDivisors.AveragingMap"
+  ],
+  "dag_layer": 13,
+  "upstream_interfaces": [
+    "RHV2_097",
+    "RHV2_233"
+  ],
+  "exported_targets": [
+    "New.FrobeniusCycle.exists_average_mem_defectConditions_and_dvd_sub"
+  ],
+  "required_targets": [
+    "New.map_eq_sum_coeff_mul",
+    "New.dvd_map_of_forall_monomial",
+    "New.tensorDual_prod_rename",
+    "New.tensorDual_monomial",
+    "New.tensorDual_eq_sum",
+    "New.tensorDual_evalAtOne",
+    "New.map_tensorDualExcept",
+    "New.exists_of_not_dvd_coeff_tensorDualExcept",
+    "New.tensorDualExcept_mem_restrictTotalDegree",
+    "New.FrobeniusCycle.frobContraction_evalAtOne",
+    "New.FrobeniusCycle.letterRep_mul_frobContraction",
+    "New.FrobeniusCycle.map_contractOtherCopies",
+    "New.FrobeniusCycle.map_contractOtherCopies_one",
+    "New.FrobeniusCycle.conjSubst_contractOtherCopies_one",
+    "New.FrobeniusCycle.contractOtherCopies_one_mem_restrictTotalDegree",
+    "New.FrobeniusCycle.abs_weight_div_sub_defect_le",
+    "New.FrobeniusCycle.lt_weight_and_lt_defect_of_not_dvd_coeff_contractOtherCopies",
+    "New.FrobeniusCycle.partialAverage_empty",
+    "New.FrobeniusCycle.partialAverage_univ_mulVec_mem_defectConditions",
+    "New.FrobeniusCycle.pow_dvd_pairing_partialAverage_insert_sub",
+    "New.FrobeniusCycle.exists_average_mem_defectConditions_and_dvd_sub"
+  ],
+  "obligation_count": 21,
+  "proof_loc": 244,
+  "kernel_upstream": [
+    "RHV2_007",
+    "RHV2_031",
+    "RHV2_059",
+    "RHV2_060",
+    "RHV2_097",
+    "RHV2_233"
+  ]
+}

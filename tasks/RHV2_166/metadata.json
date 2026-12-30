@@ -1,0 +1,61 @@
+{
+  "title_en": "Moment bounds and Schwartz-vector preservation for slice maps of mixed Fock models",
+  "title_zh": "混合Fock模型切片映射的矩估计与Schwartz向量保持性",
+  "mathematical_techniques": [
+    "Fock space representations of Heisenberg-Weil type",
+    "weighted Gaussian moment bounds",
+    "Schwartz vector seminorm estimates",
+    "Fourier transform decay on Euclidean space",
+    "smooth compactly supported amplitudes",
+    "intertwining relations for Heisenberg operators"
+  ],
+  "task_id": "RHV2_166",
+  "difficulty_tier": "L2",
+  "part": "Lib.Weil",
+  "modules": [
+    "Lib.Weil.MixedModel.FockSections"
+  ],
+  "dag_layer": 9,
+  "upstream_interfaces": [
+    "RHV2_136",
+    "RHV2_143"
+  ],
+  "exported_targets": [
+    "New.Fock.MixedModel",
+    "New.Fock.MixedModel.I",
+    "New.Fock.MixedModel.K",
+    "New.Fock.MixedModel.L",
+    "New.Fock.MixedModel.exists_decomp",
+    "New.Fock.MixedModel.exists_fockMoment_slice_le",
+    "New.Fock.MixedModel.exists_isSchwartzVector_slice_eq",
+    "New.Fock.MixedModel.isSchwartzVector_slice",
+    "New.Fock.MixedModel.mk",
+    "New.Fock.MixedModel.slice",
+    "New.Fock.MixedModel.slice_realHeisenbergOp",
+    "New.Fock.MixedModel.slice_vac"
+  ],
+  "required_targets": [
+    "New.Fock.MixedModel.exists_fockMoment_slice_le",
+    "New.Fock.MixedModel.isSchwartzVector_slice",
+    "_private.Lib.Weil.MixedModel.FockSections.0.New.Fock.realHeisenbergOp_vacVector_apply",
+    "New.Fock.exists_smooth_exponent_coherent",
+    "New.Fock.exists_norm_fourier_coherent_le",
+    "New.Fock.lintegral_fockMoment_realHeisenbergOp_fourier_ne_top",
+    "_private.Lib.Weil.MixedModel.FockSections.0.New.Fock.realHeisenberg_β_eq_fourierChar",
+    "New.Fock.MixedModel.exists_isSchwartzVector_slice_eq"
+  ],
+  "obligation_count": 8,
+  "proof_loc": 227,
+  "kernel_upstream": [
+    "RHV2_011",
+    "RHV2_014",
+    "RHV2_033",
+    "RHV2_051",
+    "RHV2_073",
+    "RHV2_075",
+    "RHV2_095",
+    "RHV2_116",
+    "RHV2_136",
+    "RHV2_143"
+  ]
+}

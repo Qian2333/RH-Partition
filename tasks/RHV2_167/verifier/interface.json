@@ -1,0 +1,28 @@
+{
+  "modules": [
+    "New.Reduction.Zeros.Criterion"
+  ],
+  "upstream": [
+    "Lib.Adelic.Adeles.AdditiveCharacter",
+    "Lib.Adelic.Adeles.Basic",
+    "Lib.Adelic.QuotientMeasure.Basic",
+    "Lib.Analytic.DirichletTheta",
+    "Lib.Analytic.EntireLFunction",
+    "Lib.Analytic.Landau",
+    "Lib.Analytic.PolyaVinogradov",
+    "Lib.Analytic.QuadraticTwist",
+    "Lib.Analytic.ZeroSymmetry",
+    "Lib.Base",
+    "Lib.General.Groups.CongruenceSubgroups",
+    "Lib.General.Measure.IdempotentKernel",
+    "Lib.General.NumberTheory.EmbeddingsAndDifferent",
+    "Lib.General.NumberTheory.ImaginaryQuadraticField",
+    "Lib.Speed",
+    "New.Reduction.Zeros.PrimeError"
+  ],
+  "required": {
+    "New.Reduction.Zeros.Criterion": [
+      "New.LFunction_ne_zero_of_primeRemainder_le"
+    ]
+  }
+}

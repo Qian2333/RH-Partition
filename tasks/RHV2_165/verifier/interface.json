@@ -1,0 +1,61 @@
+{
+  "modules": [
+    "Lib.Weil.Fock.PolynomialVectors"
+  ],
+  "upstream": [
+    "Lib.Adelic.Adeles.AdditiveCharacter",
+    "Lib.Adelic.Adeles.Basic",
+    "Lib.Adelic.Hecke.Basic",
+    "Lib.Adelic.QuotientMeasure.Basic",
+    "Lib.Base",
+    "Lib.Cohomology.Etale.Basic",
+    "Lib.DiscreteSeries.FlenstedJensen.Defs",
+    "Lib.DiscreteSeries.Haar.CayleyChart",
+    "Lib.DiscreteSeries.Rigidity.RepresentationsAndCasimirs",
+    "Lib.DiscreteSeries.Theta.FockDualPair",
+    "Lib.GLn.SchurModule.Basic",
+    "Lib.General.Algebra.AbsIntegrallyClosed",
+    "Lib.General.Algebra.MultivariatePolynomials",
+    "Lib.General.Analysis.FourierTransforms",
+    "Lib.General.Analysis.GaussianIntegral",
+    "Lib.General.Analysis.HolomorphicIntegrals",
+    "Lib.General.Groups.BesselGroups",
+    "Lib.General.Groups.CongruenceSubgroups",
+    "Lib.General.LinearAlgebra.HermitianMatrices",
+    "Lib.General.LinearAlgebra.IntegralLattices",
+    "Lib.General.LinearAlgebra.MatricesNearIdentity",
+    "Lib.General.Measure.HaarModulus",
+    "Lib.General.Measure.HaarNormalisation",
+    "Lib.General.Measure.IdempotentKernel",
+    "Lib.General.Measure.IntegralOperators",
+    "Lib.General.Topology",
+    "Lib.Shimura.ComplexTheta.AppellHumbertData",
+    "Lib.Speed",
+    "Lib.Weil.Construction.HeisenbergModel",
+    "Lib.Weil.Construction.WeilOperators",
+    "Lib.Weil.Fock.Basic",
+    "Lib.Weil.Fock.WeightedNorms"
+  ],
+  "required": {
+    "Lib.Weil.Fock.PolynomialVectors": [
+      "New.Fock.denseRange_polyVector",
+      "New.Fock.fockInner_X_mul",
+      "New.Fock.fockInner_polyVector",
+      "New.Fock.fockInner_polyVector_monomial",
+      "New.Fock.fockMatrixCoeff",
+      "New.Fock.fockMatrixCoeff_lowerOp",
+      "New.Fock.fockMatrixCoeff_raiseOp",
+      "New.Fock.fockMatrixCoeff_raiseOp_lowerOp",
+      "New.Fock.hasDerivAt_realWeil",
+      "New.Fock.realWeil_vacVector_apply_zero",
+      "_private.Lib.Weil.Fock.PolynomialVectors.0.MvPolynomial.sesqForm_apply_eq_zero_of_mul_X_eq_pderiv",
+      "_private.Lib.Weil.Fock.PolynomialVectors.0.New.Fock.differentiableAt_realWeil_polyVector",
+      "_private.Lib.Weil.Fock.PolynomialVectors.0.New.Fock.fockInner_lowerOp_eq_of_hasDerivAt",
+      "_private.Lib.Weil.Fock.PolynomialVectors.0.New.Fock.fockInner_raiseOp_eq_of_hasDerivAt",
+      "_private.Lib.Weil.Fock.PolynomialVectors.0.New.Fock.fockMatrixCoeff_heisenbergDeriv_single",
+      "_private.Lib.Weil.Fock.PolynomialVectors.0.New.Fock.hasDerivAt_det_posProj_add_mul",
+      "_private.Lib.Weil.Fock.PolynomialVectors.0.New.Fock.star_mul_sign_eq_neg_sign_mul_of_hasDerivAt",
+      "_private.Lib.Weil.Fock.PolynomialVectors.0.New.Fock.valueAt_zero_polyVector_glOp_one"
+    ]
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "modules": [
+    "Lib.General.Algebra.CartanMap"
+  ],
+  "upstream": [
+    "Lib.Base",
+    "Lib.ClassField.GaloisCohomology.ContinuousCocycles",
+    "Lib.ClassField.Places.GaloisDefs",
+    "Lib.Speed"
+  ],
+  "required": {
+    "Lib.General.Algebra.CartanMap": [
+      "New.DiscreteModule.FiniteKilledFixedInj",
+      "New.DiscreteModule.FiniteKilledFixedInj.diagonalPermModule",
+      "New.DiscreteModule.FiniteKilledFixedInj.finite",
+      "New.DiscreteModule.FiniteKilledFixedInj.injective",
+      "New.DiscreteModule.FiniteKilledFixedInj.isHigmanProjective_of_coprime",
+      "New.DiscreteModule.FiniteKilledFixedInj.left_of_isShortExact",
+      "New.DiscreteModule.FiniteKilledFixedInj.mk",
+      "New.DiscreteModule.FiniteKilledFixedInj.nsmul_eq_zero",
+      "New.DiscreteModule.FiniteKilledFixedInj.right_of_isShortExact",
+      "New.DiscreteModule.FiniteKilledFixedInj.trivialOn",
+      "New.DiscreteModule.IsHigmanProjective",
+      "New.DiscreteModule.IsMultiplicative",
+      "New.DiscreteModule.IsMultiplicative.eq_one_of_eq_one_on_isHigmanProjective",
+      "New.DiscreteModule.TrivialOn",
+      "New.DiscreteModule.TrivialOn.conj_apply_eq_of_mk_eq",
+      "New.DiscreteModule.TrivialOn.isHigmanProjective_iff",
+      "New.DiscreteModule.apply_diagonalPermModule_eq_of_affine",
+      "New.DiscreteModule.apply_eq_of_equiv",
+      "New.DiscreteModule.apply_restrictAlong_eq_of_inv_mul_mem",
+      "New.DiscreteModule.devissage_induction",
+      "New.DiscreteModule.diagonalPermModule",
+      "New.DiscreteModule.eq_one_of_prod_quotient",
+      "New.DiscreteModule.exists_diagonalPermModule_isHigmanProjective",
+      "New.DiscreteModule.exists_isShortExact_permModule",
+      "New.DiscreteModule.exists_normal_pow_mem_not_dvd_card",
+      "New.DiscreteModule.exists_open_sylow",
+      "New.DiscreteModule.hyperplaneAction",
+      "New.DiscreteModule.hyperplaneAction_toPerm_apply",
+      "New.DiscreteModule.hyperplaneAction_toPerm_sub",
+      "New.DiscreteModule.isHigmanProjective_diagonalPermModule",
+      "New.DiscreteModule.isHigmanProjective_of_coprime_index",
+      "New.DiscreteModule.orbitCompl",
+      "New.DiscreteModule.permModule",
+      "New.DiscreteModule.perm_pow_eq_one_of_map_sub",
+      "New.DiscreteModule.sumValuesHom",
+      "New.DiscreteModule.sum_hyperplaneAction_toPerm_apply_one"
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "modules": [
+    "New.Reduction.Zeros.PrimeError"
+  ],
+  "upstream": [
+    "Lib.Adelic.Adeles.AdditiveCharacter",
+    "Lib.Adelic.Adeles.Basic",
+    "Lib.Adelic.QuotientMeasure.Basic",
+    "Lib.Analytic.EntireLFunction",
+    "Lib.Base",
+    "Lib.General.Groups.CongruenceSubgroups",
+    "Lib.General.Measure.IdempotentKernel",
+    "Lib.General.NumberTheory.EmbeddingsAndDifferent",
+    "Lib.General.NumberTheory.ImaginaryQuadraticField",
+    "Lib.Speed"
+  ],
+  "required": {
+    "New.Reduction.Zeros.PrimeError": [
+      "New.LSeries_lambdaKResidueClass",
+      "New.LSeries_lambdaKResidueClass_eq_add_logDerivMean",
+      "New.abs_lambdaKSum_exp_le",
+      "New.abs_primeRemainder_exp_le",
+      "New.analyticAt_logDerivMean_of_one_le_re",
+      "New.integral_primeRemainder",
+      "New.isPolar_primeRemainder",
+      "New.lambdaKResidueClass",
+      "New.lambdaKResidueClass.congr_simp",
+      "New.lambdaKResidueClass_le_two_mul",
+      "New.lambdaKResidueClass_le_two_mul_vonMangoldt",
+      "New.lambdaKResidueClass_nonneg",
+      "New.lambdaKResidueClass_nonneg_and_abs_le",
+      "New.lambdaKSum",
+      "New.logDerivMean",
+      "New.ofReal_re_logDerivMean_one",
+      "New.one_sub_chiK_mem_Icc",
+      "New.primeRemainder",
+      "New.primeRemainder_eq_sum",
+      "New.primeRemainder_eq_sum_posPart",
+      "New.re_logDerivMean_one",
+      "New.re_logDerivMean_one_eq_add_re_logDeriv",
+      "New.sum_vonMangoldt_div_le",
+      "New.tendsto_logDerivMean_residue",
+      "New.tendsto_sub_mul_logDerivMean"
+    ]
+  }
+}

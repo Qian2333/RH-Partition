@@ -1,0 +1,22 @@
+{
+  "modules": [
+    "Lib.General.Analysis.PackingAndSobolev"
+  ],
+  "upstream": [
+    "Lib.Adelic.QuotientMeasure.Basic",
+    "Lib.Base",
+    "Lib.General.Measure.IdempotentKernel",
+    "Lib.General.Measure.IntegralOperators",
+    "Lib.Speed"
+  ],
+  "required": {
+    "Lib.General.Analysis.PackingAndSobolev": [
+      "New.encard_le_of_separated",
+      "New.lintegral_sobolev_trace",
+      "New.sobolev_trace",
+      "New.sobolev_trace_cube",
+      "New.tsum_inv_pow_le_of_separated",
+      "New.tsum_le_of_separated"
+    ]
+  }
+}

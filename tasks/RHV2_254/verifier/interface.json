@@ -1,0 +1,55 @@
+{
+  "modules": [
+    "New.Reduction.Lattices.Colength"
+  ],
+  "upstream": [
+    "Lib.Adelic.Adeles.AdditiveCharacter",
+    "Lib.Adelic.Adeles.Basic",
+    "Lib.Adelic.Adeles.IdeleModulus",
+    "Lib.Adelic.Adeles.StrongApproximation",
+    "Lib.Adelic.Hecke.Basic",
+    "Lib.Adelic.QuotientMeasure.Basic",
+    "Lib.Adelic.Unitary.Defs",
+    "Lib.Adelic.Witt.WittTheorem",
+    "Lib.Base",
+    "Lib.ClassField.GaloisCohomology.ContinuousCocycles",
+    "Lib.ClassField.Places.GaloisDefs",
+    "Lib.ClassField.Places.Ideles",
+    "Lib.GaloisRep.BaseChange.Defs",
+    "Lib.GaloisRep.Hilbert90.TameActions",
+    "Lib.GaloisRep.Hilbert90.UnitaryGroups",
+    "Lib.General.Algebra.FittingIdealsAndLengths",
+    "Lib.General.Analysis.FourierTransforms",
+    "Lib.General.Groups.BesselGroups",
+    "Lib.General.Groups.CongruenceSubgroups",
+    "Lib.General.Groups.ProfiniteCharacters",
+    "Lib.General.LinearAlgebra.HermiteForm",
+    "Lib.General.LinearAlgebra.IntegralLattices",
+    "Lib.General.LinearAlgebra.MatrixPolynomials",
+    "Lib.General.Measure.HaarModulus",
+    "Lib.General.Measure.IdempotentKernel",
+    "Lib.General.NumberTheory.EmbeddingsAndDifferent",
+    "Lib.General.Topology",
+    "Lib.Speed",
+    "Lib.Weil.DualPair.Kronecker"
+  ],
+  "required": {
+    "New.Reduction.Lattices.Colength": [
+      "New.ColengthDvd",
+      "New.ColengthDvd.comap",
+      "New.ColengthDvd.comp",
+      "New.ColengthDvd.map",
+      "New.ColengthDvd.of_det_dvd",
+      "New.ColengthDvd.of_dvd",
+      "New.ColengthDvd.of_le",
+      "New.ColengthDvd.relLength_le",
+      "New.ColengthDvd.trans",
+      "New.IsOntoUpToColength",
+      "New.IsOntoUpToColength.exists_relLength_le",
+      "New.IsOntoUpToColength.prod",
+      "New.colengthDvd_inf_comap_span",
+      "New.colengthDvd_sup_span",
+      "New.colengthDvd_top_smul_top"
+    ]
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "title_en": "Frame fibres and Haar convolution bounds for Bessel data at a real place",
+  "title_zh": "实位点处 Bessel 数据的标架纤维与 Haar 卷积界",
+  "mathematical_techniques": [
+    "Hermitian linear algebra of isotropic, definite and dual column frames",
+    "Unitary groups and their unipotent subgroups at a real place",
+    "Haar measure and convolution of measures on real reductive groups",
+    "Fibre measures over Gram coordinates of column matrices",
+    "Change of variables in matrix-valued integrals",
+    "Bessel models of discrete series representations"
+  ],
+  "task_id": "RHV2_279",
+  "difficulty_tier": "L2",
+  "part": "Lib.DiscreteSeries",
+  "modules": [
+    "Lib.DiscreteSeries.Bessel.FrameFibre"
+  ],
+  "dag_layer": 15,
+  "upstream_interfaces": [
+    "RHV2_215",
+    "RHV2_262"
+  ],
+  "exported_targets": [
+    "New.LeGramFibre.mconv_embedH_le",
+    "New.LeGramFibre.mconv_fixerHaar_le",
+    "New.RealPlace.card_frame_add_card_free",
+    "New.RealPlace.conjTranspose_frameCols_mul_self",
+    "New.RealPlace.conjTranspose_freeCols_mul_self",
+    "New.RealPlace.fixerHaar",
+    "New.RealPlace.frameCols_gram_freeCols",
+    "New.RealPlace.instSFiniteSubtypeGeneralLinearGroupBesselIndexComplexMemSubgroupG₁FixerHaar",
+    "New.RealPlace.lintegral_eq_unipotent_coords",
+    "New.Shape.freeCols"
+  ],
+  "required_targets": [
+    "New.RealPlace.conjTranspose_definiteCols_mul_self",
+    "New.RealPlace.J₁_mul_definiteCols",
+    "New.RealPlace.embedH_mul_definiteCols",
+    "New.RealPlace.ae_map_mul_eq",
+    "New.RealPlace.leFibreMeasure_definiteCols",
+    "New.LeGramFibre.mconv_embedH_le",
+    "New.RealPlace.conjTranspose_frameCols_mul_self",
+    "New.RealPlace.conjTranspose_freeCols_mul_self",
+    "New.RealPlace.frameCols_gram_freeCols",
+    "New.RealPlace.card_frame_add_card_free",
+    "New.RealPlace.unipotentOf_mul_dualCols_add",
+    "New.RealPlace.lintegral_eq_unipotent_coords",
+    "New.RealPlace.leFibreMeasure_dualCols",
+    "New.LeGramFibre.mconv_fixerHaar_le",
+    "New.RealPlace.instSFiniteSubtypeGeneralLinearGroupBesselIndexComplexMemSubgroupG₁FixerHaar"
+  ],
+  "obligation_count": 15,
+  "proof_loc": 165,
+  "kernel_upstream": [
+    "RHV2_014",
+    "RHV2_017",
+    "RHV2_022",
+    "RHV2_031",
+    "RHV2_033",
+    "RHV2_046",
+    "RHV2_067",
+    "RHV2_084",
+    "RHV2_170",
+    "RHV2_215",
+    "RHV2_239",
+    "RHV2_262",
+    "RHV2_470"
+  ]
+}

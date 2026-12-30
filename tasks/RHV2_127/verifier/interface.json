@@ -1,0 +1,40 @@
+{
+  "modules": [
+    "Lib.ClassField.LocalDuality.KummerFiniteness"
+  ],
+  "upstream": [
+    "Lib.Adelic.Adeles.Basic",
+    "Lib.Adelic.Hecke.Basic",
+    "Lib.Adelic.Hecke.ClassSums",
+    "Lib.Adelic.QuotientMeasure.Basic",
+    "Lib.Base",
+    "Lib.ClassField.GaloisCohomology.ContinuousCocycles",
+    "Lib.ClassField.GaloisCohomology.KummerCyclicClasses",
+    "Lib.ClassField.GaloisCohomology.ShapiroCorestriction",
+    "Lib.ClassField.GaloisCohomology.TateIndexFormula",
+    "Lib.ClassField.Places.DecompositionCyclotomic",
+    "Lib.ClassField.Places.GaloisDefs",
+    "Lib.ClassField.Places.LocalFields",
+    "Lib.ClassField.Places.ProfiniteGalois",
+    "Lib.ClassField.Places.ValuationSubrings",
+    "Lib.General.Algebra.AdicCompletion",
+    "Lib.General.Groups.ProfiniteCharacters",
+    "Lib.General.Measure.IdempotentKernel",
+    "Lib.General.Topology",
+    "Lib.Speed"
+  ],
+  "required": {
+    "Lib.ClassField.LocalDuality.KummerFiniteness": [
+      "New.IsLocalGalois.card_ker_natCast_Z1_unitsModule",
+      "New.IsLocalGalois.card_kummer_cocycles",
+      "New.IsLocalGalois.exists_surjective_ord",
+      "New.IsLocalGalois.finite_Z1",
+      "New.IsLocalGalois.finite_ker_natCast_Z1_unitsModule",
+      "New.IsLocalGalois.finite_quotient_span_singleton",
+      "New.cokerKerIndex_local_units",
+      "New.eq_one_of_pow_eq_one_of_valuation_sub_lt",
+      "New.exists_local_root_near_one",
+      "New.exists_root_near_one"
+    ]
+  }
+}

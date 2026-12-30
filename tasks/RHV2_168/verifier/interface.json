@@ -1,0 +1,51 @@
+{
+  "modules": [
+    "New.Spanning.MainTerm.Frequencies"
+  ],
+  "upstream": [
+    "Lib.Adelic.Adeles.AdditiveCharacter",
+    "Lib.Adelic.Adeles.Basic",
+    "Lib.Adelic.Adeles.StrongApproximation",
+    "Lib.Adelic.Hecke.Basic",
+    "Lib.Adelic.QuotientMeasure.Basic",
+    "Lib.Adelic.Unitary.Defs",
+    "Lib.Base",
+    "Lib.ClassField.GaloisCohomology.ContinuousCocycles",
+    "Lib.ClassField.HeckeL.EulerProduct",
+    "Lib.ClassField.Places.GaloisDefs",
+    "Lib.ClassField.Places.Ideles",
+    "Lib.General.Analysis.FourierTransforms",
+    "Lib.General.Analysis.PackingAndSobolev",
+    "Lib.General.Groups.BesselGroups",
+    "Lib.General.Groups.CongruenceSubgroups",
+    "Lib.General.Groups.ProfiniteCharacters",
+    "Lib.General.LinearAlgebra.IntegralLattices",
+    "Lib.General.Measure.HaarModulus",
+    "Lib.General.Measure.IdempotentKernel",
+    "Lib.General.Measure.IntegralOperators",
+    "Lib.General.NumberTheory.EmbeddingsAndDifferent",
+    "Lib.General.Topology",
+    "Lib.Speed"
+  ],
+  "required": {
+    "New.Spanning.MainTerm.Frequencies": [
+      "New.denominator",
+      "New.denominator_ne_bot",
+      "New.exists_coset_label",
+      "New.exists_mem_algebraMap_eq_mul",
+      "New.mem_denominator",
+      "New.norm_lt_one_of_abs_lt",
+      "New.norm_sub_lt_one_of_squareIndex_eq",
+      "New.pairwise_half_le_norm_squareCorner_sub",
+      "New.squareCorner",
+      "New.squareIndex",
+      "New.squareIndex_squareCorner",
+      "New.sum_absNorm_inv_sq_le",
+      "New.sum_coset_weight_le",
+      "New.sum_height_inv_cube_le",
+      "New.sum_weight_corner_le",
+      "New.sum_weight_filter_denominator_eq_le",
+      "New.weight_le_weight_corner"
+    ]
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "modules": [
+    "Lib.Adelic.Unitary.GramMatrix"
+  ],
+  "upstream": [
+    "Lib.Adelic.Adeles.AdditiveCharacter",
+    "Lib.Adelic.Adeles.Basic",
+    "Lib.Adelic.Adeles.IdeleModulus",
+    "Lib.Adelic.Adeles.StrongApproximation",
+    "Lib.Adelic.Hecke.Basic",
+    "Lib.Adelic.QuotientMeasure.Basic",
+    "Lib.Adelic.Unitary.ComponentsAndBlockSums",
+    "Lib.Adelic.Unitary.Defs",
+    "Lib.Adelic.Witt.WittTheorem",
+    "Lib.Base",
+    "Lib.ClassField.GaloisCohomology.ContinuousCocycles",
+    "Lib.ClassField.Places.GaloisDefs",
+    "Lib.ClassField.Places.Ideles",
+    "Lib.GaloisRep.BaseChange.Defs",
+    "Lib.GaloisRep.Hilbert90.TameActions",
+    "Lib.GaloisRep.Hilbert90.UnitaryGroups",
+    "Lib.General.Analysis.FourierTransforms",
+    "Lib.General.Groups.BesselGroups",
+    "Lib.General.Groups.CongruenceSubgroups",
+    "Lib.General.Groups.ProfiniteCharacters",
+    "Lib.General.LinearAlgebra.HermiteForm",
+    "Lib.General.LinearAlgebra.IntegralLattices",
+    "Lib.General.LinearAlgebra.MatrixPolynomials",
+    "Lib.General.LinearAlgebra.PartnerAlgebra",
+    "Lib.General.Measure.HaarModulus",
+    "Lib.General.Measure.IdempotentKernel",
+    "Lib.General.NumberTheory.EmbeddingsAndDifferent",
+    "Lib.General.Topology",
+    "Lib.Speed",
+    "Lib.Weil.DualPair.Kronecker"
+  ],
+  "required": {
+    "Lib.Adelic.Unitary.GramMatrix": [
+      "New.G.adeleMatrix_ofMatrix",
+      "New.G.ofMatrix",
+      "New.Space.conjTranspose_J",
+      "New.Space.conjTranspose_mul_J_mul_swap",
+      "New.Space.isHermitian_J",
+      "New.Space.isUnit_J",
+      "New.Space.isUnit_J._simp_1",
+      "New.Space.map_J",
+      "New.Space.map_J_inv",
+      "New.Space.map_J_inv_mul_map_J",
+      "New.conjTranspose_map_toAdele",
+      "New.conjTranspose_stdForm",
+      "New.isUnit_stdForm",
+      "New.isUnit_stdForm._simp_1",
+      "New.stdForm_mul_self",
+      "New.stdForm_one"
+    ]
+  }
+}

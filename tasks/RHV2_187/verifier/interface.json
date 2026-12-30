@@ -1,0 +1,37 @@
+{
+  "modules": [
+    "New.Reduction.Zeros.PrimeNumberTheorem"
+  ],
+  "upstream": [
+    "Lib.Adelic.Adeles.AdditiveCharacter",
+    "Lib.Adelic.Adeles.Basic",
+    "Lib.Adelic.QuotientMeasure.Basic",
+    "Lib.Analytic.EntireLFunction",
+    "Lib.Analytic.PrimeNumberTheorem.LFunctionGrowth",
+    "Lib.Analytic.PrimeNumberTheorem.Tauberian",
+    "Lib.Analytic.PrimeNumberTheorem.ZeroFreeRegion",
+    "Lib.Base",
+    "Lib.General.Groups.CongruenceSubgroups",
+    "Lib.General.Measure.IdempotentKernel",
+    "Lib.General.NumberTheory.EmbeddingsAndDifferent",
+    "Lib.General.NumberTheory.ImaginaryQuadraticField",
+    "Lib.Speed",
+    "New.Reduction.Zeros.PrimeError"
+  ],
+  "required": {
+    "New.Reduction.Zeros.PrimeNumberTheorem": [
+      "New.abs_countError_le",
+      "New.abs_primeRemainder_exp_sub_le",
+      "New.abs_primeRemainder_sub_le",
+      "New.analyticAt_logDerivMean",
+      "New.countError",
+      "New.eventually_abs_primeRemainder_le",
+      "New.eventually_norm_logDerivMean_div_le",
+      "New.intervalIntegrable_countError_div_sq",
+      "New.norm_logDerivMean_le",
+      "New.primeRemainder_eq_integral_countError_sub",
+      "New.sum_Icc_vonMangoldt_le_six_mul",
+      "New.tendsto_primeRemainder"
+    ]
+  }
+}

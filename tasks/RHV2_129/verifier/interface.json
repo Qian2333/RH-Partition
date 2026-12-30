@@ -1,0 +1,40 @@
+{
+  "modules": [
+    "Lib.Cohomology.ProperBaseChange.LineCharts"
+  ],
+  "upstream": [
+    "Lib.Base",
+    "Lib.ClassField.GaloisCohomology.ContinuousCocycles",
+    "Lib.ClassField.Places.GaloisDefs",
+    "Lib.ClassField.Places.ProfiniteGalois",
+    "Lib.Cohomology.Etale.Basic",
+    "Lib.General.Algebra.AbsIntegrallyClosed",
+    "Lib.General.Algebra.AdicCompletion",
+    "Lib.General.Algebra.MultivariatePolynomials",
+    "Lib.PadicComparison.Descent.TestCategory",
+    "Lib.PadicHodge.PeriodRings.Ainf",
+    "Lib.PadicHodge.PeriodRings.AxTheorem",
+    "Lib.Speed"
+  ],
+  "required": {
+    "Lib.Cohomology.ProperBaseChange.LineCharts": [
+      "New.Variety.IsLineChartCase",
+      "New.Variety.eventually_mem_span_closure",
+      "New.Variety.exists_common_lift_of_isIdempotentElem",
+      "New.Variety.exists_eq_basicOpen_of_isClopen_of_preimage_eq",
+      "New.Variety.exists_eq_locConstSpec_map_sub_map",
+      "New.Variety.exists_isNoetherian_pow_le_fg",
+      "New.Variety.exists_locallyConstant_eq_sub_of_pow_eq_mul",
+      "New.Variety.exists_pow_eq_mul_of_local",
+      "_private.Lib.Cohomology.ProperBaseChange.LineCharts.0.New.Variety.Icc_subset_Icc_union_Icc_union_Icc",
+      "_private.Lib.Cohomology.ProperBaseChange.LineCharts.0.New.Variety.eventually_zpow_mul_mem_range",
+      "_private.Lib.Cohomology.ProperBaseChange.LineCharts.0.New.Variety.exists_finset_subset_span_of_isIntegral",
+      "_private.Lib.Cohomology.ProperBaseChange.LineCharts.0.New.Variety.exists_locallyConstant_sub_pow_mem_of_pow_eq_one",
+      "_private.Lib.Cohomology.ProperBaseChange.LineCharts.0.New.Variety.exists_pow_eq_mul_of_away",
+      "_private.Lib.Cohomology.ProperBaseChange.LineCharts.0.New.Variety.exists_pow_le_of_mul_le",
+      "_private.Lib.Cohomology.ProperBaseChange.LineCharts.0.New.Variety.exists_pow_smul_mem_range_of_pow_succ_smul_mem_range",
+      "_private.Lib.Cohomology.ProperBaseChange.LineCharts.0.New.Variety.isPrimitiveRoot_map_of_isRoot_cyclotomic",
+      "_private.Lib.Cohomology.ProperBaseChange.LineCharts.0.New.Variety.mem_span_range_zpowers_of_mem_adjoin"
+    ]
+  }
+}

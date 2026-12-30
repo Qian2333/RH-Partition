@@ -1,0 +1,41 @@
+{
+  "modules": [
+    "Lib.General.Geometry.GeometricPoints"
+  ],
+  "upstream": [
+    "Lib.Base",
+    "Lib.Cohomology.Etale.Basic",
+    "Lib.General.Algebra.AbsIntegrallyClosed",
+    "Lib.General.Geometry.DenseComplexPoints",
+    "Lib.General.Geometry.LineBundles",
+    "Lib.General.Geometry.ProjectiveSpace",
+    "Lib.General.Groups.CongruenceSubgroups",
+    "Lib.Shimura.AbelianScheme.Basic",
+    "Lib.Speed"
+  ],
+  "required": {
+    "Lib.General.Geometry.GeometricPoints": [
+      "New.AddObj.property_of_isOpenImmersion",
+      "New.AddObj.smoothOfRelativeDimension_of_fibres",
+      "New.IsDenseFamily.of_fibres",
+      "New.IsSeparatingFamily.prod",
+      "New.Variety.AllSpecializeTo",
+      "New.Variety.instGeometricallyReducedOfSmooth_lib",
+      "New.Variety.instIsIntegralLeftSchemeOfIsAlgClosedOfIsAbelianScheme",
+      "New.Variety.isReduced_of_algebra_etale",
+      "New.Variety.isReduced_of_etale",
+      "New.dense_smoothLocus_of_isDenseFamily",
+      "New.eventually_specializes_of_finite",
+      "New.exists_isStandardSmoothOfRelativeDimension",
+      "New.exists_point_mem",
+      "New.exists_point_over",
+      "New.exists_section_mem",
+      "New.isSeparatingFamily_stalk",
+      "New.smoothOfRelativeDimension_fromSpec_comp",
+      "New.stalkMap_injective_of_flat",
+      "New.stalk_eq_zero_of_dense",
+      "New.stalk_eq_zero_of_forall_factor",
+      "instFlatFromSpecStalk_lib"
+    ]
+  }
+}

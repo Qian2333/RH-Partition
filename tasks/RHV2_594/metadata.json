@@ -1,0 +1,78 @@
+{
+  "title_en": "Relative-length bounds and scaled cup-coboundaries on pairing sides of Kummer charts",
+  "title_zh": "Kummer 图表配对侧上的相对长度界与缩放杯积上边缘",
+  "mathematical_techniques": [
+    "Relative length of submodules over p-adic integer rings",
+    "Jump sets, jump multiplicities and window conditions on pairing sides",
+    "Kisin-type local parts and deep submodules of extension lattices",
+    "Frobenius-equivariant operators of controlled cost",
+    "p-adic valuation of factorials and cost sums",
+    "Cup products and scaled coboundaries in local duality"
+  ],
+  "task_id": "RHV2_594",
+  "difficulty_tier": "L5",
+  "part": "New.Congruences",
+  "modules": [
+    "New.Congruences.Lifting.FewLowJumps"
+  ],
+  "dag_layer": 29,
+  "upstream_interfaces": [
+    "RHV2_574"
+  ],
+  "exported_targets": [
+    "New.Lift.KummerChart.PairingSide.exists_relLength_le_and_isScaledCupCoboundary"
+  ],
+  "required_targets": [
+    "New.Lift.KummerChart.PairingSide.mem_locKisinPart_kerWithOrders_iff",
+    "New.Lift.KummerChart.PairingSide.mem_deepElements_iff_mem_range_and_invariantsMod",
+    "New.Lift.KummerChart.PairingSide.natCast_dvd_frobE_zero_pow_sub_frobE",
+    "New.Lift.KummerChart.PairingSide.exists_isOperatorOfCost_zero_mem_deepElements",
+    "New.Lift.KummerChart.PairingSide.exists_sub_mem_deepElements_of_smul_sub_mem",
+    "New.Lift.KummerChart.PairingSide.exists_isOperatorOfCost_mem_deepElements_raiseOrder",
+    "New.Lift.KummerChart.PairingSide.exists_sum_smul_sub_mem_deepElements",
+    "New.Lift.KummerChart.PairingSide.relLength_deepConstants_raiseOrder_le",
+    "New.Lift.KummerChart.PairingSide.sigma_Ico_raiseOrder",
+    "New.Lift.KummerChart.PairingSide.relLength_deepConstants_le_sum_cost",
+    "New.Lift.KummerChart.PairingSide.relLength_deepConstants_le",
+    "New.Lift.KummerChart.PairingSide.pointsOver_raisedOrdersAtZero_nonempty",
+    "New.Lift.KummerChart.PairingSide.pointsOver_raisedOrdersAtZero_nonempty_of_fitsWindows",
+    "New.Lift.KummerChart.PairingSide.pow_smul_constantAt_mem_deepConstants",
+    "New.Lift.KummerChart.PairingSide.relLength_deepConstants_add_one_le",
+    "New.Lift.KummerChart.PairingSide.relLength_constantAt_range_deepConstants_le",
+    "New.Lift.KummerChart.PairingSide.sum_cost_zero_eq_padicValNat_factorial",
+    "New.Lift.KummerChart.PairingSide.sum_cost_zero_le",
+    "New.Lift.KummerChart.PairingSide.sum_cost_zero_Ico_multiple_le",
+    "New.Lift.KummerChart.PairingSide.sum_cost_one_Ico_negativeWindowDepth_le",
+    "New.Lift.KummerChart.PairingSide.relLength_deepConstants_negativeWindowDepth_le",
+    "New.Lift.KummerChart.PairingSide.relLength_constantAt_deepConstants_le",
+    "New.Lift.KummerChart.PairingSide.tateDualSide_jump_near",
+    "New.Lift.KummerChart.PairingSide.tateDualSide_jump_le",
+    "New.Lift.KummerChart.PairingSide.improvedOrders_add_negativeWindowDepth_one_pos",
+    "New.Lift.KummerChart.PairingSide.isSafeMoveFst_of_negativeWindowDepth",
+    "New.Lift.KummerChart.PairingSide.relLength_iInf_comap_deepConstants_le",
+    "New.Lift.KummerChart.PairingSide.exists_relLength_le_and_isScaledCupCoboundary"
+  ],
+  "obligation_count": 28,
+  "proof_loc": 522,
+  "kernel_upstream": [
+    "RHV2_009",
+    "RHV2_072",
+    "RHV2_092",
+    "RHV2_162",
+    "RHV2_163",
+    "RHV2_217",
+    "RHV2_285",
+    "RHV2_286",
+    "RHV2_300",
+    "RHV2_325",
+    "RHV2_371",
+    "RHV2_388",
+    "RHV2_418",
+    "RHV2_471",
+    "RHV2_493",
+    "RHV2_507",
+    "RHV2_525",
+    "RHV2_549",
+    "RHV2_574"
+  ]
+}

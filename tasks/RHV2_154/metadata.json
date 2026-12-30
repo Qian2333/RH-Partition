@@ -1,0 +1,70 @@
+{
+  "title_en": "Points of proper schemes: factorisation through closed immersions, etale atlases, and fpqc descent",
+  "title_zh": "真概形的点：经闭浸入的分解、étale 图册与 fpqc 下降",
+  "mathematical_techniques": [
+    "scheme theory over a base and functors of points",
+    "factorisation of morphisms through closed immersions via ideal kernels",
+    "proper morphisms of schemes",
+    "etale and smooth morphisms with atlases of fixed relative dimension",
+    "fpqc descent along precoveries",
+    "commutative algebra of quotients, kernels and comparable rings"
+  ],
+  "task_id": "RHV2_154",
+  "difficulty_tier": "L3",
+  "part": "Lib.General",
+  "modules": [
+    "Lib.General.Geometry.PointsOfProperSchemes"
+  ],
+  "dag_layer": 9,
+  "upstream_interfaces": [
+    "RHV2_036",
+    "RHV2_107",
+    "RHV2_130"
+  ],
+  "exported_targets": [
+    "New.Variety.exists_hom_of_rel",
+    "New.Variety.exists_ideal_le_ker_iff_factors",
+    "New.Variety.exists_locallyOfFiniteType_forall_factors",
+    "New.Variety.hasAtlas_algPointsOf",
+    "New.Variety.isAffinelyCovered_algPointsOf",
+    "New.Variety.isOpenSubfunctor_of_landsIn",
+    "New.Variety.isProperOver_pointsToBase",
+    "New.Variety.isSeparatedFunctor_algPointsOf",
+    "New.Variety.le_ker_iff_factors",
+    "New.specOver.map",
+    "New.specOver.map_bijective",
+    "New.specOver.map_comp_assoc",
+    "New.specOver.map_id"
+  ],
+  "required_targets": [
+    "New.specOver.map_comp",
+    "New.specOver.map_id",
+    "New.specOver.map_bijective",
+    "New.Variety.le_ker_iff_factors",
+    "New.Variety.exists_ideal_le_ker_iff_factors",
+    "New.Variety.exists_locallyOfFiniteType_forall_factors",
+    "New.Variety.isProperOver_pointsToBase",
+    "New.Variety.exists_ideal_preimage_eq_top_iff",
+    "New.Variety.isOpenSubfunctor_of_landsIn",
+    "New.Variety.left_comp_hom",
+    "New.Variety.PointsIn.eq_of_left_eq",
+    "New.Variety.PointsIn.map_left",
+    "New.Variety.exists_hom_specMap_eq",
+    "New.Variety.exists_etale_coordinates_of_smooth",
+    "New.Variety.exists_etaleChart_of_smooth",
+    "New.Variety.hasAtlas_algPointsOf",
+    "New.Variety.isAffinelyCovered_algPointsOf",
+    "New.Variety.exists_hom_of_rel",
+    "New.Variety.isSeparatedFunctor_algPointsOf"
+  ],
+  "obligation_count": 19,
+  "proof_loc": 269,
+  "kernel_upstream": [
+    "RHV2_013",
+    "RHV2_026",
+    "RHV2_036",
+    "RHV2_082",
+    "RHV2_107",
+    "RHV2_130"
+  ]
+}

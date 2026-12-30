@@ -1,0 +1,80 @@
+{
+  "title_en": "A Hodge-Theoretic Fixed Point Formula for Coincidences of Morphisms",
+  "title_zh": "态射重合的霍奇理论不动点公式",
+  "mathematical_techniques": [
+    "Hodge cohomology of functors of points",
+    "Coincidence theory of morphisms",
+    "Etale charts and first-order jets over dual numbers",
+    "Jacobian ratios of tangent polynomials",
+    "Diagonal classes and fixed-point formulas",
+    "Kunneth cup products of point classes"
+  ],
+  "task_id": "RHV2_278",
+  "difficulty_tier": "L5",
+  "part": "Lib.Cohomology",
+  "modules": [
+    "Lib.Cohomology.Hodge.FixedPointFormula"
+  ],
+  "dag_layer": 15,
+  "upstream_interfaces": [
+    "RHV2_050",
+    "RHV2_061",
+    "RHV2_238",
+    "RHV2_260"
+  ],
+  "exported_targets": [
+    "New.Variety.ConstIfCoincident",
+    "New.Variety.HasJacobianRatio",
+    "New.Variety.IsCoincidenceSet",
+    "New.Variety.IsPointSum.cup_pointClass",
+    "New.Variety.IsTangentPoly.constIfCoincident",
+    "New.Variety.IsTangentPoly.hasJacobianRatio_eval_div",
+    "New.Variety.constMap",
+    "New.Variety.exists_diagonal_local_terms",
+    "New.Variety.exists_diagonal_map_scaledGraph_eq_sum_pointClass",
+    "New.Variety.exists_isCoincidenceSet",
+    "New.Variety.map_pointClass_eq_sum_of_isCoincidenceSet",
+    "New.Variety.pointClass_eq_of_functions_eq",
+    "New.Variety.scaledGraph"
+  ],
+  "required_targets": [
+    "New.Variety.exists_isCoincidenceSet",
+    "New.Variety.EtaleChart.tangent_mem_range_of_jet",
+    "New.Variety.EtaleChart.mem_range_jetTangent_of_injective",
+    "New.Variety.EtaleChart.exists_linearEquiv_coordinate_jetTangent",
+    "New.Variety.IsTangentPoly.hasJacobianRatio_eval_div",
+    "New.Variety.IsTangentPoly.constIfCoincident",
+    "New.Variety.symbolClass_baseChange",
+    "New.Variety.preimage_lift_le_preimage_scaledGraph",
+    "New.Variety.ker_le_of_cuts_out_coincidences",
+    "_private.Lib.Cohomology.Hodge.FixedPointFormula.0.New.Variety.map_comp_map_point_eq_app_map_of_map_point_eq",
+    "_private.Lib.Cohomology.Hodge.FixedPointFormula.0.New.Variety.offPoints_whisker_le_preimage_scaledGraph",
+    "_private.Lib.Cohomology.Hodge.FixedPointFormula.0.New.Variety.apply_tangent_sub_sum_eq_zero",
+    "_private.Lib.Cohomology.Hodge.FixedPointFormula.0.New.Variety.map_pointMap_map_scaledGraph_eq_smul_symbolClass",
+    "New.Variety.exists_diagonal_local_terms",
+    "New.Variety.exists_diagonal_map_scaledGraph_eq_sum_pointClass",
+    "New.Variety.exists_diagonal_pointClass",
+    "New.Variety.exists_isPointSum_singleton",
+    "_private.Lib.Cohomology.Hodge.FixedPointFormula.0.New.Variety.exists_map_lift_constMap_eq_pointClass",
+    "New.Variety.map_pointClass_eq_sum_of_isCoincidenceSet",
+    "New.Variety.map_constMap_eq_of_forall_affine_eq",
+    "New.Variety.pointClass_eq_of_functions_eq",
+    "New.Variety.pull_cup_along_pair",
+    "New.Variety.IsPointSum.cup_pointClass"
+  ],
+  "obligation_count": 23,
+  "proof_loc": 542,
+  "kernel_upstream": [
+    "RHV2_026",
+    "RHV2_050",
+    "RHV2_065",
+    "RHV2_083",
+    "RHV2_104",
+    "RHV2_107",
+    "RHV2_128",
+    "RHV2_210",
+    "RHV2_237",
+    "RHV2_238",
+    "RHV2_260"
+  ]
+}

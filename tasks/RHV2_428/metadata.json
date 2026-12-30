@@ -1,0 +1,59 @@
+{
+  "title_en": "Gaussian shape of discrete series coefficients near the identity",
+  "title_zh": "离散级数系数在单位元附近的高斯形状",
+  "mathematical_techniques": [
+    "Harish-Chandra parameters and discrete series representations",
+    "Lowest K-type and K-type norm estimates",
+    "Flensted-Jensen transform on the maximal compact subgroup",
+    "Weight minors and gap-weighted norm identities",
+    "Complex exponential representations with remainder bounds",
+    "Gaussian bounds for matrix coefficients near the identity"
+  ],
+  "task_id": "RHV2_428",
+  "difficulty_tier": "L2",
+  "part": "New.Appendix",
+  "modules": [
+    "New.Appendix.DiscreteSeries.GaussianShape"
+  ],
+  "dag_layer": 21,
+  "upstream_interfaces": [
+    "RHV2_377",
+    "RHV2_392"
+  ],
+  "exported_targets": [
+    "New.DiscreteSeries.exists_norm_dsCoeff_div_cexp_sub_le"
+  ],
+  "required_targets": [
+    "New.DiscreteSeries.one_le_pow_mul_kTypeNormSq",
+    "New.DiscreteSeries.exp_neg_le_kTypeNormSq",
+    "New.DiscreteSeries.gapWeightedNormSq_nonneg",
+    "New.DiscreteSeries.sum_norm_lie_coordProj_sq",
+    "New.DiscreteSeries.sum_trace_coordProj_mul",
+    "New.DiscreteSeries.maxCompactU_conjTranspose_mul_self",
+    "New.DiscreteSeries.norm_weightMinors_sq_le_exp",
+    "New.DiscreteSeries.exists_weightMinors_conj_reducedExp_eq_cexp",
+    "New.DiscreteSeries.norm_trace_paramAddRho_sub_trace_lowestKType_le",
+    "New.DiscreteSeries.gapWeightedNormSq_neg_paramAddRho_le",
+    "New.DiscreteSeries.exists_weightMinors_neg_paramAddRho_eq_cexp",
+    "New.DiscreteSeries.flenstedJensen_div_exp_sub",
+    "New.DiscreteSeries.mul_norm_exp_sub_one_le",
+    "New.DiscreteSeries.exists_norm_dsCoeff_div_cexp_sub_le"
+  ],
+  "obligation_count": 14,
+  "proof_loc": 228,
+  "kernel_upstream": [
+    "RHV2_011",
+    "RHV2_014",
+    "RHV2_033",
+    "RHV2_066",
+    "RHV2_073",
+    "RHV2_089",
+    "RHV2_090",
+    "RHV2_242",
+    "RHV2_297",
+    "RHV2_344",
+    "RHV2_365",
+    "RHV2_377",
+    "RHV2_392"
+  ]
+}

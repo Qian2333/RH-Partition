@@ -1,0 +1,54 @@
+{
+  "modules": [
+    "Lib.Adelic.Hecke.Basic"
+  ],
+  "upstream": [
+    "Lib.Base",
+    "Lib.Speed"
+  ],
+  "required": {
+    "Lib.Adelic.Hecke.Basic": [
+      "IsCompact.relIndex_ne_zero",
+      "IsCompact.relIndex_ne_zero_add",
+      "New.DoubleCosets",
+      "New.HasFiniteCosets",
+      "New.HasFiniteCosets.comp_inv_mul",
+      "New.IsHeckeFunction",
+      "New.IsHeckeFunction.heckeFun_mem",
+      "New.card_classAut_mul_mul",
+      "New.classAut",
+      "New.classSum",
+      "New.classSum_eq_finsum_of_rep",
+      "New.eq_and_eq_one_of_doubleCoset_rep",
+      "New.exists_eq_map_mul_rep_mul",
+      "New.finite_quotient_image_of_isCompact",
+      "New.heckeCoset",
+      "New.heckeFun",
+      "New.heckeFun_comp",
+      "New.heckeFun_comp_inv_mul",
+      "New.heckeFun_eq_sum",
+      "New.heckeFun_eq_sum_pullback",
+      "New.heckeFun_eq_sum_toFinset",
+      "New.heckeFun_heckeFun",
+      "New.heckeFun_mem_levelSpace",
+      "New.instCoeFunRepForallEndV_lib",
+      "New.isHeckeFunction_doubleCoset",
+      "New.isLocallyConstant_of_eventually_add",
+      "New.isLocallyConstant_of_eventually_mul",
+      "New.levelSpace",
+      "New.levelSpace_anti",
+      "New.map_heckeFun",
+      "New.map_mem_levelSpace_of_commute",
+      "New.measure_inter_eq_inv_relIndex",
+      "New.measure_inter_eq_inv_relIndex_add",
+      "New.mem_classAut",
+      "New.mem_classAut._simp_1",
+      "New.mem_levelSpace",
+      "New.mem_levelSpace._simp_1",
+      "New.relIndex_add_measure_inf",
+      "New.relIndex_mul_measure_inf",
+      "New.rightRegular",
+      "New.rightRegular_apply_apply"
+    ]
+  }
+}

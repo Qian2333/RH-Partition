@@ -1,0 +1,63 @@
+{
+  "modules": [
+    "Lib.ClassField.Places.Ideles"
+  ],
+  "upstream": [
+    "Lib.Adelic.Adeles.AdditiveCharacter",
+    "Lib.Adelic.Adeles.Basic",
+    "Lib.Adelic.Adeles.StrongApproximation",
+    "Lib.Adelic.Hecke.Basic",
+    "Lib.Adelic.QuotientMeasure.Basic",
+    "Lib.Adelic.Unitary.Defs",
+    "Lib.Base",
+    "Lib.ClassField.GaloisCohomology.ContinuousCocycles",
+    "Lib.ClassField.Places.GaloisDefs",
+    "Lib.General.Analysis.FourierTransforms",
+    "Lib.General.Groups.BesselGroups",
+    "Lib.General.Groups.CongruenceSubgroups",
+    "Lib.General.Groups.ProfiniteCharacters",
+    "Lib.General.LinearAlgebra.IntegralLattices",
+    "Lib.General.Measure.HaarModulus",
+    "Lib.General.Measure.IdempotentKernel",
+    "Lib.General.NumberTheory.EmbeddingsAndDifferent",
+    "Lib.General.Topology",
+    "Lib.Speed"
+  ],
+  "required": {
+    "Lib.ClassField.Places.Ideles": [
+      "New.IsTotallyPositive",
+      "New.continuous_ideleAt",
+      "New.eventually_unramified",
+      "New.exists_finset_cover_mulSupport_ideleAt",
+      "New.exists_idele_classGroup_hom",
+      "New.exists_idele_divisor_hom",
+      "New.exists_sup_idelesUnitOff_eq_top",
+      "New.exists_superset_sup_idelesUnitOff_eq_top",
+      "New.exists_valuation_eq_of_mem_sup",
+      "New.finIdeleIncl",
+      "New.finiteIndex_idele_subgroup_of_isOpen",
+      "New.finite_setOf_valued_val_ne_one",
+      "New.fractionalIdeal_count_ext",
+      "New.ideleAt",
+      "New.ideleAt_locIdele",
+      "New.ideleAt_locIdele_of_ne",
+      "New.idelesUnitOff",
+      "New.idelesUnitOff_empty",
+      "New.idelesUnitOff_mono",
+      "New.instNonarchimedeanGroupUnits𝔸f",
+      "New.isCompact_idelesUnitOff_empty",
+      "New.isOpen_idelesUnitOff",
+      "New.locFullIdele",
+      "New.locIdele",
+      "New.locIdele_apply_of_ne",
+      "New.locIdele_apply_self",
+      "New.locIdele_mem_idelesUnitOff",
+      "New.mem_idelesUnitOff",
+      "New.mem_idelesUnitOff._simp_1",
+      "New.mem_of_locIdele_mem",
+      "New.pow_classNumber_mem_principal_sup",
+      "New.principalIdele",
+      "New.principalIdele_mem_idelesUnitOff"
+    ]
+  }
+}

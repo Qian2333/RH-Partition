@@ -1,0 +1,74 @@
+{
+  "title_en": "Normal forms of p-adic theta products and linear series substitutions",
+  "title_zh": "p进 theta 积的正规型与线性级数代入",
+  "mathematical_techniques": [
+    "p-adic analysis over the completion of an algebraic closure of the p-adic rationals",
+    "multivariate power series substitution and rescaling",
+    "theta products of complex multiplication lattices",
+    "norm estimates and divisibility in the p-adic complex valuation ring",
+    "normal forms of power series expansions",
+    "complex multiplication types and partner maps on places"
+  ],
+  "task_id": "RHV2_596",
+  "difficulty_tier": "L2",
+  "part": "New.Derivatives",
+  "modules": [
+    "New.Derivatives.FormalGroup.ThetaProducts"
+  ],
+  "dag_layer": 29,
+  "upstream_interfaces": [
+    "RHV2_354",
+    "RHV2_452",
+    "RHV2_495",
+    "RHV2_576"
+  ],
+  "exported_targets": [
+    "New.Parameters.exists_hasNormalForm",
+    "New.Parameters.norm_pow_succ_div_mul_piPrimeInt",
+    "New.Parameters.partner",
+    "New.coeff_subst_linearSeries",
+    "New.rescale_subst_linearSeries"
+  ],
+  "required_targets": [
+    "New.coeff_subst_linearSeries",
+    "New.rescale_subst_linearSeries",
+    "New.piPrimeInt_dvd_iff",
+    "New.Parameters.norm_pow_succ_div_mul_piPrimeInt",
+    "New.Parameters.norm_pow_sub_conj_partner_le",
+    "New.Parameters.norm_conj_pow_sub_partner_le",
+    "New.Parameters.dvd_pow_sub_sum_partner",
+    "New.Parameters.norm_daggerForms_le_one",
+    "New.Parameters.piPrimeInt_dvd_sum_linearSeries_sub_coupling",
+    "New.dvd_sum_subst_sub_couplingSum",
+    "New.expSubst_nsmul",
+    "New.rescale_subst_linearSeries_coe",
+    "New.seriesToCp_subst",
+    "New.CMLattice.rescale_mem_range_of_mem_multiSeriesRing",
+    "New.CMLattice.rescale_thetaProd_eq_mul_expSubst",
+    "New.Parameters.exists_hasNormalForm"
+  ],
+  "obligation_count": 16,
+  "proof_loc": 225,
+  "kernel_upstream": [
+    "RHV2_002",
+    "RHV2_007",
+    "RHV2_009",
+    "RHV2_026",
+    "RHV2_029",
+    "RHV2_064",
+    "RHV2_091",
+    "RHV2_099",
+    "RHV2_119",
+    "RHV2_135",
+    "RHV2_144",
+    "RHV2_147",
+    "RHV2_208",
+    "RHV2_337",
+    "RHV2_338",
+    "RHV2_354",
+    "RHV2_386",
+    "RHV2_452",
+    "RHV2_495",
+    "RHV2_576"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "modules": [
+    "Lib.Cohomology.Hodge.DepthVanishing"
+  ],
+  "upstream": [
+    "Lib.Base",
+    "Lib.ClassField.GaloisCohomology.ContinuousCocycles",
+    "Lib.ClassField.Places.GaloisDefs",
+    "Lib.ClassField.Places.ProfiniteGalois",
+    "Lib.Cohomology.Etale.Basic",
+    "Lib.Cohomology.Etale.BijectiveComparisons",
+    "Lib.Cohomology.Etale.DenseSubfunctors",
+    "Lib.Cohomology.Etale.FilteredLimits",
+    "Lib.Cohomology.Etale.RelativeChains",
+    "Lib.Cohomology.Hodge.CupProduct",
+    "Lib.Cohomology.Hodge.Site",
+    "Lib.General.Algebra.AbsIntegrallyClosed",
+    "Lib.General.Algebra.AdicCompletion",
+    "Lib.General.Algebra.CohomologyBaseChange",
+    "Lib.General.Algebra.LongExactSequences",
+    "Lib.General.Algebra.PerfectAlgebras",
+    "Lib.General.Geometry.EtaleCharts",
+    "Lib.PadicComparison.Descent.AlmostDescent",
+    "Lib.PadicComparison.Descent.TestCategory",
+    "Lib.PadicComparison.Descent.TestCovers",
+    "Lib.PadicHodge.PeriodRings.Ainf",
+    "Lib.PadicHodge.PeriodRings.AxTheorem",
+    "Lib.Speed"
+  ],
+  "required": {
+    "Lib.Cohomology.Hodge.DepthVanishing": [
+      "New.Variety.DepthVanishing.subsingleton_of_isWeaklyRegular",
+      "New.Variety.depth_vanishing",
+      "New.Variety.hasZariskiDescent_hodgeCoeff",
+      "New.Variety.hodge_vanishing_along_diagonal",
+      "New.Variety.isCohomEquiv_someUnitLocus_of_span_eq_top",
+      "New.Variety.isWeaklyRegular_X_castAdd",
+      "New.Variety.someUnitLocus",
+      "_private.Lib.Cohomology.Hodge.DepthVanishing.0.New.Variety.IsClosedClass.relFreeAb_iSup_commaUnitLocus",
+      "_private.Lib.Cohomology.Hodge.DepthVanishing.0.New.Variety.bijective_pointMap_flatToAway",
+      "_private.Lib.Cohomology.Hodge.DepthVanishing.0.New.Variety.commaUnitLocus",
+      "_private.Lib.Cohomology.Hodge.DepthVanishing.0.New.Variety.flatAlgebras",
+      "_private.Lib.Cohomology.Hodge.DepthVanishing.0.New.Variety.flatAway",
+      "_private.Lib.Cohomology.Hodge.DepthVanishing.0.New.Variety.flatToAway",
+      "_private.Lib.Cohomology.Hodge.DepthVanishing.0.New.Variety.flatUnitLocus",
+      "bijective_lTensor_lTensor_toAlgHom_away"
+    ]
+  }
+}

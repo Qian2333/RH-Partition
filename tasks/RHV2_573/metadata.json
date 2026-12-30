@@ -1,0 +1,77 @@
+{
+  "title_en": "Cut exponent bounds and scaled cup-coboundaries for sparse Kummer letter patterns",
+  "title_zh": "稀疏 Kummer 字母模式的切割指数界与缩放杯积上边界",
+  "mathematical_techniques": [
+    "Kummer charts and Frobenius-equivariant letters",
+    "ramification and different exponent bounds",
+    "jump sets and order functions on lattices",
+    "cup-coboundary obstructions in pairing sides",
+    "valuation and cost estimates",
+    "sparse and thick letter patterns"
+  ],
+  "task_id": "RHV2_573",
+  "difficulty_tier": "L5",
+  "part": "New.Congruences",
+  "modules": [
+    "New.Congruences.Lifting.CutExponentBounds"
+  ],
+  "dag_layer": 28,
+  "upstream_interfaces": [
+    "RHV2_548",
+    "RHV2_549"
+  ],
+  "exported_targets": [
+    "New.Lift.FitsWindows.le_add",
+    "New.Lift.KummerChart.PairingSide.SidePairing.isScaledCupCoboundary_any_pattern",
+    "New.Lift.KummerChart.PairingSide.SidePairing.isScaledCupCoboundary_sparse_thick"
+  ],
+  "required_targets": [
+    "New.Lift.KummerChart.Letter.hasThinSuccessors_stepBack_add",
+    "New.Lift.KummerChart.Letter.IsKillingCut.shift_eq_zero_or_lt",
+    "New.Lift.KummerChart.CutSizes.sum_cost_windowSteps_le",
+    "New.Lift.FitsWindows.le_add",
+    "New.Lift.KummerChart.PairingSide.killsCokernel_zero_of_next_le",
+    "New.Lift.KummerChart.PairingSide.killsCokernel_of_isKillingCut",
+    "New.Lift.KummerChart.PairingSide.pointsOver_nonempty_of_sum_cost_le",
+    "New.Lift.KummerChart.PairingSide.pointsOver_cutOrders_nonempty",
+    "New.Lift.KummerChart.PairingSide.mem_pointsOver_plainDepth_of_cutOrders",
+    "New.Lift.KummerChart.PairingSide.pointsOver_longGapDepth_nonempty",
+    "New.Lift.KummerChart.PairingSide.ruleBound_le_inf_add_longGapDepth",
+    "New.Lift.KummerChart.PairingSide.exists_mem_pointsOver_ruleBound_le_of_isLongGap",
+    "New.Lift.KummerChart.PairingSide.SidePairing.exists_stop_of_isLongGap",
+    "New.Lift.KummerChart.PairingSide.SidePairing.exists_stop_of_hasSignBefore",
+    "New.Lift.KummerChart.PairingSide.SidePairing.jumps_le_of_fitsWindows",
+    "New.Lift.KummerChart.PairingSide.SidePairing.isScaledCupCoboundary_of_cut_windows",
+    "New.Lift.KummerChart.cutSizes_zero_shift",
+    "New.Lift.KummerChart.IsUnramified.eight_mul_e_le_sq",
+    "New.Lift.KummerChart.Letter.hasSignBefore_or_isLongGap",
+    "New.Lift.KummerChart.Letter.exists_hasThinSuccessors_stepBack",
+    "New.Lift.KummerChart.Letter.IsNearestCut.eq_zero_or_add_eq_of_hasThinSuccessors",
+    "New.Lift.KummerChart.PairingSide.SidePairing.isScaledCupCoboundary_sparse_thick",
+    "New.Lift.KummerChart.cutSizes_of_isUnramified",
+    "New.Lift.KummerChart.Letter.isLongGap_two_zero",
+    "New.Lift.KummerChart.Letter.letterFrob_stepBack_succ",
+    "New.Lift.KummerChart.Letter.cut_stepBack_one_or_two",
+    "New.Lift.KummerChart.Letter.IsNearestCut.hasSignBefore_or_isLongGap_of_two_sizes",
+    "New.Lift.KummerChart.PairingSide.SidePairing.isScaledCupCoboundary_any_pattern"
+  ],
+  "obligation_count": 28,
+  "proof_loc": 491,
+  "kernel_upstream": [
+    "RHV2_009",
+    "RHV2_092",
+    "RHV2_162",
+    "RHV2_163",
+    "RHV2_217",
+    "RHV2_286",
+    "RHV2_300",
+    "RHV2_388",
+    "RHV2_418",
+    "RHV2_471",
+    "RHV2_493",
+    "RHV2_507",
+    "RHV2_525",
+    "RHV2_548",
+    "RHV2_549"
+  ]
+}

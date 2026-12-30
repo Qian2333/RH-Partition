@@ -1,0 +1,74 @@
+{
+  "title_en": "Square bounds for the form majorant and form integrand norms",
+  "title_zh": "形式优控与被积函数范数的平方界",
+  "mathematical_techniques": [
+    "Harmonic analysis with places and additive characters on matrix groups",
+    "Integral estimates with Haar measures and descendant convolution measures",
+    "Depth functions, floor moduli and depth weights on filtered groups",
+    "Majorization of correlation kernels and pivot L1 norm estimates",
+    "Hermitian forms and Gram matrices of frames"
+  ],
+  "task_id": "RHV2_405",
+  "difficulty_tier": "L5",
+  "part": "New.Spanning",
+  "modules": [
+    "New.Spanning.Frames.Gains"
+  ],
+  "dag_layer": 20,
+  "upstream_interfaces": [
+    "RHV2_382"
+  ],
+  "exported_targets": [
+    "New.Floors.Gauge.formIntegrandL1Norm_sq_le_of_char",
+    "New.Floors.Gauge.formIntegrandL1Norm_sq_le_of_heads",
+    "New.Floors.Gauge.formMajorant_sq_le",
+    "New.Floors.Gauge.formMajorant_sq_le_of_floorMassLe",
+    "New.Floors.Gauge.formMajorant_sq_le_of_hasDeepVector",
+    "New.Floors.Gauge.formMajorant_zero_sq_le_of_hasDeepVector",
+    "New.Floors.PlaceData.formMajorant_zero_eq"
+  ],
+  "required_targets": [
+    "New.Floors.Gauge.sq_lintegral_le_mul_lintegral",
+    "New.Floors.Gauge.sq_lintegral_le_weightedSquareProduct",
+    "New.Floors.PlaceData.IsPairingKernel.measurable_deepModulus",
+    "New.Floors.PlaceData.IsPairingKernel.pivotL1Norm_le_sum_deepModulus",
+    "New.Floors.Gauge.lintegral_deepModulus_sq_le",
+    "New.Floors.Gauge.pivotL1Norm_sq_le_of_deep",
+    "New.Floors.Gauge.formMajorant_sq_le_of_floorMassLe",
+    "New.Floors.Gauge.formMajorant_sq_le_of_hasDeepVector",
+    "New.Floors.Gauge.formMajorant_sq_le",
+    "New.Floors.PlaceData.formMajorant_zero_eq",
+    "New.Floors.Gauge.formMajorant_zero_sq_le_of_hasDeepVector",
+    "New.Floors.Gauge.formIntegrandL1Norm_sq_le_of_char",
+    "New.Floors.Gauge.sub_one_mulVec_eStar_mem_vecsOfSize",
+    "New.Floors.Gauge.lintegral_heisenbergMeasure_le_of_heads",
+    "New.Floors.PlaceData.invDepthWeight_weylElem_of_isNear_succ",
+    "New.Floors.Gauge.lintegral_indicator_le_of_section",
+    "New.Floors.Gauge.sq_lintegral_mul_comp_weylElem_inv_le_of_section",
+    "New.Floors.Gauge.partialCorrelation_mul_eq_integral_sectionPoint",
+    "New.Floors.Gauge.lintegral_section_le",
+    "New.Floors.Gauge.formIntegrandL1Norm_sq_le_of_heads"
+  ],
+  "obligation_count": 20,
+  "proof_loc": 663,
+  "kernel_upstream": [
+    "RHV2_014",
+    "RHV2_018",
+    "RHV2_022",
+    "RHV2_031",
+    "RHV2_055",
+    "RHV2_056",
+    "RHV2_197",
+    "RHV2_201",
+    "RHV2_212",
+    "RHV2_231",
+    "RHV2_255",
+    "RHV2_256",
+    "RHV2_273",
+    "RHV2_290",
+    "RHV2_307",
+    "RHV2_332",
+    "RHV2_356",
+    "RHV2_382"
+  ]
+}

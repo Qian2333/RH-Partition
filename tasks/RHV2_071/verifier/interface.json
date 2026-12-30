@@ -1,0 +1,41 @@
+{
+  "modules": [
+    "Lib.General.NumberTheory.EmbeddingsAndDifferent"
+  ],
+  "upstream": [
+    "Lib.Adelic.Adeles.AdditiveCharacter",
+    "Lib.Adelic.Adeles.Basic",
+    "Lib.Adelic.QuotientMeasure.Basic",
+    "Lib.Base",
+    "Lib.General.Groups.CongruenceSubgroups",
+    "Lib.General.Measure.IdempotentKernel",
+    "Lib.Speed"
+  ],
+  "required": {
+    "Lib.General.NumberTheory.EmbeddingsAndDifferent": [
+      "New.Core.numInfPlaces",
+      "New.Variety.conjugate_ne_self",
+      "New.Variety.conjugate_ne_self._simp_1",
+      "New.Variety.prod_embeddings_eq_prod_pairs",
+      "New.Variety.roots_map_conjugate",
+      "New.Variety.sum_embeddings_eq_sum_pairs",
+      "New.abs_discr_eq_discr_maximalRealSubfield_sq",
+      "New.abs_discr_eq_rootDiscr_pow",
+      "New.complexConj_apply_eq_star",
+      "New.differentIdeal_eq_span_of_dvd",
+      "New.differentIdeal_eq_top",
+      "New.differentIdeal_eq_top_of_add_star_eq_one",
+      "New.dvd_differentIdeal_of_mem_sq",
+      "New.exists_mixedEquiv_maximalRealSubfield",
+      "New.finrank_eq_two_mul_card_infinitePlace",
+      "New.isIntegral_sub_star_mul_of_mem_traceDual",
+      "New.mem_maximalRealSubfield_iff_star_eq",
+      "New.ne_zero_of_differentIdeal_eq_span",
+      "New.norm_maximalRealSubfield_eq_mul_star",
+      "New.pair_complexConj_eq_univ",
+      "New.rootDiscr_pos",
+      "New.trace_maximalRealSubfield_eq_add_star",
+      "New.volÔ_eq"
+    ]
+  }
+}

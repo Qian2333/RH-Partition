@@ -1,0 +1,38 @@
+{
+  "modules": [
+    "Lib.General.Measure.IntegralOperators"
+  ],
+  "upstream": [
+    "Lib.Adelic.QuotientMeasure.Basic",
+    "Lib.Base",
+    "Lib.General.Measure.IdempotentKernel",
+    "Lib.Speed"
+  ],
+  "required": {
+    "Lib.General.Measure.IntegralOperators": [
+      "New.DiscreteSeries.integral_rpow_neg_le_of_measure_le",
+      "New.IsL2Contraction",
+      "New.IsL2Contraction.of_comp_equiv",
+      "New.IsL2Contraction.pi",
+      "New.IsL2Contraction.pi_fin",
+      "New.IsL2Contraction.prod",
+      "New.continuousAt_unitOrOne",
+      "New.enorm_toReal_smul_le",
+      "New.integrable_of_isCocompact",
+      "New.integrable_rpow_neg_of_measure_sublevel_le",
+      "New.integrable_toReal_smul",
+      "New.integral_rpow_neg_le_of_measure_sublevel_le",
+      "New.isCocompact_prod",
+      "New.lintegral_Ioc_rpow_sub_one",
+      "New.lintegral_pi_prod",
+      "New.lintegral_rpow_neg_le_of_measure_sublevel_le",
+      "New.measurable_integral",
+      "New.measurePreserving_curry",
+      "New.measurePreserving_flip",
+      "New.measurePreserving_sigma",
+      "New.padTuple",
+      "New.unitOrOne",
+      "New.unitOrOne_val"
+    ]
+  }
+}

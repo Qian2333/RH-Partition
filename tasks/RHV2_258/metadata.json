@@ -1,0 +1,59 @@
+{
+  "title_en": "Weak Approximation for Adelic Unitary Groups over CM Fields",
+  "title_zh": "CM数域上阿代尔酉群的弱逼近",
+  "mathematical_techniques": [
+    "Hermitian forms over CM number fields",
+    "adelic unitary groups",
+    "weak approximation and density of rational points",
+    "Cayley transform of matrices",
+    "idempotent decomposition of finite adeles",
+    "closed embeddings of matrix groups"
+  ],
+  "task_id": "RHV2_258",
+  "difficulty_tier": "L2",
+  "part": "Lib.Adelic",
+  "modules": [
+    "Lib.Adelic.Unitary.WeakApproximation"
+  ],
+  "dag_layer": 14,
+  "upstream_interfaces": [
+    "RHV2_234"
+  ],
+  "exported_targets": [
+    "New.G.continuous_iff",
+    "New.G.ext_adeleMatrix",
+    "New.G.isClosedEmbedding_adeleMatrix",
+    "New.Space.weak_approximation",
+    "New.instDiscreteTopologySubtypeGfMemSubgroupΓf"
+  ],
+  "required_targets": [
+    "New.G.isClosedEmbedding_adeleMatrix",
+    "New.G.ext_adeleMatrix",
+    "New.G.continuous_iff",
+    "New.cayleyTransform_cayleyTransform",
+    "New.cayleyTransform_eq_inv_mul",
+    "New.cayleyTransform_mul_eq_neg",
+    "New.map_nonsing_inv",
+    "New.cayleyTransform_map",
+    "New.continuousAt_cayleyTransform",
+    "New.Space.conjTranspose_formSkewPart_mul",
+    "New.Space.smul_cayleyTransform_isometry",
+    "New.Space.eventually_tendsto_cayleyMap",
+    "New.idem_mul_eq_sum_singleAdele",
+    "New.G.tendsto_componentOn",
+    "New.Space.weak_approximation",
+    "New.instDiscreteTopologySubtypeGfMemSubgroupΓf",
+    "New.Space.instInfiniteSubtypeMemSubmonoidUnitary"
+  ],
+  "obligation_count": 17,
+  "proof_loc": 192,
+  "kernel_upstream": [
+    "RHV2_002",
+    "RHV2_014",
+    "RHV2_038",
+    "RHV2_061",
+    "RHV2_079",
+    "RHV2_189",
+    "RHV2_234"
+  ]
+}

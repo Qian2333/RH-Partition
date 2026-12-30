@@ -1,0 +1,66 @@
+{
+  "title_en": "Twisted lattice of integral target forms: local integrality, norm squares, and injective lifts",
+  "title_zh": "整值目标形式的扭曲格：局部整性、范数平方与提升单射",
+  "mathematical_techniques": [
+    "twisted lattices over number-field data",
+    "local integral forms and p-adic places",
+    "Hermitian inner products and norm squares under complex ring automorphisms",
+    "chain determinants and lattice volumes",
+    "triviality of classAut at the last residue level",
+    "coprimality and admissibility of twists"
+  ],
+  "task_id": "RHV2_791",
+  "difficulty_tier": "L1",
+  "part": "New.Reduction",
+  "modules": [
+    "New.Reduction.IntegralTargetForms"
+  ],
+  "dag_layer": 46,
+  "upstream_interfaces": [
+    "RHV2_381",
+    "RHV2_785"
+  ],
+  "exported_targets": [
+    "New.Data.injective_lift_targetLattice",
+    "New.Data.mem_integralVectors_targetLattice",
+    "New.Data.normSqAt_targetLattice",
+    "New.Data.targetLattice"
+  ],
+  "required_targets": [
+    "New.Data.levelOf_lastResidueLevel_le_chosenLevel",
+    "New.Data.classAut_lastResidueLevel_eq_bot",
+    "New.Data.mem_integralVectors_targetLattice",
+    "New.Data.normSqAt_targetLattice",
+    "New.Data.volume_targetLattice",
+    "New.Data.injective_lift_targetLattice"
+  ],
+  "obligation_count": 6,
+  "proof_loc": 17,
+  "kernel_upstream": [
+    "RHV2_002",
+    "RHV2_003",
+    "RHV2_007",
+    "RHV2_009",
+    "RHV2_039",
+    "RHV2_061",
+    "RHV2_091",
+    "RHV2_119",
+    "RHV2_207",
+    "RHV2_334",
+    "RHV2_355",
+    "RHV2_357",
+    "RHV2_381",
+    "RHV2_535",
+    "RHV2_620",
+    "RHV2_646",
+    "RHV2_665",
+    "RHV2_678",
+    "RHV2_679",
+    "RHV2_691",
+    "RHV2_692",
+    "RHV2_704",
+    "RHV2_713",
+    "RHV2_773",
+    "RHV2_785"
+  ]
+}

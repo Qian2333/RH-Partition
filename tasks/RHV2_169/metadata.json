@@ -1,0 +1,74 @@
+{
+  "title_en": "Parahoric index and defect-conditions dimension bound for Frobenius cycles",
+  "title_zh": "Frobenius 循环的缺陷条件维数与 parahoric 子群指数的上界",
+  "mathematical_techniques": [
+    "Parahoric and Levi subgroups of general linear groups over local rings",
+    "Defect weights and graded polynomial actions of Frobenius cycle data",
+    "Gauss and adic filtrations on multigraded polynomial algebras",
+    "Volume and lattice-point estimates for degree slabs and rational cones",
+    "Monomial counting and dimension bounds in graded polynomial representations"
+  ],
+  "task_id": "RHV2_169",
+  "difficulty_tier": "L5",
+  "part": "New.UpperBound",
+  "modules": [
+    "New.UpperBound.ElementaryDivisors.DefectCount"
+  ],
+  "dag_layer": 9,
+  "upstream_interfaces": [
+    "RHV2_021",
+    "RHV2_056",
+    "RHV2_078",
+    "RHV2_139"
+  ],
+  "exported_targets": [
+    "New.FrobeniusCycle.index_mul_finrank_defectConditions_le",
+    "New.instFiniteIndexGeneralLinearGroupFinParahoricOfFiniteResidueField_new"
+  ],
+  "required_targets": [
+    "New.index_borel_le",
+    "New.FrobeniusCycle.convex_defectCone_inter_degreeSlab",
+    "New.FrobeniusCycle.embedding_pow_q_pow",
+    "New.FrobeniusCycle.polyAction_commute_expand",
+    "New.FrobeniusCycle.sum_eq_of_coeff_polyAction_monomial",
+    "New.residueExponent_mod",
+    "New.sum_residueExponent_mem_Icc",
+    "New.expand_polyOfCoeffs",
+    "New.powerPacking_apply",
+    "New.coeff_powerPacking",
+    "New.FrobeniusCycle.polyAction_powerPacking",
+    "New.FrobeniusCycle.exists_eq_add_of_coeff_polyAction_powerPacking",
+    "New.FrobeniusCycle.sum_mem_Icc_of_coeff_polyAction_powerPacking",
+    "New.FrobeniusCycle.weight_defectWeight_le_of_coeff_polyAction_powerPacking",
+    "New.FrobeniusCycle.polyAction_X_sub_mem_gaussFiltration",
+    "New.FrobeniusCycle.coeff_polyAction_of_mem_parahoric",
+    "New.FrobeniusCycle.exists_coeff_ne_zero_weight_defectWeight_nonpos",
+    "New.FrobeniusCycle.defectWeight_dotProduct_permStep",
+    "New.FrobeniusCycle.exists_mem_defectCone_sum_le",
+    "New.FrobeniusCycle.smul_add_mem_defectCone_inter_degreeSlab",
+    "New.FrobeniusCycle.div_mem_defectCone_inter_degreeSlab",
+    "New.FrobeniusCycle.finrank_defectConditions_mul_pow_le",
+    "New.FrobeniusCycle.exists_finrank_defectConditions_le_volume",
+    "New.volume_sum_mem_Icc_le",
+    "New.volume_degreeSlab_le",
+    "New.pow_div_factorial_le_card_monomials",
+    "New.FrobeniusCycle.index_mul_relIndex_le",
+    "New.FrobeniusCycle.permStep_mem_defectCone_iff",
+    "New.FrobeniusCycle.prod_mul_volume_defectCone_inter_degreeSlab",
+    "New.FrobeniusCycle.index_mul_finrank_defectConditions_le",
+    "New.instFiniteIndexGeneralLinearGroupFinParahoricOfFiniteResidueField_new"
+  ],
+  "obligation_count": 31,
+  "proof_loc": 504,
+  "kernel_upstream": [
+    "RHV2_007",
+    "RHV2_014",
+    "RHV2_021",
+    "RHV2_031",
+    "RHV2_056",
+    "RHV2_060",
+    "RHV2_077",
+    "RHV2_078",
+    "RHV2_139"
+  ]
+}

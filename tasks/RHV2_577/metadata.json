@@ -1,0 +1,80 @@
+{
+  "title_en": "Dyadic shell decomposition and mass-integral bounds for large lattice data",
+  "title_zh": "大格数据的二进壳层分解与质量积分估计",
+  "mathematical_techniques": [
+    "geometry of numbers over semilocal fields",
+    "dyadic decomposition of integral ideals by quotient cardinality",
+    "lattice position analysis via Bessel vectors and gauges",
+    "measure and integration on groups of lattices",
+    "congruence subgroups and moduli of non-units",
+    "additive characters and Gram matrices of Hermitian forms"
+  ],
+  "task_id": "RHV2_577",
+  "difficulty_tier": "L4",
+  "part": "New.Spanning",
+  "modules": [
+    "New.Spanning.Frames.FiniteShells"
+  ],
+  "dag_layer": 28,
+  "upstream_interfaces": [
+    "RHV2_432",
+    "RHV2_552"
+  ],
+  "exported_targets": [
+    "New.Floors.IntegralPlace.IsLargeLatticeData.enorm_floorForm_le",
+    "New.Floors.IntegralPlace.IsLargeLatticeData.lintegral_formMajorant_ne_top",
+    "New.Floors.IntegralPlace.IsLargeLatticeData.massIntegral_le_main_add_error",
+    "New.Floors.IntegralPlace.IsLargeLatticeData.modulus_le_half",
+    "New.Floors.IntegralPlace.IsLargeLatticeData.modulus_le_volume_nonunits"
+  ],
+  "required_targets": [
+    "New.Floors.IntegralPlace.IsLargeLatticeData.exists_denominator_ideal",
+    "New.Floors.IntegralPlace.IsLargeLatticeData.exists_generator_of_mem_idealShell",
+    "New.Floors.IntegralPlace.IsLargeLatticeData.hasDeepVector_of_mem_idealShell",
+    "New.Floors.IntegralPlace.IsLargeLatticeData.exists_gauge_idealShell_subset",
+    "New.Floors.IntegralPlace.IsLargeLatticeData.two_pow_clog_le_two_mul",
+    "New.Floors.IntegralPlace.IsLargeLatticeData.isShell_dyadicShell",
+    "New.Floors.IntegralPlace.IsLargeLatticeData.lintegral_shells_le",
+    "New.Floors.IntegralPlace.IsLargeLatticeData.lintegral_formMajorant_ne_top",
+    "New.Floors.IntegralPlace.IsLargeLatticeData.exists_unit_common_divisor",
+    "New.Floors.IntegralPlace.IsLargeLatticeData.exists_unit_formIntegrandL1Norm_sq_le",
+    "New.Floors.IntegralPlace.IsLargeLatticeData.modulus_le_inv_denomIndex",
+    "New.Floors.IntegralPlace.IsLargeLatticeData.min_sqrt_genIndex_pow_le",
+    "New.Floors.IntegralPlace.IsLargeLatticeData.enorm_floorForm_le",
+    "New.Floors.IntegralPlace.IsLargeLatticeData.modulus_le_inv_of_le_cardQuot",
+    "New.Floors.IntegralPlace.IsLargeLatticeData.modulus_le_half",
+    "New.Floors.IntegralPlace.IsLargeLatticeData.modulus_le_volume_nonunits",
+    "New.Floors.IntegralPlace.IsLargeLatticeData.hasDeepVector_of_notMem_congruenceSubgroup",
+    "New.Floors.IntegralPlace.IsLargeLatticeData.setLIntegral_compl_congruenceSubgroup_le_pow",
+    "New.Floors.IntegralPlace.IsLargeLatticeData.setLIntegral_compl_congruenceSubgroup_le",
+    "New.Floors.IntegralPlace.IsLargeLatticeData.massIntegral_le_main_add_error"
+  ],
+  "obligation_count": 20,
+  "proof_loc": 416,
+  "kernel_upstream": [
+    "RHV2_003",
+    "RHV2_014",
+    "RHV2_031",
+    "RHV2_055",
+    "RHV2_070",
+    "RHV2_197",
+    "RHV2_201",
+    "RHV2_212",
+    "RHV2_231",
+    "RHV2_255",
+    "RHV2_273",
+    "RHV2_275",
+    "RHV2_307",
+    "RHV2_332",
+    "RHV2_356",
+    "RHV2_374",
+    "RHV2_401",
+    "RHV2_405",
+    "RHV2_407",
+    "RHV2_432",
+    "RHV2_453",
+    "RHV2_510",
+    "RHV2_528",
+    "RHV2_552"
+  ]
+}

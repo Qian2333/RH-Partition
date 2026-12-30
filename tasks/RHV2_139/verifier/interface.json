@@ -1,0 +1,52 @@
+{
+  "modules": [
+    "Lib.LocalGL.Green.CuspidalFunctions"
+  ],
+  "upstream": [
+    "Lib.Adelic.Adeles.AdditiveCharacter",
+    "Lib.Adelic.Adeles.Basic",
+    "Lib.Adelic.Hecke.Basic",
+    "Lib.Adelic.QuotientMeasure.Basic",
+    "Lib.Adelic.Unitary.Defs",
+    "Lib.Base",
+    "Lib.GaloisRep.BaseChange.Defs",
+    "Lib.General.Groups.BesselGroups",
+    "Lib.General.Groups.CharacterTheory",
+    "Lib.General.Groups.CongruenceSubgroups",
+    "Lib.General.LinearAlgebra.MatrixPolynomials",
+    "Lib.General.Measure.IdempotentKernel",
+    "Lib.General.NumberTheory.FrobeniusOrbits",
+    "Lib.General.Topology",
+    "Lib.LocalGL.Green.HallAlgebra",
+    "Lib.Speed"
+  ],
+  "required": {
+    "Lib.LocalGL.Green.CuspidalFunctions": [
+      "New.Hall.IsCuspidal.exists_charpoly_eq_pow",
+      "New.Hall.blockAverage_mulMoebius",
+      "New.Hall.conj_moebius",
+      "New.Hall.crapo_complementation",
+      "New.Hall.greenCuspidal.congr_simp",
+      "New.Hall.greenCuspidal_eq_zero_of_dim_lt_one",
+      "New.Hall.greenCuspidal_mul_constOne",
+      "New.Hall.isCuspidal_greenCuspidal",
+      "New.Hall.isSemisimple_of_moebius_ne_zero",
+      "New.Hall.moebius.congr_simp",
+      "New.Hall.moebius_eq_one_of_dim_eq_zero",
+      "New.Hall.moebius_mul_constOne",
+      "New.Hall.mulMoebius.congr_simp",
+      "New.Hall.sum_moebius_simClassOf_endOnSub",
+      "New.card_GL_eq_prod",
+      "New.charpoly_eq_pow_of_isNilpotent",
+      "New.exists_conj_mulLeft_eq",
+      "New.greenCuspidal_simClassOf_eq_mul",
+      "New.instFactPrimeRingChar_lib",
+      "New.moebius_and_greenCuspidal_lsmul",
+      "New.moebius_simClassOf_lsmul",
+      "New.mulMoebius_greenCuspidal_lsmul",
+      "New.rankInner_greenCuspidal_mulMoebius",
+      "_private.Lib.LocalGL.Green.CuspidalFunctions.0.New.greenCuspidal_simClassOf_lsmul",
+      "_private.Lib.LocalGL.Green.CuspidalFunctions.0.New.sum_moebius_endOnQuot_eq_zero_of_ne_top"
+    ]
+  }
+}

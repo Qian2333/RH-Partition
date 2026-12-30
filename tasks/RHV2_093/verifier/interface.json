@@ -1,0 +1,44 @@
+{
+  "modules": [
+    "Lib.Shimura.AbelianScheme.Pairings"
+  ],
+  "upstream": [
+    "Lib.Adelic.Adeles.AdditiveCharacter",
+    "Lib.Adelic.Adeles.Basic",
+    "Lib.Adelic.Hecke.Basic",
+    "Lib.Adelic.QuotientMeasure.Basic",
+    "Lib.Adelic.Unitary.Defs",
+    "Lib.Base",
+    "Lib.Cohomology.Etale.Basic",
+    "Lib.General.Algebra.AbsIntegrallyClosed",
+    "Lib.General.Geometry.LineBundles",
+    "Lib.General.Geometry.ProjectiveSpace",
+    "Lib.General.Groups.CongruenceSubgroups",
+    "Lib.General.Measure.IdempotentKernel",
+    "Lib.General.NumberTheory.EmbeddingsAndDifferent",
+    "Lib.General.Topology",
+    "Lib.Shimura.AbelianScheme.Basic",
+    "Lib.Speed"
+  ],
+  "required": {
+    "Lib.Shimura.AbelianScheme.Pairings": [
+      "New.Pic.ParallelogramLaw.nsmul_pairing_eq_pairing_nsmul",
+      "New.Pic.ParallelogramLaw.pairing_add_add_pairing_sub",
+      "New.Pic.ParallelogramLaw.pairing_nsmul_left",
+      "New.Variety.atPoint_toUnit_comp_eq_zero",
+      "New.Variety.atPoint_zero",
+      "New.Variety.eq_pull_zero_section",
+      "New.Variety.exists_apply_lift_eq_mul_of_isFrame",
+      "New.Variety.exists_eq_lift_of_comp_whiskerRight_eq",
+      "New.Variety.instIsAbelianSchemeObjOverSchemePullback",
+      "New.Variety.instIsProperHomSchemeTensorObjOver_lib",
+      "New.Variety.isGroupBaseChange_counit",
+      "New.Variety.lift_left_comp_whiskerRight_left",
+      "New.Variety.locallyQuasiFinite_of_pull_picClass",
+      "New.Variety.pairing_comm",
+      "New.Variety.pairing_comp",
+      "New.Variety.pairing_eq_of_fpqc_cover",
+      "New.Variety.pull_nsmul_eq_sq_smul"
+    ]
+  }
+}

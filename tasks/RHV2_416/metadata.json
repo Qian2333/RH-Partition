@@ -1,0 +1,56 @@
+{
+  "title_en": "Polarisation of paired determinant products and unitary averaging",
+  "title_zh": "配对行列式积的极化与酉群平均",
+  "mathematical_techniques": [
+    "polarisation of multilinear determinant products",
+    "unitary group averaging",
+    "conjugate Weyl representations and orthogonality",
+    "matrix polynomial substitution and maximal minors",
+    "Schur module spanning arguments",
+    "linear functionals on multivariate polynomial rings"
+  ],
+  "task_id": "RHV2_416",
+  "difficulty_tier": "L2",
+  "part": "Lib.GLn",
+  "modules": [
+    "Lib.GLn.SchurModule.Polarisation"
+  ],
+  "dag_layer": 21,
+  "upstream_interfaces": [
+    "RHV2_393"
+  ],
+  "exported_targets": [
+    "New.exists_forall_eq_mul_map_det_pow",
+    "New.exists_pairedDetProd_eq_sum_unitary"
+  ],
+  "required_targets": [
+    "New.span_conjWeylRep_eq_top",
+    "New.mem_span_rowSubst_unitary",
+    "New.map_pairedDetProd",
+    "New.pairedDetProd_mem_nablaFamily",
+    "New.rowSubst_pairedDetProd_X",
+    "New.exists_pairedDetProd_eq_sum_unitary",
+    "New.exists_forall_map_eq_integral_translate",
+    "New.eq_smul_det_pow_of_unitary",
+    "New.exists_forall_eq_mul_map_det_pow"
+  ],
+  "obligation_count": 9,
+  "proof_loc": 161,
+  "kernel_upstream": [
+    "RHV2_007",
+    "RHV2_014",
+    "RHV2_022",
+    "RHV2_033",
+    "RHV2_046",
+    "RHV2_047",
+    "RHV2_073",
+    "RHV2_106",
+    "RHV2_109",
+    "RHV2_132",
+    "RHV2_153",
+    "RHV2_198",
+    "RHV2_199",
+    "RHV2_365",
+    "RHV2_393"
+  ]
+}

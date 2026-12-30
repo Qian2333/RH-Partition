@@ -1,0 +1,32 @@
+{
+  "modules": [
+    "New.Spanning.SecondMoment.PositiveType"
+  ],
+  "upstream": [
+    "Lib.Adelic.Adeles.AdditiveCharacter",
+    "Lib.Adelic.Adeles.Basic",
+    "Lib.Adelic.Hecke.Basic",
+    "Lib.Adelic.QuotientMeasure.Basic",
+    "Lib.Adelic.Unitary.Defs",
+    "Lib.Base",
+    "Lib.General.Analysis.FiniteFourier",
+    "Lib.General.Groups.BesselGroups",
+    "Lib.General.Groups.CongruenceSubgroups",
+    "Lib.General.LinearAlgebra.IntegralLattices",
+    "Lib.General.Measure.IdempotentKernel",
+    "Lib.General.Topology",
+    "Lib.Speed"
+  ],
+  "required": {
+    "New.Spanning.SecondMoment.PositiveType": [
+      "New.card_le_card_filter_vecMul_eq_zero",
+      "New.card_mul_sum_det_eq_zero_le",
+      "New.expect_addChar_dotProduct",
+      "New.inner_addChar_invTranspose_smul_single",
+      "New.inner_sum_sum_eq_card_mul",
+      "New.norm_sq_sum_tmul_eq_card_mul_sum",
+      "New.orthonormal_addChar_div_sqrt",
+      "New.re_sum_addChar_dotProduct_mul_le"
+    ]
+  }
+}

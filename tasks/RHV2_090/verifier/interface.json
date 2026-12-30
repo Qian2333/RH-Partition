@@ -1,0 +1,52 @@
+{
+  "modules": [
+    "Lib.General.LinearAlgebra.MinorProducts"
+  ],
+  "upstream": [
+    "Lib.Adelic.Hecke.Basic",
+    "Lib.Base",
+    "Lib.DiscreteSeries.FlenstedJensen.Defs",
+    "Lib.DiscreteSeries.Haar.CayleyChart",
+    "Lib.General.Analysis.GaussianIntegral",
+    "Lib.General.Analysis.HolomorphicIntegrals",
+    "Lib.General.Groups.CongruenceSubgroups",
+    "Lib.General.LinearAlgebra.HermitianMatrices",
+    "Lib.General.Measure.HaarNormalisation",
+    "Lib.General.Topology",
+    "Lib.Speed"
+  ],
+  "required": {
+    "Lib.General.LinearAlgebra.MinorProducts": [
+      "New.DiscreteSeries.det_eq_prod_diag_of_blockTriangular",
+      "New.DiscreteSeries.neg_sum_abs_le_and_le_sum_abs",
+      "New.DiscreteSeries.weightMinors_ite_eq_zpow",
+      "New.IsBorelMatrix.congr_simp",
+      "New.IsBorelMatrix.diag_ne_zero",
+      "New.IsBorelMatrix.inv",
+      "New.IsBorelMatrix.inv_apply_diag",
+      "New.IsBorelMatrix.mul",
+      "New.IsBorelMatrix.mul_apply_diag",
+      "New.alternatingMap_eq_sum_minors",
+      "New.analyticAt_weightMinors",
+      "New.conj_weightMinors",
+      "New.det_fromCols_eq_sum_minors",
+      "New.det_mul_eq_sum_minors",
+      "New.enumSubset",
+      "New.exists_alternatingMap_det_fromCols",
+      "New.fischer_det_inequality",
+      "New.fischer_inequality",
+      "New.hadamard_det_inequality",
+      "New.norm_det_fromCols_one_submatrix",
+      "New.sum_norm_det_fromCols_sq_le",
+      "New.weightMinors.congr_simp",
+      "New.weightMinors_add_ite",
+      "New.weightMinors_const",
+      "New.weightMinors_diagonal",
+      "New.weightMinors_diagonal_mul",
+      "New.weightMinors_eq_det_zpow_mul_prod",
+      "New.weightMinors_neg",
+      "New.weightMinors_one",
+      "New.weightMinors_transpose"
+    ]
+  }
+}

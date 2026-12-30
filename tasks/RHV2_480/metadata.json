@@ -1,0 +1,49 @@
+{
+  "title_en": "Multiplicativity of space characters and rank twisting for automorphic characters of CM fields",
+  "title_zh": "CM 域自守特征的空间特征乘法性与秩扭转",
+  "mathematical_techniques": [
+    "CM fields and the CM involution on adeles",
+    "Hecke characters of the idele group",
+    "Base change of automorphic characters",
+    "Unitary ideles and splitting characters of prescribed weight",
+    "Rank twists and parity of finite cardinals"
+  ],
+  "task_id": "RHV2_480",
+  "difficulty_tier": "L1",
+  "part": "Lib.ClassField",
+  "modules": [
+    "Lib.ClassField.HeckeCharacter.SplittingCharacters"
+  ],
+  "dag_layer": 24,
+  "upstream_interfaces": [
+    "RHV2_459"
+  ],
+  "exported_targets": [
+    "New.AutChar.spaceChar_mul",
+    "New.AutChar.spaceChar_rankTwist_eq_ite"
+  ],
+  "required_targets": [
+    "New.divStar_eq_iff",
+    "New.divStar_eq_one_iff",
+    "New.HeckeChar.exists_baseChange_eq",
+    "New.HeckeChar.exists_baseChange_iff",
+    "New.AutChar.spaceChar_eq_iff",
+    "New.HeckeChar.isSplitting_iff",
+    "New.AutChar.spaceChar_autChar",
+    "New.AutChar.spaceChar_mul",
+    "New.AutChar.spaceChar_inv_mul_upsilonU1_pow",
+    "New.AutChar.spaceChar_add_two_mul",
+    "New.AutChar.spaceChar_stdChar",
+    "New.AutChar.spaceChar_rankTwist_eq_ite",
+    "New.AutChar.inv_spaceChar_rankTwist_inv"
+  ],
+  "obligation_count": 13,
+  "proof_loc": 82,
+  "kernel_upstream": [
+    "RHV2_002",
+    "RHV2_174",
+    "RHV2_269",
+    "RHV2_448",
+    "RHV2_459"
+  ]
+}

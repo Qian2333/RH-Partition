@@ -1,0 +1,38 @@
+{
+  "modules": [
+    "Lib.GaloisRep.BaseChange.Defs"
+  ],
+  "upstream": [
+    "Lib.Adelic.Adeles.AdditiveCharacter",
+    "Lib.Adelic.Adeles.Basic",
+    "Lib.Adelic.Hecke.Basic",
+    "Lib.Adelic.QuotientMeasure.Basic",
+    "Lib.Adelic.Unitary.Defs",
+    "Lib.Base",
+    "Lib.General.Groups.CongruenceSubgroups",
+    "Lib.General.Measure.IdempotentKernel",
+    "Lib.General.Topology",
+    "Lib.Speed"
+  ],
+  "required": {
+    "Lib.GaloisRep.BaseChange.Defs": [
+      "New.CocyclesSplit",
+      "New.IsMatchingPair",
+      "New.IsNormRoot",
+      "New.IsProfiniteRing",
+      "New.IsRootQuotient",
+      "New.IsTameAtLevel",
+      "New.U.mapEnd",
+      "New.baseChangeGf",
+      "New.below_comap",
+      "New.bijective_pow_of_ne_one_of_prime_finrank",
+      "New.galoisGf",
+      "New.map_twistedNorm",
+      "New.twistedNorm",
+      "New.twistedNorm_conj",
+      "New.twistedNorm_mem",
+      "New.twistedNorm_succ",
+      "New.twistedNorm_succ'"
+    ]
+  }
+}

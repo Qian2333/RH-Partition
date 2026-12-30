@@ -1,0 +1,37 @@
+{
+  "modules": [
+    "Lib.Shimura.AbelianScheme.IsogenyFlatness"
+  ],
+  "upstream": [
+    "Lib.Base",
+    "Lib.Cohomology.Etale.Basic",
+    "Lib.Cohomology.Etale.BijectiveComparisons",
+    "Lib.Cohomology.Etale.DenseSubfunctors",
+    "Lib.Cohomology.Etale.FilteredLimits",
+    "Lib.Cohomology.ProperBaseChange.PlaceSpace",
+    "Lib.General.Algebra.AbsIntegrallyClosed",
+    "Lib.General.Algebra.LongExactSequences",
+    "Lib.General.Geometry.DenseComplexPoints",
+    "Lib.General.Geometry.EtaleCharts",
+    "Lib.General.Geometry.GeometricPoints",
+    "Lib.General.Geometry.LineBundles",
+    "Lib.General.Geometry.PointsOfProperSchemes",
+    "Lib.General.Geometry.ProjectiveSpace",
+    "Lib.General.Groups.CongruenceSubgroups",
+    "Lib.Shimura.AbelianScheme.Basic",
+    "Lib.Speed"
+  ],
+  "required": {
+    "Lib.Shimura.AbelianScheme.IsogenyFlatness": [
+      "Ideal.map_maximalIdeal_eq_maximalIdeal_of_mem_minimalPrimes",
+      "New.Variety.exists_isAdditive_comp_eq_of_isIsogeny",
+      "New.Variety.flat_descendsAlong_fpqc",
+      "New.Variety.flat_left_of_isPullback_flat",
+      "New.Variety.flat_of_isPullback_of_map_maximalIdeal_eq",
+      "New.Variety.fst_comp_add_snd_comp_left_mem",
+      "New.Variety.isIsogeny_of_locallyQuasiFinite",
+      "New.Variety.isPullback_fst_comp_add",
+      "rTensor_subtype_maximalIdeal_injective_of_map_eq_of_flat"
+    ]
+  }
+}

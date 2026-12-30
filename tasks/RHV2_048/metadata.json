@@ -1,0 +1,68 @@
+{
+  "title_en": "Higman projectivity and devissage for discrete modules over topological groups",
+  "title_zh": "拓扑群上离散模的 Higman 投影性与 dévissage",
+  "mathematical_techniques": [
+    "Higman projectivity of discrete modules",
+    "devissage for modules killed by prime powers",
+    "short exact sequences of group representations",
+    "Sylow-type open subgroups of compact topological groups",
+    "permutation modules and orbit decompositions",
+    "multiplicative invariants valued in nonnegative rationals"
+  ],
+  "task_id": "RHV2_048",
+  "difficulty_tier": "L3",
+  "part": "Lib.General",
+  "modules": [
+    "Lib.General.Algebra.CartanMap"
+  ],
+  "dag_layer": 4,
+  "upstream_interfaces": [
+    "RHV2_025"
+  ],
+  "exported_targets": [
+    "New.DiscreteModule.FiniteKilledFixedInj",
+    "New.DiscreteModule.FiniteKilledFixedInj.finite",
+    "New.DiscreteModule.FiniteKilledFixedInj.injective",
+    "New.DiscreteModule.FiniteKilledFixedInj.isHigmanProjective_of_coprime",
+    "New.DiscreteModule.FiniteKilledFixedInj.left_of_isShortExact",
+    "New.DiscreteModule.FiniteKilledFixedInj.mk",
+    "New.DiscreteModule.FiniteKilledFixedInj.nsmul_eq_zero",
+    "New.DiscreteModule.FiniteKilledFixedInj.right_of_isShortExact",
+    "New.DiscreteModule.FiniteKilledFixedInj.trivialOn",
+    "New.DiscreteModule.IsHigmanProjective",
+    "New.DiscreteModule.TrivialOn",
+    "New.DiscreteModule.devissage_induction",
+    "New.DiscreteModule.diagonalPermModule",
+    "New.DiscreteModule.exists_diagonalPermModule_isHigmanProjective",
+    "New.DiscreteModule.exists_open_sylow"
+  ],
+  "required_targets": [
+    "New.DiscreteModule.TrivialOn.conj_apply_eq_of_mk_eq",
+    "New.DiscreteModule.TrivialOn.isHigmanProjective_iff",
+    "New.DiscreteModule.FiniteKilledFixedInj.left_of_isShortExact",
+    "New.DiscreteModule.FiniteKilledFixedInj.right_of_isShortExact",
+    "New.DiscreteModule.isHigmanProjective_of_coprime_index",
+    "New.DiscreteModule.FiniteKilledFixedInj.isHigmanProjective_of_coprime",
+    "New.DiscreteModule.devissage_induction",
+    "New.DiscreteModule.exists_open_sylow",
+    "New.DiscreteModule.exists_normal_pow_mem_not_dvd_card",
+    "New.DiscreteModule.FiniteKilledFixedInj.diagonalPermModule",
+    "New.DiscreteModule.isHigmanProjective_diagonalPermModule",
+    "New.DiscreteModule.exists_diagonalPermModule_isHigmanProjective",
+    "New.DiscreteModule.eq_one_of_prod_quotient",
+    "New.DiscreteModule.exists_isShortExact_permModule",
+    "New.DiscreteModule.perm_pow_eq_one_of_map_sub",
+    "New.DiscreteModule.hyperplaneAction_toPerm_apply",
+    "New.DiscreteModule.hyperplaneAction_toPerm_sub",
+    "New.DiscreteModule.sum_hyperplaneAction_toPerm_apply_one",
+    "New.DiscreteModule.apply_eq_of_equiv",
+    "New.DiscreteModule.apply_restrictAlong_eq_of_inv_mul_mem",
+    "New.DiscreteModule.apply_diagonalPermModule_eq_of_affine",
+    "New.DiscreteModule.IsMultiplicative.eq_one_of_eq_one_on_isHigmanProjective"
+  ],
+  "obligation_count": 22,
+  "proof_loc": 288,
+  "kernel_upstream": [
+    "RHV2_025"
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "title_en": "Exact residue-class prime sums and jet-size bounds over places",
+  "title_zh": "位上剩余类素数和的精确恒等式与 jet 大小的界",
+  "mathematical_techniques": [
+    "Prime counting in arithmetic progressions",
+    "Von Mangoldt weights in residue classes",
+    "Euler's totient function",
+    "Truncated sums with positive parts",
+    "Logarithmic derivative mean values",
+    "Interval bounds for arithmetic quantities"
+  ],
+  "task_id": "RHV2_687",
+  "difficulty_tier": "L2",
+  "part": "New.Reduction",
+  "modules": [
+    "New.Reduction.PrimeSums"
+  ],
+  "dag_layer": 35,
+  "upstream_interfaces": [
+    "RHV2_675"
+  ],
+  "exported_targets": [
+    "New.Data.card_aPlaces",
+    "New.Data.f_eq_card_aPlaces_mul",
+    "New.Data.jetSize_mem_Icc",
+    "New.Data.mainAmount",
+    "New.Data.mainAmount_nonneg",
+    "New.Data.mainPrimeSum",
+    "New.Data.totalRemainder",
+    "New.Data.totalRemainder_eq"
+  ],
+  "required_targets": [
+    "New.lambdaKResidueClass_eq_ite",
+    "New.sum_lambdaKResidueClass_mul_posPart",
+    "New.Data.card_aPlaces",
+    "New.Data.f_eq_card_aPlaces_mul",
+    "New.Data.mem_aPlaces_iff_of_mul_mem_bPlaces",
+    "New.Data.card_filter_mem_bPlaces",
+    "New.Data.sum_aPlaces_lambdaKResidueClass_mul_posPart",
+    "New.Data.sum_aPlaces_primeSum",
+    "New.Data.sum_log_weight",
+    "New.Data.card_aPlaces_mul_mainPrimeSum",
+    "New.Data.totalRemainder_eq",
+    "New.Data.lambdaKResidueClass_mul_posPart_le_ite",
+    "New.Data.primeSum_le",
+    "New.Data.primeSum_mem_Icc",
+    "New.Data.jetSize_mem_Icc",
+    "New.Data.jetSize_sub_primeSum_mem_Icc",
+    "New.Data.directionAmount_mem_Icc",
+    "New.Data.le_mainAmount",
+    "New.Data.mainAmount_nonneg"
+  ],
+  "obligation_count": 19,
+  "proof_loc": 138,
+  "kernel_upstream": [
+    "RHV2_002",
+    "RHV2_091",
+    "RHV2_119",
+    "RHV2_145",
+    "RHV2_620",
+    "RHV2_639",
+    "RHV2_665",
+    "RHV2_675"
+  ]
+}

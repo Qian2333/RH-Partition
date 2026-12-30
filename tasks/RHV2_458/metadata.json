@@ -1,0 +1,67 @@
+{
+  "title_en": "Power-of-ℓ bound for reductions of relations in Greenberg–Wiles counting",
+  "title_zh": "Greenberg–Wiles 计数中关系约化基数的 ℓ 幂次下界",
+  "mathematical_techniques": [
+    "Galois cohomology of discrete modules over number fields",
+    "Greenberg–Wiles relation counting",
+    "ℓ-torsion submodules and quotients of character modules",
+    "cyclotomic character modulo ℓ",
+    "Selmer groups and local conditions at decomposition groups",
+    "split prime places and Frobenius elements",
+    "procyclic Galois groups and their open subgroups"
+  ],
+  "task_id": "RHV2_458",
+  "difficulty_tier": "L2",
+  "part": "Lib.ClassField",
+  "modules": [
+    "Lib.ClassField.GreenbergWiles.RelationsModL"
+  ],
+  "dag_layer": 23,
+  "upstream_interfaces": [
+    "RHV2_436"
+  ],
+  "exported_targets": [
+    "New.RelationSetting.exists_pow_le_card_reductions",
+    "New.RelationSetting.reductions"
+  ],
+  "required_targets": [
+    "New.card_torsionBy_le_of_surjective",
+    "New.RelationSetting.apply_eq_of_mkQ_eq",
+    "New.RelationSetting.pow_le_card_reductions_mul",
+    "New.IsLargeLevel.SplitPlaces.exists_add_two_primes",
+    "New.IsLargeLevel.SplitPlaces.le_stabilizer",
+    "New.RelationSetting.cyclotomicCharMod_eq_one_of_mem_ker_torsionAction",
+    "New.RelationSetting.trivialOn_ker_torsionAction",
+    "New.RelationSetting.le_ker_torsionAction",
+    "New.RelationSetting.coprime_index_ker_torsionAction",
+    "New.RelationSetting.card_torsionBy_cocycles_le",
+    "New.RelationSetting.exists_generator_mod_ker",
+    "New.RelationSetting.card_allowedTorsion_le",
+    "New.RelationSetting.exists_hasFewCocycles_torsion",
+    "New.RelationSetting.card_torsionBy_cocycles_mul_pow_le",
+    "New.RelationSetting.exists_pow_le_card_reductions",
+    "New.RelationSetting.finite_reductions"
+  ],
+  "obligation_count": 16,
+  "proof_loc": 234,
+  "kernel_upstream": [
+    "RHV2_002",
+    "RHV2_006",
+    "RHV2_019",
+    "RHV2_025",
+    "RHV2_045",
+    "RHV2_048",
+    "RHV2_054",
+    "RHV2_063",
+    "RHV2_079",
+    "RHV2_100",
+    "RHV2_101",
+    "RHV2_194",
+    "RHV2_340",
+    "RHV2_362",
+    "RHV2_387",
+    "RHV2_408",
+    "RHV2_409",
+    "RHV2_436"
+  ]
+}

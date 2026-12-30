@@ -1,0 +1,47 @@
+{
+  "modules": [
+    "Lib.Cohomology.Etale.DenseSubfunctors"
+  ],
+  "upstream": [
+    "Lib.Base",
+    "Lib.Cohomology.Etale.Basic",
+    "Lib.Cohomology.Etale.BijectiveComparisons",
+    "Lib.General.Algebra.AbsIntegrallyClosed",
+    "Lib.General.Algebra.LongExactSequences",
+    "Lib.Speed"
+  ],
+  "required": {
+    "Lib.Cohomology.Etale.DenseSubfunctors": [
+      "New.Variety.H.map_map",
+      "New.Variety.H.push_bijective_of_points",
+      "New.Variety.H.sum_map_eq_zero_of_relationLocus",
+      "New.Variety.HasPartitions.eq_zero_of_zero_ring",
+      "New.Variety.HasPartitions.hasZariskiDescent",
+      "New.Variety.HasPartitions.isCohomDense_partition",
+      "New.Variety.IsClosedClass.comap",
+      "New.Variety.IsClosedClass.freeAb_iSup",
+      "New.Variety.IsClosedClass.freeAb_of_bijective",
+      "New.Variety.IsCohomDense.inf",
+      "New.Variety.IsCohomDense.isCohomEquiv",
+      "New.Variety.IsCohomDense.isCohomEquiv_of_fromPreimage",
+      "New.Variety.IsCohomDense.mono",
+      "New.Variety.IsCohomDense.of_preimage_le",
+      "New.Variety.IsCohomDense.of_top_le",
+      "New.Variety.IsCohomDense.preimage",
+      "New.Variety.IsCohomDense.trans",
+      "New.Variety.IsTest.isRadical_span_idempotent",
+      "New.Variety.bijective_map_prod_map_of_idempotent",
+      "New.Variety.elemKillingMaps",
+      "New.Variety.exists_dvd_idempotent_of_notMem",
+      "New.Variety.hasPartitions_locConstCoeff",
+      "New.Variety.isCohomEquiv_iff_range",
+      "New.Variety.mayer_vietoris_shortExact",
+      "New.Variety.mono_of_app_injective",
+      "New.Variety.pointMap_bijective_of_existsUnique",
+      "New.Variety.preimage_pointMap_elemKillingMaps_sup",
+      "New.Variety.relationLocus",
+      "New.Variety.relationLocus_sum_eq_zero",
+      "_private.Lib.Cohomology.Etale.DenseSubfunctors.0.New.Variety.H.mapHom_apply"
+    ]
+  }
+}

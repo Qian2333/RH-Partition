@@ -1,0 +1,23 @@
+{
+  "modules": [
+    "Lib.Analytic.PolyaVinogradov"
+  ],
+  "upstream": [
+    "Lib.Analytic.ZeroSymmetry",
+    "Lib.Base",
+    "Lib.Speed"
+  ],
+  "required": {
+    "Lib.Analytic.PolyaVinogradov": [
+      "New.apply_eq_sum_moebius_smul_of_changeLevel_eq",
+      "New.card_divisors_le_two_mul_sqrt",
+      "New.filter_dvd_Ioc_eq_image_mul",
+      "New.four_mul_le_norm_stdAddChar_sub_one",
+      "New.norm_gaussSum_of_isPrimitive",
+      "New.norm_sum_le_of_isPrimitive",
+      "New.norm_sum_stdAddChar_pow_le",
+      "New.polya_vinogradov",
+      "New.sum_eq_sum_divisors_of_changeLevel_eq"
+    ]
+  }
+}

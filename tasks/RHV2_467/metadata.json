@@ -1,0 +1,81 @@
+{
+  "title_en": "Theta jet series and finite-adelic approximation for Weil representations over CM fields",
+  "title_zh": "CM 域上 Weil 表示的 theta jet 级数与有限阿代尔逼近",
+  "mathematical_techniques": [
+    "Weil representations over CM fields",
+    "Theta functions and Appell–Humbert theory",
+    "Multivariate formal power series and jet operators",
+    "Adeles and Schwartz–Bruhat functions",
+    "Semicharacters and canonical multipliers",
+    "Dense approximation of rational adelic vectors"
+  ],
+  "task_id": "RHV2_467",
+  "difficulty_tier": "L1",
+  "part": "Lib.Weil",
+  "modules": [
+    "Lib.Weil.Construction.ThetaJets"
+  ],
+  "dag_layer": 23,
+  "upstream_interfaces": [
+    "RHV2_094",
+    "RHV2_282",
+    "RHV2_427",
+    "RHV2_448"
+  ],
+  "exported_targets": [
+    "New.Space.IsJetConjugate",
+    "New.Space.IsStd",
+    "New.Space.IsStd.mk",
+    "New.Space.IsStd.point_eq_one",
+    "New.Space.IsStd.signs_eq_one",
+    "New.Space.constantCoeff_jetSeries",
+    "New.Space.jetSeries",
+    "New.Space.jetSeries_apply",
+    "New.Space.jet_jetSeries_eq_theta",
+    "New.boxes",
+    "New.denseRange_finiteImage",
+    "New.entireTheta_translate_finiteImage",
+    "New.exists_finiteImage_approx",
+    "New.instIsStdProdHomStdSpace",
+    "New.instIsStdStdSpace",
+    "New.realImage",
+    "New.schurJet",
+    "New.semichar_finiteImage",
+    "New.vecAtPoint_eq_adelicSum"
+  ],
+  "required_targets": [
+    "New.Space.jet_jetSeries_eq_theta",
+    "New.Space.constantCoeff_jetSeries",
+    "New.denseRange_finiteImage",
+    "New.exists_finiteImage_approx",
+    "New.vecAtPoint_eq_adelicSum",
+    "New.entireTheta_translate_finiteImage",
+    "New.realImage_smul_apply",
+    "New.finiteImage_smul_apply",
+    "New.semichar_finiteImage",
+    "New.instIsStdStdSpace",
+    "New.instIsStdProdHomStdSpace"
+  ],
+  "obligation_count": 11,
+  "proof_loc": 85,
+  "kernel_upstream": [
+    "RHV2_002",
+    "RHV2_007",
+    "RHV2_011",
+    "RHV2_014",
+    "RHV2_061",
+    "RHV2_073",
+    "RHV2_075",
+    "RHV2_094",
+    "RHV2_095",
+    "RHV2_116",
+    "RHV2_269",
+    "RHV2_282",
+    "RHV2_304",
+    "RHV2_308",
+    "RHV2_353",
+    "RHV2_375",
+    "RHV2_427",
+    "RHV2_448"
+  ]
+}

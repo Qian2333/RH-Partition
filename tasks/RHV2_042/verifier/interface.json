@@ -1,0 +1,27 @@
+{
+  "modules": [
+    "Lib.Adelic.QuotientMeasure.UnfoldingInStages"
+  ],
+  "upstream": [
+    "Lib.Adelic.QuotientMeasure.Basic",
+    "Lib.Base",
+    "Lib.General.Measure.IdempotentKernel",
+    "Lib.Speed"
+  ],
+  "required": {
+    "Lib.Adelic.QuotientMeasure.UnfoldingInStages": [
+      "New.Exchange.exists_integral_stages_eq_mul",
+      "New.cosetMeasure",
+      "New.dense_eq_zero_of_integral_cosetMeasure_eq_zero",
+      "New.dense_re_eq_zero_of_integral_cosetMeasure_eq_zero",
+      "New.eq_zero_of_integral_cosetMeasure_eq_zero",
+      "New.exists_integral_comp_quotMeasure_eq_smul",
+      "New.integral_integral_quotMeasure_translate",
+      "New.integral_quotMeasure_eq_integral_cosetMeasure",
+      "New.integral_quotMeasure_eq_integral_cosetMeasure_prod",
+      "New.integral_quotMeasure_eq_zero_of_mean",
+      "New.integral_quotMeasure_eq_zero_of_twist",
+      "New.integral_quotMeasure_stages"
+    ]
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "title_en": "Convergence, automorphy, and Euler factorization of the Rallis series",
+  "title_zh": "Rallis 级数的收敛性、自守性与欧拉分解",
+  "mathematical_techniques": [
+    "Weil representation vacuum Fourier coefficients",
+    "Rallis series of automorphic forms",
+    "uniform summability over adelic quotient cosets",
+    "Petersson inner product and real convolution",
+    "Euler products of vacuum coefficient sums",
+    "adelic level subgroups and unramified places"
+  ],
+  "task_id": "RHV2_609",
+  "difficulty_tier": "L4",
+  "part": "Lib.SiegelWeil",
+  "modules": [
+    "Lib.SiegelWeil.UnramifiedSeries.RallisSeries"
+  ],
+  "dag_layer": 30,
+  "upstream_interfaces": [
+    "RHV2_588"
+  ],
+  "exported_targets": [
+    "New.SiegelWeil.continuous_rallisSeries",
+    "New.SiegelWeil.exists_form_eq_rallisSeries",
+    "New.SiegelWeil.hasSum_petersson_rallisSeries",
+    "New.SiegelWeil.isAutomorphic_rallisSeries",
+    "New.SiegelWeil.norm_rallisSeries_le",
+    "New.SiegelWeil.rallisSeries_const",
+    "New.SiegelWeil.realConv_rallisSeries",
+    "New.SiegelWeil.vacuumSum",
+    "New.SiegelWeil.vacuumSum_eq_of_hasProd",
+    "New.SiegelWeil.vacuumSum_eq_tsum"
+  ],
+  "required_targets": [
+    "New.SiegelWeil.induction_on_stepWeight",
+    "New.SiegelWeil.summable_norm_vacuumCoeff",
+    "New.SiegelWeil.tendstoUniformly_rallisSeries",
+    "New.SiegelWeil.norm_rallisSeries_le",
+    "New.SiegelWeil.continuous_rallisSeries",
+    "New.SiegelWeil.rallisSeries_comp_mul_left",
+    "New.SiegelWeil.rallisSeries_comp_mul_right",
+    "New.SiegelWeil.rallisSeries_mul_of_mem_localLevel",
+    "New.SiegelWeil.hasLevel_rallisSeries",
+    "New.SiegelWeil.hasSum_integral_mul_rallisSeries",
+    "New.SiegelWeil.realConv_rallisSeries",
+    "New.SiegelWeil.hasSum_petersson_rallisSeries",
+    "New.SiegelWeil.isAutomorphic_rallisSeries",
+    "New.SiegelWeil.isForm_rallisSeries",
+    "New.SiegelWeil.exists_form_eq_rallisSeries",
+    "New.SiegelWeil.rallisSeries_union",
+    "New.SiegelWeil.tsum_compl_one_norm_vacuumCoeff_le",
+    "New.SiegelWeil.eq_zero_of_rallisSeries_eq_zero_of_tsum_le",
+    "New.SiegelWeil.hasLevel_rallisSeries_of_disjoint",
+    "New.SiegelWeil.eq_zero_of_rallisSeries_eq_zero",
+    "New.SiegelWeil.rallisSeries_const",
+    "New.SiegelWeil.IsUnramifiedOn.mono",
+    "New.SiegelWeil.vacuumCoeff_cosetRep_mk",
+    "New.SiegelWeil.vacuumSum_eq_tsum",
+    "New.SiegelWeil.vacuumSum_empty",
+    "New.SiegelWeil.vacuumSum_union",
+    "New.SiegelWeil.tendsto_vacuumSum_inter",
+    "New.SiegelWeil.vacuumSum_eq_of_hasProd"
+  ],
+  "obligation_count": 28,
+  "proof_loc": 342,
+  "kernel_upstream": [
+    "RHV2_002",
+    "RHV2_014",
+    "RHV2_018",
+    "RHV2_033",
+    "RHV2_046",
+    "RHV2_061",
+    "RHV2_073",
+    "RHV2_079",
+    "RHV2_174",
+    "RHV2_189",
+    "RHV2_269",
+    "RHV2_308",
+    "RHV2_357",
+    "RHV2_448",
+    "RHV2_588"
+  ]
+}

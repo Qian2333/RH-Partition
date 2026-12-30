@@ -1,0 +1,57 @@
+{
+  "title_en": "Smoothness of relative dimension d from holomorphic immersion and tangent-rank data",
+  "title_zh": "由全纯浸入与切空间秩条件推出相对维数 d 的光滑性",
+  "mathematical_techniques": [
+    "Smooth morphisms of schemes",
+    "Kähler differentials",
+    "Unramified and étale morphisms",
+    "Valuation rings and specialization",
+    "Infinitesimal deformations over dual numbers",
+    "Holomorphic immersions in several complex variables"
+  ],
+  "task_id": "RHV2_219",
+  "difficulty_tier": "L3",
+  "part": "Lib.General",
+  "modules": [
+    "Lib.General.Geometry.SmoothnessCriterion"
+  ],
+  "dag_layer": 12,
+  "upstream_interfaces": [
+    "RHV2_052",
+    "RHV2_205"
+  ],
+  "exported_targets": [
+    "New.Variety.exists_landsIn_smoothOfRelativeDimension"
+  ],
+  "required_targets": [
+    "New.Variety.exists_etale_away_of_faithful",
+    "New.Variety.span_tmul_differential",
+    "New.Variety.exists_span_differentials",
+    "New.Variety.isUnramifiedAt_of_span_differentials",
+    "New.Variety.isIntegrallyClosed_mvPolynomial_fin",
+    "New.Variety.isStandardSmoothOfRelativeDimension_of_mvPolynomial",
+    "New.Variety.exists_isStandardSmoothOfRelativeDimension_away",
+    "New.Variety.specMap_comp_mono_eq_iff",
+    "New.Variety.finrank_cotangent_le",
+    "New.Variety.inl_fst_eq_of_formallyUnramified",
+    "New.Variety.eq_zero_of_fderiv_ofSection_eq_zero",
+    "New.Variety.eq_zero_of_eventually_eval_eq_zero",
+    "New.Variety.eq_zero_of_eventually_ofSection_eq_zero",
+    "New.Variety.ofSection_eq_zero_of_specializes",
+    "New.Variety.ofSection_eval₂Hom_eventuallyEq",
+    "New.Variety.eq_zero_of_ofSection_eq_zero",
+    "New.Variety.exists_smooth_open_of_standardSmooth_away",
+    "New.Variety.exists_landsIn_smoothOfRelativeDimension"
+  ],
+  "obligation_count": 18,
+  "proof_loc": 231,
+  "kernel_upstream": [
+    "RHV2_013",
+    "RHV2_026",
+    "RHV2_052",
+    "RHV2_073",
+    "RHV2_111",
+    "RHV2_185",
+    "RHV2_205"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "modules": [
+    "Lib.General.LinearAlgebra.TensorChains"
+  ],
+  "upstream": [
+    "Lib.Base",
+    "Lib.Speed"
+  ],
+  "required": {
+    "Lib.General.LinearAlgebra.TensorChains": [
+      "New.TensorChain",
+      "New.TensorChain.compUpTo_liftInPairs_tmul",
+      "New.TensorChain.lift",
+      "New.TensorChain.liftInPairs",
+      "New.TensorChain.liftInPairs_tmul",
+      "New.TensorChain.lift_ofPairs",
+      "New.TensorChain.lift_pure",
+      "New.TensorChain.lift_sub",
+      "New.TensorChain.lift_succ_tmul",
+      "New.TensorChain.lift_zero_apply",
+      "New.TensorChain.map",
+      "New.TensorChain.map_ofPairs",
+      "New.TensorChain.map_pure",
+      "New.TensorChain.ofPairs",
+      "New.TensorChain.pure",
+      "New.TensorChain.pure_congr",
+      "New.TensorChain.pure_smul",
+      "New.TensorChain.pure_succ",
+      "New.TensorChain.pure_sum",
+      "New.TensorChain.pure_zero",
+      "New.compUpTo",
+      "New.compUpTo._f",
+      "New.compUpTo_succ_apply",
+      "New.compUpTo_zero_apply",
+      "New.exists_GL_smul_single",
+      "New.index_stabilizer_GL_vector",
+      "New.tensor_eq_zero_of_separating"
+    ]
+  }
+}

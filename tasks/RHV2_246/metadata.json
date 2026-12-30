@@ -1,0 +1,50 @@
+{
+  "title_en": "The length of a matrix kernel equals the least valuation of a maximal minor",
+  "title_zh": "矩阵核的长度等于极大子式的最小赋值",
+  "mathematical_techniques": [
+    "Discrete valuation rings",
+    "Additive valuation and module length",
+    "Maximal minors and determinantal divisors",
+    "Diagonal matrices and row spans",
+    "Matrix kernels over quotient modules",
+    "Row lattices and quotient modules"
+  ],
+  "task_id": "RHV2_246",
+  "difficulty_tier": "L2",
+  "part": "Lib.General",
+  "modules": [
+    "Lib.General.Algebra.SharpMinors"
+  ],
+  "dag_layer": 13,
+  "upstream_interfaces": [
+    "RHV2_217"
+  ],
+  "exported_targets": [
+    "New.Selmer.isLeast_length_matrixKernel",
+    "New.Selmer.matrixKernel",
+    "New.Selmer.maximalMinors",
+    "New.Selmer.mem_matrixKernel"
+  ],
+  "required_targets": [
+    "New.Selmer.image_maximalMinors",
+    "New.Selmer.mem_matrixKernel",
+    "New.Selmer.smul_mem_rowLattice",
+    "New.Selmer.length_matrixKernel_eq_length_linearMap",
+    "New.Selmer.length_linearMap_quotSpan_of_dvd",
+    "New.Selmer.length_linearMap_quotSpan",
+    "New.Selmer.mem_span_row_mul_diagonal_mul_iff",
+    "New.Selmer.length_quotient_span_row",
+    "New.Selmer.exists_span_row_eq_rowLattice",
+    "New.Selmer.dvd_det_of_forall_row_mem_span",
+    "New.Selmer.isLeast_length_quotient_rowLattice",
+    "New.Selmer.isLeast_length_matrixKernel"
+  ],
+  "obligation_count": 12,
+  "proof_loc": 157,
+  "kernel_upstream": [
+    "RHV2_014",
+    "RHV2_055",
+    "RHV2_200",
+    "RHV2_217"
+  ]
+}

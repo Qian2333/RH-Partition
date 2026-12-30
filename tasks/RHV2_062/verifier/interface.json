@@ -1,0 +1,41 @@
+{
+  "modules": [
+    "Lib.ClassField.GaloisCohomology.ShapiroCorestriction"
+  ],
+  "upstream": [
+    "Lib.Base",
+    "Lib.ClassField.GaloisCohomology.ContinuousCocycles",
+    "Lib.ClassField.Places.GaloisDefs",
+    "Lib.General.Groups.ProfiniteCharacters",
+    "Lib.General.Topology",
+    "Lib.Speed"
+  ],
+  "required": {
+    "Lib.ClassField.GaloisCohomology.ShapiroCorestriction": [
+      "New.DiscreteModule.HoldsCorestrictions",
+      "New.DiscreteModule.HoldsCorestrictions.coboundary_mem",
+      "New.DiscreteModule.HoldsCorestrictions.exists_corestriction",
+      "New.DiscreteModule.HoldsCorestrictions.mk",
+      "New.DiscreteModule.corestrictH0",
+      "New.DiscreteModule.cyclicClass_corestrictH0",
+      "New.DiscreteModule.exists_coset_section",
+      "New.DiscreteModule.funModule_apply_one",
+      "New.DiscreteModule.index_smul_eq_sum_const",
+      "New.DiscreteModule.index_smul_eq_zero_of_resH2",
+      "New.DiscreteModule.mapH2_sum_eq_index_smul",
+      "New.DiscreteModule.mem_of_prime_step",
+      "New.DiscreteModule.resH2_cyclicClass_eq_zero",
+      "New.DiscreteModule.resH2_cyclicClass_eq_zero_of_nsmul_eq",
+      "New.DiscreteModule.resH2_subgroupOf_eq_zero_symm",
+      "New.DiscreteModule.shapiroH2",
+      "New.DiscreteModule.shapiroH2_injective",
+      "New.DiscreteModule.shapiroZ1",
+      "New.DiscreteModule.shapiro_H0",
+      "New.DiscreteModule.shapiro_H1",
+      "New.QZChar.comap",
+      "New.QZChar.comap_apply",
+      "New.QZChar.comap_val_apply",
+      "New.QZChar.exists_ker_eq_of_isCyclic"
+    ]
+  }
+}

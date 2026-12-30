@@ -1,0 +1,71 @@
+{
+  "title_en": "Schur test and averaged cut-off integral bounds for Bessel amplitudes",
+  "title_zh": "Bessel 振幅的 Schur 检验与平均截断积分界",
+  "mathematical_techniques": [
+    "Schur test for integral operators",
+    "measurability of cut-off and weight functions",
+    "invariant integration on groups",
+    "product measures and Tonelli theorem",
+    "lattice cut-offs as partitions of unity",
+    "orbit disintegration of measures"
+  ],
+  "task_id": "RHV2_599",
+  "difficulty_tier": "L1",
+  "part": "New.Spanning",
+  "modules": [
+    "New.Spanning.RemainingTerms.SchurTest"
+  ],
+  "dag_layer": 29,
+  "upstream_interfaces": [
+    "RHV2_512",
+    "RHV2_580"
+  ],
+  "exported_targets": [
+    "New.Filling.amplitudeMajorant_sq_le",
+    "New.Filling.besselCutNormSq",
+    "New.Filling.boxCutoff",
+    "New.Filling.inCut_of_besselKernel_ne_zero",
+    "New.Filling.lintegral_boxCutoff_le_of_average",
+    "New.Filling.measurable_besselCutNormSq",
+    "New.Filling.measurable_boxCutoff",
+    "New.Filling.measurable_schurWeight",
+    "New.Filling.schurIntegral",
+    "New.Filling.schurWeight"
+  ],
+  "required_targets": [
+    "New.Filling.inCut_of_besselKernel_ne_zero",
+    "New.Filling.measurable_boxCutoff",
+    "New.Filling.measurable_besselCutNormSq",
+    "New.Filling.measurable_schurWeight",
+    "New.Filling.amplitudeMajorant_sq_le",
+    "New.Filling.lintegral_cutoff_mul_eq_mul_right",
+    "New.Filling.lintegral_cutoff_mul_le_of_average",
+    "New.Filling.enorm_besselSystem_cut_mul",
+    "New.Filling.lintegral_classCutoff_mul_sq_le",
+    "New.Filling.lintegral_eq_lintegral_orbit",
+    "New.Filling.lintegral_boxCutoff_le_of_average"
+  ],
+  "obligation_count": 11,
+  "proof_loc": 154,
+  "kernel_upstream": [
+    "RHV2_002",
+    "RHV2_014",
+    "RHV2_018",
+    "RHV2_022",
+    "RHV2_031",
+    "RHV2_046",
+    "RHV2_071",
+    "RHV2_073",
+    "RHV2_197",
+    "RHV2_239",
+    "RHV2_262",
+    "RHV2_272",
+    "RHV2_383",
+    "RHV2_433",
+    "RHV2_455",
+    "RHV2_512",
+    "RHV2_533",
+    "RHV2_557",
+    "RHV2_580"
+  ]
+}

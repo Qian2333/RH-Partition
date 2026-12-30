@@ -1,0 +1,59 @@
+{
+  "modules": [
+    "New.Spanning.Frames.QuadricPlancherel"
+  ],
+  "upstream": [
+    "Lib.Adelic.Adeles.AdditiveCharacter",
+    "Lib.Adelic.Adeles.Basic",
+    "Lib.Adelic.Adeles.IdeleModulus",
+    "Lib.Adelic.Adeles.StrongApproximation",
+    "Lib.Adelic.Hecke.Basic",
+    "Lib.Adelic.QuotientMeasure.Basic",
+    "Lib.Adelic.Unitary.Defs",
+    "Lib.Adelic.Witt.WittTheorem",
+    "Lib.Base",
+    "Lib.ClassField.GaloisCohomology.ContinuousCocycles",
+    "Lib.ClassField.Places.GaloisDefs",
+    "Lib.ClassField.Places.Ideles",
+    "Lib.DiscreteSeries.Bruhat.FloorGroups",
+    "Lib.DiscreteSeries.Bruhat.FloorMeasures",
+    "Lib.DiscreteSeries.Bruhat.FourierKernels",
+    "Lib.DiscreteSeries.Bruhat.QuadricBlocks",
+    "Lib.GaloisRep.BaseChange.Defs",
+    "Lib.GaloisRep.Hilbert90.TameActions",
+    "Lib.GaloisRep.Hilbert90.UnitaryGroups",
+    "Lib.General.Analysis.FourierTransforms",
+    "Lib.General.Groups.BesselGroups",
+    "Lib.General.Groups.CongruenceSubgroups",
+    "Lib.General.Groups.ProfiniteCharacters",
+    "Lib.General.LinearAlgebra.IntegralLattices",
+    "Lib.General.LinearAlgebra.MatrixPolynomials",
+    "Lib.General.Measure.HaarModulus",
+    "Lib.General.Measure.IdempotentKernel",
+    "Lib.General.Measure.IntegralOperators",
+    "Lib.General.Measure.QuadricDisintegration",
+    "Lib.General.NumberTheory.EmbeddingsAndDifferent",
+    "Lib.General.Topology",
+    "Lib.Speed",
+    "Lib.Weil.DualPair.Kronecker",
+    "New.Spanning.Frames.Correlations",
+    "New.Spanning.Frames.Lengths",
+    "New.Spanning.Frames.Levels",
+    "New.Spanning.Frames.QuadricVolumes",
+    "New.Spanning.Frames.TwoGauges"
+  ],
+  "required": {
+    "New.Spanning.Frames.QuadricPlancherel": [
+      "New.Floors.Gauge.correlation_plancherel",
+      "New.Floors.Gauge.correlation_support",
+      "New.Floors.Gauge.floorMassLe_of_chart",
+      "New.Floors.Gauge.floorMassLe_one",
+      "New.Floors.Gauge.floorMassLe_one_of_le",
+      "New.Floors.Gauge.fourierSqNormLe_floorQuadricMeasure",
+      "New.Floors.Gauge.parseval_heisenbergMeasure_le",
+      "New.Floors.Gauge.partialCorrelation_heisenbergElem_eq_integral",
+      "New.Floors.Gauge.partialCorrelation_weylRatio_heisenbergElem",
+      "New.Floors.Gauge.simpleRootSum_weylRatio_conj"
+    ]
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "modules": [
+    "Lib.Cohomology.Hodge.Site"
+  ],
+  "upstream": [
+    "Lib.Base",
+    "Lib.Cohomology.Etale.Basic",
+    "Lib.Cohomology.Etale.BijectiveComparisons",
+    "Lib.Cohomology.Etale.DenseSubfunctors",
+    "Lib.Cohomology.Hodge.CupProduct",
+    "Lib.General.Algebra.AbsIntegrallyClosed",
+    "Lib.General.Algebra.LongExactSequences",
+    "Lib.General.Geometry.EtaleCharts",
+    "Lib.Speed"
+  ],
+  "required": {
+    "Lib.Cohomology.Hodge.Site": [
+      "CategoryTheory.Functor.mulPairing",
+      "New.Variety.EtaleChart.bijective_pointMap_univPoint",
+      "New.Variety.EtaleChart.exists_univPoint",
+      "New.Variety.EtaleChart.leftInverse_fst_univPoint",
+      "New.Variety.EtaleChart.univPoint",
+      "New.Variety.HodgeH",
+      "New.Variety.HodgeH.baseChange",
+      "New.Variety.HodgeH.baseChange_map",
+      "New.Variety.HodgeH.map",
+      "New.Variety.HodgeH.scale",
+      "New.Variety.HodgeTest.baseComparison",
+      "New.Variety.HodgeTest.baseProj",
+      "New.Variety.HodgeTest.existsUnique_lift_away",
+      "New.Variety.HodgeTest.formBasis",
+      "New.Variety.HodgeTest.hom_ext",
+      "New.Variety.HodgeTest.repr_withIndex_map",
+      "New.Variety.HodgeTest.scaleModule",
+      "New.Variety.HodgeTest.sqZeroExt",
+      "New.Variety.HodgeTest.withIndex",
+      "New.Variety.exteriorAlg",
+      "New.Variety.exteriorMap",
+      "New.Variety.exteriorMap_formBasis",
+      "New.Variety.exteriorMap_iota",
+      "New.Variety.exteriorMap_iotaMulti",
+      "New.Variety.exteriorMap_smul",
+      "New.Variety.hodgeCoeff",
+      "New.Variety.instCategoryHodgeTest",
+      "New.Variety.instHasFlatValuesModuleCoeffOfCharZero",
+      "New.Variety.semilinearOfBasis",
+      "New.Variety.semilinearOfBasis_single",
+      "_private.Lib.Cohomology.Hodge.Site.0.New.Variety.EtaleChart.existsUnique_univPoint",
+      "_private.Lib.Cohomology.Hodge.Site.0.New.Variety.EtaleChart.univPoint_comp_baseProj",
+      "_private.Lib.Cohomology.Hodge.Site.0.New.Variety.EtaleChart.univPoint_coordinate",
+      "_private.Lib.Cohomology.Hodge.Site.0.New.Variety.HodgeTest.baseProj_apply",
+      "_private.Lib.Cohomology.Hodge.Site.0.New.Variety.HodgeTest.comp_fst",
+      "_private.Lib.Cohomology.Hodge.Site.0.New.Variety.HodgeTest.comp_snd_apply",
+      "_private.Lib.Cohomology.Hodge.Site.0.New.Variety.HodgeTest.id_fst",
+      "_private.Lib.Cohomology.Hodge.Site.0.New.Variety.HodgeTest.id_snd_apply",
+      "_private.Lib.Cohomology.Hodge.Site.0.New.Variety.HodgeTest.snd_sqZeroExt_map_apply",
+      "_private.Lib.Cohomology.Hodge.Site.0.New.Variety.HodgeTest.sqZeroExt_map_comp_baseProj",
+      "_private.Lib.Cohomology.Hodge.Site.0.New.Variety.HodgeTest.withIndex_map_snd_single"
+    ]
+  }
+}

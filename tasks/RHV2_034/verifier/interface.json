@@ -1,0 +1,28 @@
+{
+  "modules": [
+    "Lib.General.Measure.HaarNormalisation"
+  ],
+  "upstream": [
+    "Lib.Adelic.Hecke.Basic",
+    "Lib.Base",
+    "Lib.Speed"
+  ],
+  "required": {
+    "Lib.General.Measure.HaarNormalisation": [
+      "New.HasGaussianIntegral",
+      "New.HasGaussianIntegral.integral_exp_eq",
+      "New.HasGaussianIntegral.mk",
+      "New.HasGaussianIntegral.pi",
+      "New.addHaar_eq_of_integral_eq_one",
+      "New.instHasGaussianIntegralComplexOfNatRealHPowNorm",
+      "New.instHasGaussianIntegralProdHAddRealFstSnd",
+      "New.instHasGaussianIntegralRealHDivOfNatHPow",
+      "New.lintegral_const_mul_rpow_mul_exp_neg_mul_Ioi",
+      "New.lintegral_inv_add_rpow",
+      "New.lintegral_ofReal_eq_of_integral_eq",
+      "New.setIntegral_add_left_eq_self_of_mem",
+      "New.setIntegral_char",
+      "New.setIntegral_eq_finsum"
+    ]
+  }
+}

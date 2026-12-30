@@ -1,0 +1,67 @@
+{
+  "title_en": "Radius factorization and E-adic divisibility on Kisin period-matrix charts",
+  "title_zh": "Kisin 周期矩阵图表上的半径分解与 E-进整除性",
+  "mathematical_techniques": [
+    "p-adic Hodge theory",
+    "Kisin period matrices",
+    "period rings Ainf and BPlus",
+    "Frobenius-equivariant divisibility",
+    "Galois-equivariant bicommutants",
+    "p-adic congruence and lattice arguments"
+  ],
+  "task_id": "RHV2_373",
+  "difficulty_tier": "L4",
+  "part": "Lib.PadicHodge",
+  "modules": [
+    "Lib.PadicHodge.RadiusLemma"
+  ],
+  "dag_layer": 19,
+  "upstream_interfaces": [
+    "RHV2_351"
+  ],
+  "exported_targets": [
+    "New.Lift.Chart.IsRadiusFactorization",
+    "New.Lift.Chart.mem_natCongruentSet",
+    "New.Lift.Chart.natCongruentSet",
+    "New.Lift.Chart.radius_lemma",
+    "New.Lift.Chart.tau_mul_z_dvd_smul_sub",
+    "New.Lift.Chart.tau_mul_z_pow_dvd_of_dvd_E_pow_mul",
+    "New.Lift.Chart.tau_pow_dvd_of_dvd_E_pow_mul"
+  ],
+  "required_targets": [
+    "_private.Lib.PadicHodge.RadiusLemma.0.New.Lift.Chart.exists_E_dvd_xi_sub_p_mul",
+    "_private.Lib.PadicHodge.RadiusLemma.0.New.Lift.Chart.sub_padicValNat_factorial_add_two_eq",
+    "_private.Lib.PadicHodge.RadiusLemma.0.New.Lift.Chart.coe_z_eq_seriesMap_X",
+    "New.Lift.Chart.tau_dvd_of_dvd_E_pow_mul",
+    "New.Lift.Chart.tau_pow_mul_z_pow_dvd_of_dvd_E_pow_mul",
+    "New.Lift.Chart.tau_mul_z_pow_dvd_of_dvd_E_pow_mul",
+    "New.Lift.Chart.tau_pow_dvd_of_dvd_E_pow_mul",
+    "New.Lift.Chart.mem_S_of_E_pow_mul_mem_bicommutant",
+    "New.Lift.Chart.exists_E_pow_mul_eq_tau_pow_mul_iff",
+    "New.Lift.Chart.frobEnd_pow_ainfToBPlus",
+    "New.Lift.Chart.frobEnd_pow_ainfToBPlus_z",
+    "New.Lift.Chart.tau_mul_z_dvd_smul_sub",
+    "New.Lift.Chart.exists_z_pow_eq",
+    "New.Lift.Chart.exists_p_pow_mul_ev_eq_add_z_pow_mul",
+    "New.Lift.Chart.extendedCoord_oneIndex_ev",
+    "New.Lift.Chart.mem_natCongruentSet",
+    "New.Lift.Chart.pow_smul_mem_span_of_unit",
+    "New.Lift.Chart.exists_ainfToBPlus_eq_p_pow_mul_sub_z_mul",
+    "New.Lift.Chart.exists_ev_eq_frobEnd_pow",
+    "_private.Lib.PadicHodge.RadiusLemma.0.New.Lift.Chart.exists_algHom_z_pow_eq_p_pow_two_mul",
+    "_private.Lib.PadicHodge.RadiusLemma.0.New.Lift.Chart.exists_mul_eq_one_add_z_smul",
+    "New.Lift.Chart.radius_lemma"
+  ],
+  "obligation_count": 22,
+  "proof_loc": 330,
+  "kernel_upstream": [
+    "RHV2_009",
+    "RHV2_072",
+    "RHV2_092",
+    "RHV2_112",
+    "RHV2_140",
+    "RHV2_163",
+    "RHV2_183",
+    "RHV2_351"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "modules": [
+    "Lib.ClassField.GaloisCohomology.KummerCyclicClasses"
+  ],
+  "upstream": [
+    "Lib.Adelic.Adeles.Basic",
+    "Lib.Adelic.Hecke.Basic",
+    "Lib.Adelic.Hecke.ClassSums",
+    "Lib.Adelic.QuotientMeasure.Basic",
+    "Lib.Base",
+    "Lib.ClassField.GaloisCohomology.ContinuousCocycles",
+    "Lib.ClassField.GaloisCohomology.ShapiroCorestriction",
+    "Lib.ClassField.Places.DecompositionCyclotomic",
+    "Lib.ClassField.Places.GaloisDefs",
+    "Lib.ClassField.Places.LocalFields",
+    "Lib.ClassField.Places.ProfiniteGalois",
+    "Lib.ClassField.Places.ValuationSubrings",
+    "Lib.General.Algebra.AdicCompletion",
+    "Lib.General.Groups.ProfiniteCharacters",
+    "Lib.General.Measure.IdempotentKernel",
+    "Lib.General.Topology",
+    "Lib.Speed"
+  ],
+  "required": {
+    "Lib.ClassField.GaloisCohomology.KummerCyclicClasses": [
+      "New.DiscreteModule.cartierDual",
+      "New.DiscreteModule.evalCup",
+      "New.DiscreteUnits.exists_nsmul",
+      "New.DiscreteUnits.ext",
+      "New.DiscreteUnits.ext_iff",
+      "New.DiscreteUnits.ofNeZero",
+      "New.DiscreteUnits.ofNeZero.congr_simp",
+      "New.DiscreteUnits.val_ofBase",
+      "New.DiscreteUnits.val_ofNeZero",
+      "New.DiscreteUnits.val_unitsRep",
+      "New.IsProGalois.of_fixingSubgroup_eq",
+      "New.Period.mem_span_fixed",
+      "New.QZChar.cyclicClass_spec",
+      "New.QZChar.exists_corestrictH0_eq_of_cyclicClass_eq_zero",
+      "New.QZChar.exists_eq_cyclicClass_of_resH2_eq_zero",
+      "New.card_pairingAnnihilator_mul_card",
+      "New.corestrictH0_ofBase_eq_norm",
+      "New.cupProduct",
+      "New.cupProduct_flip",
+      "New.cyclicClass_eq_zero_iff_norm",
+      "New.exists_carry_eq_one_sub_ite",
+      "New.exists_kummer_cocycle",
+      "New.hilbert90_unitsRep",
+      "New.index_ker_flip_dvd",
+      "New.instDiscreteTopologyAddMonoidHom_lib",
+      "New.instDivisibleByDiscreteUnitsInt",
+      "New.instFiniteAddMonoidHomDiscreteUnits",
+      "New.instTopologicalSpaceAddMonoidHom_lib",
+      "New.isGalois_fixedFieldOf",
+      "New.mk_eq_neg_cyclicClass_ofZModCocycle",
+      "New.pairingAnnihilator",
+      "New.unitsModule",
+      "_private.Lib.ClassField.GaloisCohomology.KummerCyclicClasses.0.New.hilbert90_funModule"
+    ]
+  }
+}

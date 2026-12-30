@@ -1,0 +1,61 @@
+{
+  "modules": [
+    "Lib.Shimura.AbelianScheme.TangentCoordinates"
+  ],
+  "upstream": [
+    "Lib.Base",
+    "Lib.Cohomology.Etale.Basic",
+    "Lib.Cohomology.Etale.BijectiveComparisons",
+    "Lib.Cohomology.Etale.DenseSubfunctors",
+    "Lib.Cohomology.Etale.FilteredLimits",
+    "Lib.Cohomology.ProperBaseChange.PlaceSpace",
+    "Lib.General.Algebra.AbsIntegrallyClosed",
+    "Lib.General.Algebra.LongExactSequences",
+    "Lib.General.Geometry.EtaleCharts",
+    "Lib.General.Geometry.LineBundles",
+    "Lib.General.Geometry.PointsOfProperSchemes",
+    "Lib.General.Groups.CongruenceSubgroups",
+    "Lib.Shimura.AbelianScheme.Basic",
+    "Lib.Speed"
+  ],
+  "required": {
+    "Lib.Shimura.AbelianScheme.TangentCoordinates": [
+      "New.HasSignature",
+      "New.HasSignature.of_points",
+      "New.IsEtaleChart",
+      "New.IsEtaleChart.eq_zero_of_tangentCoords_eq_zero",
+      "New.IsEtaleChart.existsUnique_tangentCoords_eq",
+      "New.IsEtaleChart.map_tangentCoords_eq_zero",
+      "New.IsEtaleChart.tangentCoords_comp",
+      "New.IsInfinitesimal",
+      "New.IsInfinitesimal.eq_zero_of_isUnit_and_nsmul_eq_zero_of_cast_eq_zero",
+      "New.IsInfinitesimal.eq_zero_of_nsmul_eq_zero",
+      "New.IsInfinitesimal.map_comp_left",
+      "New.IsInfinitesimal.nsmul_eq_zero",
+      "New.IsInfinitesimal.precomp",
+      "New.IsInfinitesimal.smul",
+      "New.IsLieChart",
+      "New.IsLieChart.isEtaleChart",
+      "New.IsLieChart.of_isEtaleChart",
+      "New.IsLieChart.tangentCoords_add",
+      "New.IsLieChart.tangentCoords_smul",
+      "New.IsLieChart.zero_landsIn",
+      "New.IsSqZeroExt",
+      "New.IsSqZeroExt.coe_surjective",
+      "New.IsSqZeroExt.isNilpotent_ker",
+      "New.IsSqZeroExt.landsIn_of_comp",
+      "New.IsSqZeroExt.mk",
+      "New.IsSqZeroExt.mul_eq_zero",
+      "New.IsSqZeroExt.surjective_and_mul_eq_zero",
+      "New.IsSqZeroExt.surjective_specMap",
+      "New.Variety.eq_zero_of_nsmul_eq_zero_of_comp_eq_zero",
+      "New.Variety.sqZeroReduction",
+      "New.exists_isAffineOpen_landsIn",
+      "New.exists_isEtaleChart",
+      "New.exists_isLieChart",
+      "New.isSqZeroExt_fstHom",
+      "New.tangentCoords",
+      "New.tangentCoords_zero"
+    ]
+  }
+}

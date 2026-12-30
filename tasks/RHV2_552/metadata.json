@@ -1,0 +1,72 @@
+{
+  "title_en": "Measure bounds and gauge constructions for stable products of large lattice data",
+  "title_zh": "大格数据稳定积的测度界与规范构造",
+  "mathematical_techniques": [
+    "semilocal fields with integral places",
+    "Hermitian forms and unitary groups",
+    "Haar measure and group measures on locally compact groups",
+    "ideals and quotient cardinalities in rings of integers",
+    "Bessel vectors and matrix coefficients",
+    "gauges, box sets and lattice size control"
+  ],
+  "task_id": "RHV2_552",
+  "difficulty_tier": "L3",
+  "part": "New.Spanning",
+  "modules": [
+    "New.Spanning.Frames.FiniteDepth"
+  ],
+  "dag_layer": 27,
+  "upstream_interfaces": [
+    "RHV2_382",
+    "RHV2_528"
+  ],
+  "exported_targets": [
+    "New.Floors.IntegralPlace.IsLargeLatticeData.exists_gauge_of_formMajorant_ne_zero",
+    "New.Floors.IntegralPlace.IsLargeLatticeData.exists_mem_boxSet_hasMatrixSize_of_inner_ne_zero",
+    "New.Floors.IntegralPlace.IsLargeLatticeData.exists_unit_mem_stableProducts",
+    "New.Floors.IntegralPlace.IsLargeLatticeData.exists_volume_stableProducts_le",
+    "New.Floors.IntegralPlace.IsLargeLatticeData.inv_two_pow_le_groupMeasure",
+    "New.Floors.IntegralPlace.IsLargeLatticeData.mem_positions_of_formMajorant_ne_zero"
+  ],
+  "required_targets": [
+    "New.Floors.IntegralPlace.IsLargeLatticeData.inv_two_pow_le_groupMeasure",
+    "New.Floors.IntegralPlace.IsLargeLatticeData.exists_stableProducts_eq_unit_mul_integers",
+    "New.Floors.IntegralPlace.IsLargeLatticeData.stableProducts_subset",
+    "New.Floors.IntegralPlace.IsLargeLatticeData.exists_ideal_depth_eq",
+    "New.Floors.IntegralPlace.IsLargeLatticeData.exists_unit_mem_stableProducts",
+    "New.Floors.IntegralPlace.IsLargeLatticeData.exists_mem_boxSet_hasMatrixSize_of_inner_ne_zero",
+    "New.Floors.IntegralPlace.IsLargeLatticeData.prod_mem_of_formMajorant_ne_zero",
+    "New.Floors.IntegralPlace.IsLargeLatticeData.exists_unit_multiple_of_prod_mem",
+    "New.Floors.IntegralPlace.IsLargeLatticeData.two_div_modulus_pow_le_mul_sqrt_genIndex_pow",
+    "New.Floors.IntegralPlace.IsLargeLatticeData.exists_gauge_of_formMajorant_ne_zero",
+    "New.Floors.IntegralPlace.IsLargeLatticeData.mem_positions_of_formMajorant_ne_zero",
+    "New.Floors.IntegralPlace.IsLargeLatticeData.exists_star_eq_common_multiple",
+    "New.Floors.IntegralPlace.IsLargeLatticeData.exists_volume_stableProducts_le"
+  ],
+  "obligation_count": 13,
+  "proof_loc": 339,
+  "kernel_upstream": [
+    "RHV2_014",
+    "RHV2_031",
+    "RHV2_055",
+    "RHV2_070",
+    "RHV2_170",
+    "RHV2_197",
+    "RHV2_201",
+    "RHV2_212",
+    "RHV2_231",
+    "RHV2_255",
+    "RHV2_256",
+    "RHV2_273",
+    "RHV2_275",
+    "RHV2_332",
+    "RHV2_356",
+    "RHV2_382",
+    "RHV2_401",
+    "RHV2_407",
+    "RHV2_453",
+    "RHV2_454",
+    "RHV2_510",
+    "RHV2_528"
+  ]
+}

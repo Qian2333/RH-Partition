@@ -1,0 +1,61 @@
+{
+  "modules": [
+    "Lib.General.NumberTheory.CoefficientRings"
+  ],
+  "upstream": [
+    "Lib.Adelic.Adeles.AdditiveCharacter",
+    "Lib.Adelic.Adeles.Basic",
+    "Lib.Adelic.Adeles.IdeleModulus",
+    "Lib.Adelic.Adeles.StrongApproximation",
+    "Lib.Adelic.Hecke.Basic",
+    "Lib.Adelic.QuotientMeasure.Basic",
+    "Lib.Adelic.Unitary.Defs",
+    "Lib.Adelic.Witt.WittTheorem",
+    "Lib.Base",
+    "Lib.ClassField.GaloisCohomology.ContinuousCocycles",
+    "Lib.ClassField.Places.GaloisDefs",
+    "Lib.ClassField.Places.Ideles",
+    "Lib.GaloisRep.BaseChange.Defs",
+    "Lib.GaloisRep.Hilbert90.TameActions",
+    "Lib.GaloisRep.Hilbert90.UnitaryGroups",
+    "Lib.General.Algebra.AdicCompletion",
+    "Lib.General.Algebra.FittingIdealsAndLengths",
+    "Lib.General.Analysis.FourierTransforms",
+    "Lib.General.Groups.BesselGroups",
+    "Lib.General.Groups.CongruenceSubgroups",
+    "Lib.General.Groups.ProfiniteCharacters",
+    "Lib.General.LinearAlgebra.HermiteForm",
+    "Lib.General.LinearAlgebra.IntegralLattices",
+    "Lib.General.LinearAlgebra.MatrixPolynomials",
+    "Lib.General.Measure.HaarModulus",
+    "Lib.General.Measure.IdempotentKernel",
+    "Lib.General.NumberTheory.EmbeddingsAndDifferent",
+    "Lib.General.Topology",
+    "Lib.Speed",
+    "Lib.Weil.DualPair.Kronecker"
+  ],
+  "required": {
+    "Lib.General.NumberTheory.CoefficientRings": [
+      "New.CoeffRing",
+      "New.CoeffRing.dvd_iff_norm_le",
+      "New.CoeffRing.eventually_mem",
+      "New.CoeffRing.exists_mem_iff",
+      "New.CoeffRing.exists_mem_of_mem_adjoin",
+      "New.CoeffRing.norm_le_one",
+      "New.CoeffRing.norm_le_one._simp_1",
+      "New.PadicIntegerRing.finite_residueField",
+      "New.card_eq_pow_length",
+      "New.instCompactSpaceSubtypePadicAlgClMemSubalgebraPadicIntValSetRangeFiniteGaloisIntermediateFieldPadicMinMkIntegerNNRealValuationRestrictScalars_lib",
+      "New.instContinuousSMulPadicIntPadicAlgCl_lib",
+      "New.instDVRSubtypePadicAlgClMemSubalgebraPadicIntValSetRangeFiniteGaloisIntermediateFieldPadicMinMkIntegerNNRealValuationRestrictScalars",
+      "New.instFaithfulSMulPadicIntPadicAlgCl_lib",
+      "New.instFinitePadicIntSubtypePadicAlgClMemSubalgebraValSetRangeFiniteGaloisIntermediateFieldPadicMinMkIntegerNNRealValuationRestrictScalars_lib",
+      "New.instIsDirectedOrderCoeffRing",
+      "New.isIntegral_padicInt_of_norm_le_one",
+      "New.length_eq_top_of_infinite",
+      "New.length_le_of_card_dvd",
+      "New.length_le_of_card_dvd_or_le",
+      "New.length_le_of_card_le"
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "modules": [
+    "Lib.General.NumberTheory.SUnitsAndClassNumber"
+  ],
+  "upstream": [
+    "Lib.Adelic.Adeles.AdditiveCharacter",
+    "Lib.Adelic.Adeles.Basic",
+    "Lib.Adelic.Adeles.StrongApproximation",
+    "Lib.Adelic.Hecke.Basic",
+    "Lib.Adelic.QuotientMeasure.Basic",
+    "Lib.Adelic.Unitary.Defs",
+    "Lib.Base",
+    "Lib.CM.Sigma.Basic",
+    "Lib.ClassField.GaloisCohomology.ContinuousCocycles",
+    "Lib.ClassField.Places.GaloisDefs",
+    "Lib.ClassField.Places.Ideles",
+    "Lib.General.Analysis.FourierTransforms",
+    "Lib.General.Analysis.GaussianIntegral",
+    "Lib.General.Analysis.HolomorphicIntegrals",
+    "Lib.General.Groups.BesselGroups",
+    "Lib.General.Groups.CongruenceSubgroups",
+    "Lib.General.Groups.ProfiniteCharacters",
+    "Lib.General.LinearAlgebra.IntegralLattices",
+    "Lib.General.Measure.HaarModulus",
+    "Lib.General.Measure.HaarNormalisation",
+    "Lib.General.Measure.IdempotentKernel",
+    "Lib.General.NumberTheory.EmbeddingsAndDifferent",
+    "Lib.General.NumberTheory.ImaginaryQuadraticField",
+    "Lib.General.Topology",
+    "Lib.Shimura.ComplexTheta.AppellHumbertData",
+    "Lib.Shimura.ComplexTheta.DimensionFormula",
+    "Lib.Speed"
+  ],
+  "required": {
+    "Lib.General.NumberTheory.SUnitsAndClassNumber": [
+      "New.CMLattice.quadGen_mem_quadInt",
+      "New.SUnit.dirichlet_unit_theorem",
+      "New.ThetaTori.exists_pow_eq_span_inv_lt",
+      "New.classNumber_le",
+      "New.conj_mem_quadInt",
+      "New.conj_quadGen",
+      "New.eq_zero_of_forall_norm_lt_one",
+      "New.exists_ideal_pow_eq_span_singleton",
+      "New.exists_valuation_eq_exp_mul",
+      "New.minkowski_bound_le_two_pow_mul_discr"
+    ]
+  }
+}

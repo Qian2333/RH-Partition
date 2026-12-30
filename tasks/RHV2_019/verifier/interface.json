@@ -1,0 +1,25 @@
+{
+  "modules": [
+    "Lib.General.Topology"
+  ],
+  "upstream": [
+    "Lib.Base",
+    "Lib.Speed"
+  ],
+  "required": {
+    "Lib.General.Topology": [
+      "AddSubgroup.IsOpen",
+      "Ideal.mk_span_eq_iff_dvd_sub",
+      "IsCompact.eventually_forall_mem",
+      "MonoidHom.IsGeneratorModKer",
+      "MonoidHom.IsGeneratorModKer.exists_mul_eq",
+      "MonoidHom.IsGeneratorModKer.inv",
+      "MonoidHom.IsGeneratorModKer.pow_sub_one_dvd",
+      "New.Selmer.exists_isCyclic_range_toZModPow",
+      "New.Selmer.exists_isGeneratorModKer",
+      "New.Selmer.exists_procyclic_generator",
+      "Subgroup.IsOpen",
+      "ZMod.index_zpowers_unitOfCoprime_five"
+    ]
+  }
+}

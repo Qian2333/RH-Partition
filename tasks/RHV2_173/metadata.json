@@ -1,0 +1,66 @@
+{
+  "title_en": "Duplication formulas for CM theta functions and good reduction of the doubling map",
+  "title_zh": "CM theta 函数的倍点公式与倍点映射的好约化",
+  "mathematical_techniques": [
+    "theta functions on complex tori",
+    "complex multiplication lattices and isogenies",
+    "duplication formulas for sigma and theta functions",
+    "p-adic norms and valuation rings",
+    "good reduction of polynomial dynamical maps",
+    "determinant non-degeneracy over ℂ_[p]"
+  ],
+  "task_id": "RHV2_173",
+  "difficulty_tier": "L2",
+  "part": "Lib.CM",
+  "modules": [
+    "Lib.CM.Integrality.Doubling"
+  ],
+  "dag_layer": 10,
+  "upstream_interfaces": [
+    "RHV2_135",
+    "RHV2_147"
+  ],
+  "exported_targets": [
+    "New.CMLattice.isIsogeny_two",
+    "New.CMLattice.sigma_two_mul_eq",
+    "New.CMLattice.sigma_two_mul_sq",
+    "New.CMLattice.theta_two_mul",
+    "New.doublingForms",
+    "New.norm_det_eq_one_of_iterate_doublingForms",
+    "New.norm_doublingForms"
+  ],
+  "required_targets": [
+    "New.CMLattice.isIsogeny_two",
+    "New.CMLattice.twistedTranslate_t_sigma_zero_ne_zero",
+    "New.CMLattice.sigma_add_t",
+    "New.CMLattice.theta_add_t",
+    "New.CMLattice.twistedTranslate_t_sigma_zero_pow_four",
+    "New.CMLattice.theta_two_mul",
+    "New.CMLattice.sigma_two_mul_eq",
+    "New.CMLattice.sigma_two_mul_sq",
+    "New.doublingForms_smul",
+    "New.iterate_doublingForms_smul",
+    "New.map_doublingForms",
+    "New.map_iterate_doublingForms",
+    "New.eq_zero_of_doublingForms_eq_zero",
+    "New.exists_eq_smul_of_det_eq_zero",
+    "New.norm_coe_valRingCp_le_one",
+    "New.residue_eq_zero_iff_norm_lt_one",
+    "New.map_residue_eq_zero_iff",
+    "New.exists_eq_map_subtype",
+    "New.norm_map_subtype_le_one",
+    "New.norm_map_subtype_eq_one_iff_map_residue_ne_zero",
+    "New.norm_doublingForms_eq_one",
+    "New.norm_doublingForms",
+    "New.norm_det_eq_one_of_iterate_doublingForms"
+  ],
+  "obligation_count": 23,
+  "proof_loc": 185,
+  "kernel_upstream": [
+    "RHV2_009",
+    "RHV2_073",
+    "RHV2_099",
+    "RHV2_135",
+    "RHV2_147"
+  ]
+}

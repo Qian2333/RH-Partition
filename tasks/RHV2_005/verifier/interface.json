@@ -1,0 +1,17 @@
+{
+  "modules": [
+    "Lib.Analytic.ZeroSymmetry"
+  ],
+  "upstream": [
+    "Lib.Base",
+    "Lib.Speed"
+  ],
+  "required": {
+    "Lib.Analytic.ZeroSymmetry": [
+      "New.exists_isPrimitive_changeLevel_eq",
+      "New.gammaFactor_changeLevel",
+      "New.gammaFactor_eq_zero_or_LFunction_one_sub_eq_zero",
+      "New.prod_euler_factor_ne_zero"
+    ]
+  }
+}

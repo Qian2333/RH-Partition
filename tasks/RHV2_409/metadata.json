@@ -1,0 +1,65 @@
+{
+  "title_en": "Selmer relations and cardinality bounds in the Greenberg-Wiles formula",
+  "title_zh": "Greenberg-Wiles 公式中的 Selmer 关系与基数估计",
+  "mathematical_techniques": [
+    "Selmer groups of discrete Galois modules",
+    "Greenberg-Wiles cardinality formula",
+    "Chebotarev density and split prime places",
+    "Galois cohomology and cocycle trivialisation",
+    "Local decomposition groups and inertia",
+    "Idelic units and reciprocity"
+  ],
+  "task_id": "RHV2_409",
+  "difficulty_tier": "L3",
+  "part": "Lib.ClassField",
+  "modules": [
+    "Lib.ClassField.GreenbergWiles.SelmerRelations"
+  ],
+  "dag_layer": 21,
+  "upstream_interfaces": [
+    "RHV2_340",
+    "RHV2_387"
+  ],
+  "exported_targets": [
+    "New.natCast_notMem_of_coprime",
+    "New.selmerZ1.card_mul_pow_le",
+    "New.selmerZ1.card_relations_ge",
+    "New.selmerZ1.exists_fix_roots_of_units",
+    "New.selmerZ1.exists_splitPlaces_frob_mem_coset",
+    "New.selmerZ1.exists_three_values",
+    "New.selmerZ1.trivialised_mem_selmer"
+  ],
+  "required_targets": [
+    "New.selmerZ1.exists_trivialisation_of_mem",
+    "New.selmerZ1.card_mul_pow_le",
+    "New.natCast_notMem_of_coprime",
+    "New.selmerZ1.exists_dvd_coprime_sup_idelesUnitOff_eq_top",
+    "New.selmerZ1.exists_fix_roots_of_units",
+    "New.selmerZ1.exists_splitPlaces_frob_mem_coset",
+    "New.selmerZ1.exists_three_values",
+    "New.selmerZ1.trivialised_mem_selmer",
+    "New.selmerZ1.card_relations_ge"
+  ],
+  "obligation_count": 9,
+  "proof_loc": 286,
+  "kernel_upstream": [
+    "RHV2_002",
+    "RHV2_006",
+    "RHV2_025",
+    "RHV2_045",
+    "RHV2_048",
+    "RHV2_054",
+    "RHV2_063",
+    "RHV2_064",
+    "RHV2_081",
+    "RHV2_100",
+    "RHV2_101",
+    "RHV2_102",
+    "RHV2_127",
+    "RHV2_194",
+    "RHV2_236",
+    "RHV2_340",
+    "RHV2_362",
+    "RHV2_387"
+  ]
+}

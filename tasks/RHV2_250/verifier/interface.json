@@ -1,0 +1,54 @@
+{
+  "modules": [
+    "Lib.PadicComparison.Crystalline.DividedPowerEnvelope"
+  ],
+  "upstream": [
+    "Lib.Base",
+    "Lib.ClassField.GaloisCohomology.ContinuousCocycles",
+    "Lib.ClassField.Places.GaloisDefs",
+    "Lib.ClassField.Places.ProfiniteGalois",
+    "Lib.Cohomology.Etale.Basic",
+    "Lib.Cohomology.Etale.BijectiveComparisons",
+    "Lib.Cohomology.Etale.DenseSubfunctors",
+    "Lib.Cohomology.Etale.FilteredLimits",
+    "Lib.Cohomology.Etale.RelativeChains",
+    "Lib.Cohomology.Hodge.CupProduct",
+    "Lib.General.Algebra.AbsIntegrallyClosed",
+    "Lib.General.Algebra.AdicCompletion",
+    "Lib.General.Algebra.CohomologyBaseChange",
+    "Lib.General.Algebra.LongExactSequences",
+    "Lib.General.Algebra.PerfectAlgebras",
+    "Lib.General.Geometry.EtaleCharts",
+    "Lib.PadicComparison.Completion",
+    "Lib.PadicComparison.Descent.AlmostDescent",
+    "Lib.PadicComparison.Descent.TestCategory",
+    "Lib.PadicComparison.Descent.TestCovers",
+    "Lib.PadicComparison.ToricTower",
+    "Lib.PadicHodge.PeriodRings.Ainf",
+    "Lib.PadicHodge.PeriodRings.AxTheorem",
+    "Lib.Speed"
+  ],
+  "required": {
+    "Lib.PadicComparison.Crystalline.DividedPowerEnvelope": [
+      "New.Variety.CrysTest.p_eq_zero_mod_pdIdeal",
+      "New.Variety.Envelope",
+      "New.Variety.Envelope.algebraMap_mem_pdIdeal",
+      "New.Variety.Envelope.existsUnique_lift",
+      "New.Variety.IsCompleteTorsionFree.bijective_one_sub_smul",
+      "New.Variety.IsCompleteTorsionFree.existsUnique_witt_lift",
+      "New.Variety.IsCompleteTorsionFree.isLocalHom_pdQuotientMk",
+      "New.Variety.IsCompleteTorsionFree.monoidHom_lift_bijective",
+      "New.Variety.IsCompleteTorsionFree.p_mem_pdIdeal",
+      "New.Variety.IsCompletionBijective.comp_bijective",
+      "New.Variety.exists_map_dividedPow_succ",
+      "New.Variety.exists_preEnvelope_basis",
+      "New.Variety.frobModPd",
+      "New.Variety.instCoeSortCrysTestType",
+      "New.Variety.instHasUniqueDivCarrierObjCommAlgIsCompleteTorsionFree",
+      "New.Variety.koszulExact_baseChange_of_sub_comp_eq_smul",
+      "New.Variety.koszulExact_of_bijective_sub",
+      "New.Variety.koszulExact_pd_line",
+      "New.Variety.preEnvelope"
+    ]
+  }
+}

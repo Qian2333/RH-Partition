@@ -1,0 +1,75 @@
+{
+  "title_en": "Real slice and target zero term exchange laws in the mixed Siegel-Weil model",
+  "title_zh": "混合 Siegel-Weil 模型中实切片与目标零项的交换律",
+  "mathematical_techniques": [
+    "Siegel-Weil formula and mixed model of theta correspondence",
+    "Weil representation of symplectic groups over adeles",
+    "Fock space model of the oscillator representation and Schwartz vectors",
+    "CM fields, CM types and infinite places",
+    "adelic splittings of CM spaces and adapted bases",
+    "archimedean characters, ideles and idele absolute values"
+  ],
+  "task_id": "RHV2_633",
+  "difficulty_tier": "L2",
+  "part": "Lib.Weil",
+  "modules": [
+    "Lib.Weil.MixedModel.TargetZeroTerm"
+  ],
+  "dag_layer": 31,
+  "upstream_interfaces": [
+    "RHV2_560",
+    "RHV2_608"
+  ],
+  "exported_targets": [
+    "New.Exchange.exists_realTargetZeroTerm_eq",
+    "New.Exchange.exists_realTargetZeroTerm_realPairWeil",
+    "New.Exchange.lineTermReal_true_eq_realTargetZeroTerm",
+    "New.Exchange.lineVector",
+    "New.Exchange.realSlice_realPairWeil",
+    "New.Exchange.realTargetZeroTerm"
+  ],
+  "required_targets": [
+    "New.Exchange.frameAt_homTarget",
+    "New.Exchange.isAdapted_homTarget",
+    "New.Exchange.homSlice_integrated_of_real",
+    "New.Exchange.lineTermReal_true_eq_realTargetZeroTerm",
+    "New.Exchange.exists_realTargetZeroTerm_eq",
+    "New.Exchange.realPairWeil_target_eq_smul",
+    "New.Exchange.realSlice_realPairWeil",
+    "New.Exchange.exists_real_block_of_actsOnFrame",
+    "New.Exchange.exists_realTargetZeroTerm_realPairWeil"
+  ],
+  "obligation_count": 9,
+  "proof_loc": 178,
+  "kernel_upstream": [
+    "RHV2_002",
+    "RHV2_011",
+    "RHV2_014",
+    "RHV2_037",
+    "RHV2_061",
+    "RHV2_074",
+    "RHV2_075",
+    "RHV2_116",
+    "RHV2_120",
+    "RHV2_143",
+    "RHV2_166",
+    "RHV2_174",
+    "RHV2_234",
+    "RHV2_269",
+    "RHV2_308",
+    "RHV2_353",
+    "RHV2_376",
+    "RHV2_448",
+    "RHV2_449",
+    "RHV2_459",
+    "RHV2_505",
+    "RHV2_522",
+    "RHV2_546",
+    "RHV2_560",
+    "RHV2_565",
+    "RHV2_591",
+    "RHV2_607",
+    "RHV2_608",
+    "RHV2_672"
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "title_en": "Bounded Measurable Functions, Skew-Product Fubini Theorems, and Idempotent Convolution Kernels",
+  "title_zh": "有界可测函数、斜乘积 Fubini 定理与幂等卷积核",
+  "mathematical_techniques": [
+    "Strongly measurable and uniformly bounded vector-valued functions",
+    "Cauchy-Schwarz inequality for lower integrals",
+    "Fubini-Tonelli theory for product measures",
+    "Change of variables under measure-preserving maps",
+    "Iterated integrals over skew products",
+    "Convolution and idempotent kernels on groups equipped with a topology"
+  ],
+  "task_id": "RHV2_018",
+  "difficulty_tier": "L1",
+  "part": "Lib.General",
+  "modules": [
+    "Lib.General.Measure.IdempotentKernel"
+  ],
+  "dag_layer": 2,
+  "upstream_interfaces": [
+    "RHV2_001"
+  ],
+  "exported_targets": [
+    "MeasureTheory.MeasurePreserving.fubini",
+    "MeasureTheory.MeasurePreserving.integral_integral_comp",
+    "New.IsBoundedMeasurable",
+    "New.IsBoundedMeasurable.bounded",
+    "New.IsBoundedMeasurable.comp",
+    "New.IsBoundedMeasurable.integrable_mul_comp",
+    "New.IsBoundedMeasurable.memLp_top",
+    "New.IsBoundedMeasurable.mk",
+    "New.IsBoundedMeasurable.of_continuous",
+    "New.IsBoundedMeasurable.stronglyMeasurable",
+    "New.IsIdempotentKernel",
+    "New.IsIdempotentKernel.apply_inv",
+    "New.IsIdempotentKernel.apply_one_ne_zero",
+    "New.IsIdempotentKernel.continuous",
+    "New.IsIdempotentKernel.convolution_eq",
+    "New.IsIdempotentKernel.convolution_self",
+    "New.IsIdempotentKernel.integrable",
+    "New.IsIdempotentKernel.mk",
+    "New.instFactNeENNRealOfNatTop_lib",
+    "New.integral_conv",
+    "New.integral_integral_skew_product",
+    "New.integral_skew_product",
+    "New.integral_smul_integral_eq_integral_conv_smul",
+    "New.sq_lintegral_le"
+  ],
+  "required_targets": [
+    "New.IsBoundedMeasurable.of_continuous",
+    "New.IsBoundedMeasurable.comp",
+    "New.IsBoundedMeasurable.memLp_top",
+    "New.IsBoundedMeasurable.integrable_mul_comp",
+    "New.sq_lintegral_le",
+    "MeasureTheory.MeasurePreserving.integral_integral_comp",
+    "MeasureTheory.MeasurePreserving.fubini",
+    "New.integrable_integral_skew_product",
+    "New.integral_integral_skew_product",
+    "New.integral_skew_product",
+    "New.integrable_mul_smul_comp_mul",
+    "New.integral_smul_integral_swap",
+    "New.integral_smul_integral_eq_integral_conv_smul",
+    "New.integral_conv",
+    "New.IsIdempotentKernel.convolution_self",
+    "New.instFactNeENNRealOfNatTop_lib"
+  ],
+  "obligation_count": 16,
+  "proof_loc": 62,
+  "kernel_upstream": []
+}

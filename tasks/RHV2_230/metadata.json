@@ -1,0 +1,80 @@
+{
+  "title_en": "Stationary positions for steep discrete series parameters from opposite separated nodes",
+  "title_zh": "由对向分离结点构造陡离散系列参数的平稳位置",
+  "mathematical_techniques": [
+    "nodal polynomial and Lagrange interpolation identities",
+    "residue sums at real node families",
+    "Hermitian sign forms and Gram matrix computations",
+    "linear independence of matrix columns",
+    "lowest K-types of discrete series representations",
+    "norm estimates for separated real node configurations",
+    "matrix intertwining and isometric position data"
+  ],
+  "task_id": "RHV2_230",
+  "difficulty_tier": "L4",
+  "part": "New.Appendix",
+  "modules": [
+    "New.Appendix.DiscreteSeries.StationaryPosition"
+  ],
+  "dag_layer": 12,
+  "upstream_interfaces": [
+    "RHV2_087",
+    "RHV2_205",
+    "RHV2_206"
+  ],
+  "exported_targets": [
+    "New.DiscreteSeries.IsSteep.exists_isStationary"
+  ],
+  "required_targets": [
+    "New.DiscreteSeries.mul_polyVec",
+    "New.DiscreteSeries.pow_mul_polyVec",
+    "New.DiscreteSeries.eval_nodal_eq_mul_erase",
+    "New.DiscreteSeries.mul_polyVec_erase",
+    "New.DiscreteSeries.AreOppositeNodes.neg_one_pow_mul_eval_nodal_pos",
+    "New.DiscreteSeries.AreOppositeNodes.eval_nodal_ne_zero",
+    "New.DiscreteSeries.AreOppositeNodes.eval_nodal_pos",
+    "New.DiscreteSeries.AreOppositeNodes.polyVec_nodal_ne_zero",
+    "New.DiscreteSeries.AreOppositeNodes.alternatingSignForm_polyVec",
+    "New.DiscreteSeries.AreOppositeNodes.alternatingSignForm_polyVec_X_pow_mul",
+    "New.DiscreteSeries.AreOppositeNodes.alternatingSignForm_polyVec_X_pow_mul_X_pow_mul",
+    "New.DiscreteSeries.AreOppositeNodes.alternatingSignForm_polyVec_erase_X_pow_mul",
+    "New.DiscreteSeries.AreOppositeNodes.alternatingSignForm_polyVec_nodal_erase",
+    "New.DiscreteSeries.AreOppositeNodes.isometryScale_mul_alternatingSignForm",
+    "New.DiscreteSeries.one_le_abs_derivative_nodal",
+    "New.DiscreteSeries.abs_eval_nodal_le",
+    "New.DiscreteSeries.AreSeparatedNodes.polyVec_sq_le",
+    "New.DiscreteSeries.AreSeparatedNodes.abs_polyVec_le",
+    "New.DiscreteSeries.AreSeparatedNodes.abs_isometryScale_mul_le",
+    "New.DiscreteSeries.positionVec_apply_inl",
+    "New.DiscreteSeries.positionVec_apply_inr",
+    "New.DiscreteSeries.positionIsometry_apply_inl",
+    "New.DiscreteSeries.positionIsometry_apply_inl_inr",
+    "New.DiscreteSeries.positionIsometry_apply_inr_inr",
+    "New.DiscreteSeries.alternatingSignForm_const_mul_left",
+    "New.DiscreteSeries.alternatingSignForm_const_mul_right",
+    "New.DiscreteSeries.AreSeparatedNodes.norm_positionVec_le",
+    "New.DiscreteSeries.AreSeparatedNodes.norm_positionIsometry_le",
+    "New.DiscreteSeries.IsSteep.conjTranspose_mul_signMatrix_mul_apply",
+    "New.DiscreteSeries.IsSteep.conjTranspose_mul_signMatrix_mul_apply_of_real",
+    "New.DiscreteSeries.AreOppositeNodes.linearIndependent_positionVec",
+    "New.DiscreteSeries.IsSteep.gram_positionVec",
+    "New.DiscreteSeries.IsSteep.gram_positionIsometry_inr",
+    "New.DiscreteSeries.IsSteep.isPosition",
+    "New.DiscreteSeries.intDiagonal_mul_positionVec",
+    "New.DiscreteSeries.AreSeparatedNodes.norm_pow_mulVec_positionVec_le",
+    "New.DiscreteSeries.exists_intDiagonal_mul_positionIsometry",
+    "New.DiscreteSeries.IsPosition.formAdjoint_mul_mul_eq",
+    "New.DiscreteSeries.IsSteep.exists_isStationary"
+  ],
+  "obligation_count": 39,
+  "proof_loc": 347,
+  "kernel_upstream": [
+    "RHV2_014",
+    "RHV2_066",
+    "RHV2_087",
+    "RHV2_089",
+    "RHV2_118",
+    "RHV2_205",
+    "RHV2_206"
+  ]
+}

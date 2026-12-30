@@ -1,0 +1,33 @@
+{
+  "modules": [
+    "Lib.Analytic.PrimeNumberTheorem.Tauberian"
+  ],
+  "upstream": [
+    "Lib.Adelic.Adeles.AdditiveCharacter",
+    "Lib.Adelic.Adeles.Basic",
+    "Lib.Adelic.QuotientMeasure.Basic",
+    "Lib.Analytic.EntireLFunction",
+    "Lib.Base",
+    "Lib.General.Groups.CongruenceSubgroups",
+    "Lib.General.Measure.IdempotentKernel",
+    "Lib.General.NumberTheory.EmbeddingsAndDifferent",
+    "Lib.General.NumberTheory.ImaginaryQuadraticField",
+    "Lib.Speed"
+  ],
+  "required": {
+    "Lib.Analytic.PrimeNumberTheorem.Tauberian": [
+      "New.abs_sub_le_of_unit_steps",
+      "New.eventually_abs_le_inv_pow_of_transform",
+      "New.eventually_log_pow_le_and_pow_le_exp_sqrt",
+      "New.integrableOn_and_integral_gamma_mul_quadratic",
+      "New.integrableOn_and_integral_pow_mul_exp_neg_mul",
+      "New.iteratedDeriv_transform",
+      "New.norm_iteratedDeriv_dslope_le",
+      "New.norm_taylorCoeff_dslope_le",
+      "New.norm_taylorCoeff_dslope_le_inv_pow",
+      "New.norm_taylorCoeff_transform_sub_le",
+      "New.norm_taylorCoeff_transform_sub_le_of_lipschitz",
+      "New.one_sub_le_re_and_norm_le_of_mem_closedBall"
+    ]
+  }
+}

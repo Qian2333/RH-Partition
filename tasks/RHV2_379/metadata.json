@@ -1,0 +1,60 @@
+{
+  "title_en": "Root-of-unity substitutions with controlled ℓ-adic valuation for polynomial evaluations",
+  "title_zh": "多项式赋值的受控 ℓ 进赋值单位根替换",
+  "mathematical_techniques": [
+    "ℓ-adic valuation theory on completed algebraic closures",
+    "Gauss valuation of polynomials",
+    "primitive roots of unity in p-adic fields",
+    "Euler totient growth and harmonic sum estimates",
+    "multivariate polynomial evaluation bounds",
+    "Selmer congruence methods"
+  ],
+  "task_id": "RHV2_379",
+  "difficulty_tier": "L3",
+  "part": "New.Congruences",
+  "modules": [
+    "New.Congruences.Selmer.RootsOfUnity"
+  ],
+  "dag_layer": 19,
+  "upstream_interfaces": [
+    "RHV2_346"
+  ],
+  "exported_targets": [
+    "New.Selmer.exists_rootsOfUnity_ellVal_eval_le_add"
+  ],
+  "required_targets": [
+    "New.Selmer.totient_pow_pos",
+    "New.Selmer.coe_rootRadius",
+    "New.Selmer.ellVal_sub_one_eq_rootRadius",
+    "New.Selmer.strictMono_totient_pow_succ",
+    "New.Selmer.rootRadius_injOn",
+    "New.Selmer.eventually_rootRadius_le",
+    "New.Selmer.mem_radiusExponents",
+    "New.Selmer.exists_lt_mul_sum_radiusExponents",
+    "New.Selmer.ellVal_of_mem_rootsOfValuation",
+    "New.Selmer.card_rootsOfValuation_mul",
+    "New.Selmer.ellVal_eval_add_card_mul",
+    "New.Selmer.sum_rootRadius_filter_le_min",
+    "New.Selmer.sum_card_rootsOfValuation_mul_le",
+    "New.Selmer.exists_card_rootsOfValuation_mul_le",
+    "New.Selmer.sum_min_ellVal_sub_le",
+    "New.Selmer.exists_isPrimitiveRoot_pow",
+    "New.Selmer.exists_sum_min_ellVal_sub_le",
+    "New.Selmer.isUnit_one_add_of_ellVal_pos",
+    "New.Selmer.exists_rootOfUnity_eval_le_gaussVal_add",
+    "New.Selmer.le_add_of_sum_le_sum_add",
+    "New.Selmer.eval_freeCoordinate",
+    "New.Selmer.exists_ellVal_eval_update_le_add",
+    "New.Selmer.exists_ellVal_eval_piecewise_le_add",
+    "New.Selmer.exists_rootsOfUnity_ellVal_eval_le_add"
+  ],
+  "obligation_count": 24,
+  "proof_loc": 272,
+  "kernel_upstream": [
+    "RHV2_009",
+    "RHV2_072",
+    "RHV2_299",
+    "RHV2_323",
+    "RHV2_346"
+  ]
+}

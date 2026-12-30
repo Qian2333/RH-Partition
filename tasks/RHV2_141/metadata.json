@@ -1,0 +1,70 @@
+{
+  "title_en": "Cut-degree bounds and flat closures of theta-null families",
+  "title_zh": "θ 零值族的截断次数界与平坦闭包",
+  "mathematical_techniques": [
+    "Graded pieces and homogeneous submodules of multivariate polynomial rings",
+    "Additive semigroup ideals of multi-indices and monomial supports",
+    "Rank bounds from matrix determinants and linear independence",
+    "Flatness of module quotients and of morphisms of schemes",
+    "Projective embeddings by line bundles and homogeneous coordinates",
+    "Specialization of geometric points and reducedness of fibres"
+  ],
+  "task_id": "RHV2_141",
+  "difficulty_tier": "L5",
+  "part": "Lib.Shimura",
+  "modules": [
+    "Lib.Shimura.ThetaModuli.FlatClosure"
+  ],
+  "dag_layer": 8,
+  "upstream_interfaces": [
+    "RHV2_050",
+    "RHV2_069",
+    "RHV2_109"
+  ],
+  "exported_targets": [
+    "New.Variety.ThetaNull.IsCutDegree",
+    "New.Variety.ThetaNull.IsCutOut.mk",
+    "New.Variety.ThetaNull.IsCutOutAt",
+    "New.Variety.ThetaNull.IsFlatClosure",
+    "New.Variety.ThetaNull.eventually_isCutDegree",
+    "New.Variety.ThetaNull.exists_isFlatClosure",
+    "New.Variety.ThetaNull.imageMod",
+    "New.Variety.ThetaNull.instFiniteSubtypeMvPolynomialMemSubmoduleHomogeneousSubmodule_lib",
+    "New.Variety.ThetaNull.thetaRanks"
+  ],
+  "required_targets": [
+    "New.Variety.ThetaNull.eventually_isCutDegree",
+    "New.Variety.ThetaNull.restrictSupport_le_homogeneousSubmodule",
+    "New.Variety.ThetaNull.imageMod_homogeneousSubmodule_eq",
+    "New.Variety.ThetaNull.eq_zero_of_ncard_le_finrank",
+    "New.Variety.ThetaNull.exists_independent_monomials",
+    "New.Variety.ThetaNull.IsCutOut.minors_eq_zero_iff",
+    "New.Variety.ThetaNull.IsCutOut.map_cofactorForm_mem",
+    "New.Variety.ThetaNull.IsCutOut.ncard_diff_leadingExponents_le",
+    "_private.Lib.Shimura.ThetaModuli.FlatClosure.0.New.Variety.ThetaNull.flat_of_exists_restrictSupport_of_eq_zero",
+    "New.Variety.ThetaNull.eq_map_and_flat_of_isCutOut",
+    "New.Variety.ThetaNull.isCutOut_of_isCutOutAt",
+    "New.Variety.ThetaNull.flat_of_isChartPresentation",
+    "New.Variety.ThetaNull.isReduced_of_isChartPresentation",
+    "New.Variety.ThetaNull.isDenseFamily_of_isChartPresentation",
+    "New.Variety.ThetaNull.IsChartPresentation.ker_le_ker_iff",
+    "New.Variety.ThetaNull.IsChartPresentation.mem_ker_stalk_iff",
+    "New.Variety.ThetaNull.flat_stalkMap_of_flat_snd",
+    "New.Variety.ThetaNull.exists_reduced_projective_closure",
+    "New.Variety.ThetaNull.flat_snd_and_iInf_ker_eq_of_isCutOutAt",
+    "New.Variety.ThetaNull.exists_isHomogeneousCoords_of_ker_le_ker",
+    "New.Variety.ThetaNull.exists_isFlatClosure",
+    "New.Variety.ThetaNull.instFiniteSubtypeMvPolynomialMemSubmoduleHomogeneousSubmodule_lib"
+  ],
+  "obligation_count": 22,
+  "proof_loc": 493,
+  "kernel_upstream": [
+    "RHV2_013",
+    "RHV2_026",
+    "RHV2_030",
+    "RHV2_050",
+    "RHV2_053",
+    "RHV2_069",
+    "RHV2_109"
+  ]
+}

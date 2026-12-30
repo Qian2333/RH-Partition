@@ -1,0 +1,55 @@
+{
+  "modules": [
+    "Lib.General.Algebra.SharpMinors"
+  ],
+  "upstream": [
+    "Lib.Adelic.Adeles.AdditiveCharacter",
+    "Lib.Adelic.Adeles.Basic",
+    "Lib.Adelic.Adeles.IdeleModulus",
+    "Lib.Adelic.Adeles.StrongApproximation",
+    "Lib.Adelic.Hecke.Basic",
+    "Lib.Adelic.QuotientMeasure.Basic",
+    "Lib.Adelic.Unitary.Defs",
+    "Lib.Adelic.Witt.WittTheorem",
+    "Lib.Base",
+    "Lib.ClassField.GaloisCohomology.ContinuousCocycles",
+    "Lib.ClassField.Places.GaloisDefs",
+    "Lib.ClassField.Places.Ideles",
+    "Lib.GaloisRep.BaseChange.Defs",
+    "Lib.GaloisRep.Hilbert90.TameActions",
+    "Lib.GaloisRep.Hilbert90.UnitaryGroups",
+    "Lib.General.Algebra.FittingIdealsAndLengths",
+    "Lib.General.Analysis.FourierTransforms",
+    "Lib.General.Groups.BesselGroups",
+    "Lib.General.Groups.CongruenceSubgroups",
+    "Lib.General.Groups.ProfiniteCharacters",
+    "Lib.General.LinearAlgebra.HermiteForm",
+    "Lib.General.LinearAlgebra.IntegralLattices",
+    "Lib.General.LinearAlgebra.MatrixPolynomials",
+    "Lib.General.Measure.HaarModulus",
+    "Lib.General.Measure.IdempotentKernel",
+    "Lib.General.NumberTheory.EmbeddingsAndDifferent",
+    "Lib.General.Topology",
+    "Lib.Speed",
+    "Lib.Weil.DualPair.Kronecker"
+  ],
+  "required": {
+    "Lib.General.Algebra.SharpMinors": [
+      "New.Selmer.dvd_det_of_forall_row_mem_span",
+      "New.Selmer.exists_span_row_eq_rowLattice",
+      "New.Selmer.image_maximalMinors",
+      "New.Selmer.isLeast_length_matrixKernel",
+      "New.Selmer.isLeast_length_quotient_rowLattice",
+      "New.Selmer.length_linearMap_quotSpan",
+      "New.Selmer.length_linearMap_quotSpan_of_dvd",
+      "New.Selmer.length_matrixKernel_eq_length_linearMap",
+      "New.Selmer.length_quotient_span_row",
+      "New.Selmer.matrixKernel",
+      "New.Selmer.maximalMinors",
+      "New.Selmer.mem_matrixKernel",
+      "New.Selmer.mem_span_row_mul_diagonal_mul_iff",
+      "New.Selmer.rowLattice",
+      "New.Selmer.smul_mem_rowLattice"
+    ]
+  }
+}

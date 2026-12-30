@@ -1,0 +1,75 @@
+{
+  "title_en": "Second-moment bound for the remaining terms of cut amplitude sums",
+  "title_zh": "截断振幅和剩余项的二阶矩估计",
+  "mathematical_techniques": [
+    "second moment estimates",
+    "discriminant and level gauge bounds",
+    "unipotent covolume estimates",
+    "residue class decomposition",
+    "series estimates over extended nonnegative reals"
+  ],
+  "task_id": "RHV2_690",
+  "difficulty_tier": "L5",
+  "part": "New.Spanning",
+  "modules": [
+    "New.Spanning.RemainingTerms.Sum"
+  ],
+  "dag_layer": 35,
+  "upstream_interfaces": [
+    "RHV2_625",
+    "RHV2_641",
+    "RHV2_676"
+  ],
+  "exported_targets": [
+    "New.Filling.linkSecondMoment_le_of_le_meetNorm",
+    "New.Filling.secondMoment_remainingTerms_le"
+  ],
+  "required_targets": [
+    "New.Filling.eq_of_mem_termsOver",
+    "New.Filling.IsNearPairOverAgreeingBlock.one_le_pairDiscriminant",
+    "New.Filling.IsNearPairOverAgreeingBlock.pairDiscriminant_sq_le",
+    "New.Filling.IsNearPairOverAgreeingBlock.corank_le_and_pairDiscriminant_le",
+    "New.Filling.IsNearPairOverAgreeingBlock.mem_boundedDiscNearPairs",
+    "New.Filling.termSize_sq_le",
+    "New.Filling.IsNearPairOverAgreeingBlock.termSize_mul_le",
+    "New.Filling.IsNearPairOverAgreeingBlock.ofReal_termSize_mul_le",
+    "New.Filling.cube_add_one_le_tailScale",
+    "New.Filling.sum_termSize_mul_le",
+    "New.Filling.cellRankSecondMoment_le_mainSecondMoment",
+    "New.Filling.pow_mul_mainSecondMoment_div_le",
+    "New.Filling.sum_termSize_mul_not_inSameLinkClass_le",
+    "New.Filling.sum_termSize_mul_inSameLinkClass_le",
+    "New.Filling.piece_eq_some_iff",
+    "New.Filling.IsStable.inter_piece",
+    "New.Filling.mem_of_mem_nearRepresentativesOver",
+    "New.Filling.mem_termsOver_of_mem_nearRepresentativesOver",
+    "New.Filling.isNearPairOverAgreeingBlock_of_mem_nearRepresentativesOver",
+    "New.Filling.enorm_amplitudeSum_mul_le",
+    "New.Filling.enorm_amplitudeSum_sq_le",
+    "New.Filling.secondMoment_remainingTerms_le",
+    "New.Filling.linkSecondMoment_le_of_le_meetNorm"
+  ],
+  "obligation_count": 23,
+  "proof_loc": 494,
+  "kernel_upstream": [
+    "RHV2_002",
+    "RHV2_014",
+    "RHV2_031",
+    "RHV2_071",
+    "RHV2_197",
+    "RHV2_272",
+    "RHV2_383",
+    "RHV2_455",
+    "RHV2_475",
+    "RHV2_476",
+    "RHV2_497",
+    "RHV2_511",
+    "RHV2_580",
+    "RHV2_600",
+    "RHV2_625",
+    "RHV2_641",
+    "RHV2_653",
+    "RHV2_667",
+    "RHV2_676"
+  ]
+}

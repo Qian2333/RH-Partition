@@ -1,0 +1,17 @@
+{
+  "modules": [
+    "Lib.Speed",
+    "Lib.Base"
+  ],
+  "upstream": [],
+  "required": {
+    "Lib.Speed": [
+      "New.IsVoid",
+      "New.isEmpty_iff_isVoid",
+      "New.isEmpty_iff_isVoid._simp_1"
+    ],
+    "Lib.Base": [
+      "star_mulVec_dotProduct"
+    ]
+  }
+}

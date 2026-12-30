@@ -1,0 +1,74 @@
+{
+  "title_en": "Good reduction and unit dual-torsion valuation for PEL theta tori",
+  "title_zh": "PEL Theta 环面的良约化与对偶挠群基数的赋值为一",
+  "mathematical_techniques": [
+    "complex multiplication and CM fields",
+    "Hermitian lattices and Riemann forms",
+    "theta functions and Appell-Humbert data",
+    "valuations on the complex numbers",
+    "PEL Shimura varieties and good reduction"
+  ],
+  "task_id": "RHV2_251",
+  "difficulty_tier": "L5",
+  "part": "Lib.Shimura",
+  "modules": [
+    "Lib.Shimura.GoodReduction.MultiplicativeNorm"
+  ],
+  "dag_layer": 13,
+  "upstream_interfaces": [
+    "RHV2_138",
+    "RHV2_164",
+    "RHV2_227"
+  ],
+  "exported_targets": [
+    "New.ThetaTori.ThetaTorus.hasGoodReduction_and_val_card_eq_one"
+  ],
+  "required_targets": [
+    "New.ThetaTori.IsHermitianAction.normShift_comm",
+    "New.ThetaTori.IsHermitianAction.multiplier_sq",
+    "New.ThetaTori.IsHermitianAction.isAmpleType",
+    "New.ThetaTori.IsHermitianAction.sizeAt_add",
+    "New.ThetaTori.IsHermitianAction.sizeAt_eq_normShift",
+    "New.ThetaTori.IsHermitianAction.mem_torsionPoints",
+    "New.ThetaTori.IsHermitianAction.torsionAction_surjective",
+    "New.ThetaTori.IsHermitianAction.normShift_comp_inverse_eq",
+    "_private.Lib.Shimura.GoodReduction.MultiplicativeNorm.0.New.ThetaTori.IsHermitianAction.averagedPullback_apply",
+    "_private.Lib.Shimura.GoodReduction.MultiplicativeNorm.0.New.ThetaTori.IsHermitianAction.averagedPullback_mem_thetaSpace",
+    "_private.Lib.Shimura.GoodReduction.MultiplicativeNorm.0.New.ThetaTori.IsHermitianAction.averagedPullback_normShift_of_mem_dualLattice",
+    "_private.Lib.Shimura.GoodReduction.MultiplicativeNorm.0.New.ThetaTori.IsHermitianAction.exists_averagedPullback_eq_smul",
+    "New.ThetaTori.IsHermitianAction.exists_sum_normShift_eq_smul",
+    "New.ThetaTori.IsHermitianAction.sum_normShift_eq_zero",
+    "New.ThetaTori.IsHermitianAction.poincareSeries_eq_conj_poincareSeries_star",
+    "New.ThetaTori.IsHermitianAction.exists_theta_identity",
+    "Valuation.map_sub_one_pow_le_of_pow_eq_one",
+    "NNReal.sq_le_of_le_max_sqrt_mul",
+    "New.ThetaTori.IsHermitianAction.mul_normShift_eq_mul_normShift_sub_sum",
+    "New.ThetaTori.IsHermitianAction.hasShiftBound_one_of_ker",
+    "_private.Lib.Shimura.GoodReduction.MultiplicativeNorm.0.New.ThetaTori.IsHermitianAction.isHermitianAction_pullForm",
+    "New.ThetaTori.IsHermitianAction.hasShiftBound_of_torsionAction",
+    "New.ThetaTori.IsHermitianAction.eventually_hasShiftBound",
+    "New.ThetaTori.IsHermitianAction.hasMultiplicativeNorm_of_frequently_hasShiftBound",
+    "New.ThetaTori.hasMultiplicativeNorm_of_expanding",
+    "_private.Lib.Shimura.GoodReduction.MultiplicativeNorm.0.New.ThetaTori.ThetaTorus.riemannForm_smul_add_pullForm",
+    "_private.Lib.Shimura.GoodReduction.MultiplicativeNorm.0.New.ThetaTori.ThetaTorus.isHermitianAction_smul_add_pullForm",
+    "New.ThetaTori.ThetaTorus.hasGoodReduction_and_val_card_eq_one"
+  ],
+  "obligation_count": 28,
+  "proof_loc": 646,
+  "kernel_upstream": [
+    "RHV2_002",
+    "RHV2_019",
+    "RHV2_022",
+    "RHV2_038",
+    "RHV2_051",
+    "RHV2_073",
+    "RHV2_094",
+    "RHV2_111",
+    "RHV2_113",
+    "RHV2_115",
+    "RHV2_138",
+    "RHV2_164",
+    "RHV2_205",
+    "RHV2_227"
+  ]
+}

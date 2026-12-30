@@ -1,0 +1,67 @@
+{
+  "title_en": "p-adic integrality and divisibility bounds for jets of standard data vacuum series",
+  "title_zh": "标准数据真空级数喷流的 p 进整性与整除性界",
+  "mathematical_techniques": [
+    "p-adic analysis of jet expansions",
+    "integrality of coefficients of standard data forms",
+    "Schur and minor product combinatorics",
+    "divisibility bounds via predicted divisibility and box counts",
+    "normal forms of p-adic power series"
+  ],
+  "task_id": "RHV2_682",
+  "difficulty_tier": "L1",
+  "part": "New.Derivatives",
+  "modules": [
+    "New.Derivatives.Vacuum.Divisibility"
+  ],
+  "dag_layer": 35,
+  "upstream_interfaces": [
+    "RHV2_612",
+    "RHV2_615",
+    "RHV2_670"
+  ],
+  "exported_targets": [
+    "New.Parameters.norm_jet_jetSeries_le_one",
+    "New.Parameters.norm_jet_jetSeries_le_pow",
+    "New.Parameters.norm_jet_minorProd_jetSeries_le",
+    "New.Parameters.norm_schurJet_jetSeries_le_of_charges"
+  ],
+  "required_targets": [
+    "New.Parameters.norm_jet_jetSeries_le_one",
+    "New.Parameters.norm_jet_jetSeries_le_pow",
+    "New.Parameters.isIntegralAbove_of_finiteImage_mem",
+    "New.Parameters.exists_hasNormalForm_jetSeries",
+    "New.Parameters.norm_jet_minorProd_jetSeries_le",
+    "New.Parameters.norm_schurJet_jetSeries_le_of_charges"
+  ],
+  "obligation_count": 6,
+  "proof_loc": 80,
+  "kernel_upstream": [
+    "RHV2_002",
+    "RHV2_007",
+    "RHV2_009",
+    "RHV2_047",
+    "RHV2_061",
+    "RHV2_091",
+    "RHV2_099",
+    "RHV2_119",
+    "RHV2_205",
+    "RHV2_282",
+    "RHV2_337",
+    "RHV2_338",
+    "RHV2_353",
+    "RHV2_354",
+    "RHV2_380",
+    "RHV2_448",
+    "RHV2_467",
+    "RHV2_495",
+    "RHV2_535",
+    "RHV2_576",
+    "RHV2_596",
+    "RHV2_597",
+    "RHV2_612",
+    "RHV2_614",
+    "RHV2_615",
+    "RHV2_670"
+  ]
+}

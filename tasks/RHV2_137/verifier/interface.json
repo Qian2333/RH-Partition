@@ -1,0 +1,39 @@
+{
+  "modules": [
+    "Lib.General.LinearAlgebra.IdempotentRadical"
+  ],
+  "upstream": [
+    "Lib.Adelic.Adeles.AdditiveCharacter",
+    "Lib.Adelic.Adeles.Basic",
+    "Lib.Adelic.Hecke.Basic",
+    "Lib.Adelic.QuotientMeasure.Basic",
+    "Lib.Adelic.Unitary.Defs",
+    "Lib.Base",
+    "Lib.GaloisRep.BaseChange.Defs",
+    "Lib.General.Groups.CongruenceSubgroups",
+    "Lib.General.LinearAlgebra.MatrixPolynomials",
+    "Lib.General.Measure.IdempotentKernel",
+    "Lib.General.Topology",
+    "Lib.Speed"
+  ],
+  "required": {
+    "Lib.General.LinearAlgebra.IdempotentRadical": [
+      "New.aeval_sub_aeval_mem_upperBlocks",
+      "New.coe_radicalHom",
+      "New.coe_radicalHom_mul_idempotent",
+      "New.coe_radicalHom_of_mem",
+      "New.continuous_radicalHom",
+      "New.mem_upperBlocks_iff",
+      "New.mul_eq_zero_of_mem_upperBlocks",
+      "New.mul_mem_upperBlocks_left",
+      "New.mul_mem_upperBlocks_right",
+      "New.mul_mul_eq_mul_of_aeval",
+      "New.mul_mul_one_sub_mem_upperBlocks",
+      "New.radicalHom",
+      "New.radicalHom_mul_mul_sub_mem_upperBlocks",
+      "New.semiconjBy_one_add_aeval_sub",
+      "New.semiconjBy_radicalHom_aeval_sub",
+      "New.upperBlocks"
+    ]
+  }
+}

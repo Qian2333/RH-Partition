@@ -1,0 +1,68 @@
+{
+  "title_en": "Size and logarithmic bounds for the reduction data",
+  "title_zh": "约化数据的大小与对数界",
+  "mathematical_techniques": [
+    "Real inequalities with powers and roots",
+    "Logarithmic estimates",
+    "Number field class numbers",
+    "Parity and divisibility of integers",
+    "Interval membership of real numbers",
+    "Tower exponents and powers of two"
+  ],
+  "task_id": "RHV2_675",
+  "difficulty_tier": "L1",
+  "part": "New.Reduction",
+  "modules": [
+    "New.Reduction.Data.Sizes"
+  ],
+  "dag_layer": 34,
+  "upstream_interfaces": [
+    "RHV2_665"
+  ],
+  "exported_targets": [
+    "New.Data.abs_log_M_mul_rootDisc_le",
+    "New.Data.f_even",
+    "New.Data.f_mem_Icc",
+    "New.Data.levelPrime_mem_Ioo",
+    "New.Data.log_M_div_bigOmega_mem_Icc",
+    "New.Data.log_classNumber_le",
+    "New.Data.m_pow_le_two_pow_l₀",
+    "New.Data.q₂_le",
+    "New.Data.towerExp_ne_zero",
+    "New.Data.x₁_pow_le_sqrt_b"
+  ],
+  "required_targets": [
+    "New.Data.x_pow_le_x₁",
+    "New.Data.x₁_pow_le_b",
+    "New.Data.logX₁_pow_le_logB",
+    "New.Data.logB_pow_le_x",
+    "New.Data.m_sq_mem_Icc",
+    "New.Data.towerExp_ne_zero",
+    "New.Data.x₁_pow_le_sqrt_b",
+    "New.Data.r_le_two_mul_k",
+    "New.Data.m_pow_eq_two_pow_towerExp",
+    "New.Data.m_pow_le_two_pow_l₀",
+    "New.Data.f_mem_Icc",
+    "New.Data.f_even",
+    "New.Data.q₁_le",
+    "New.Data.q₂_le",
+    "New.Data.log_classNumber_le",
+    "New.Data.a_div_x₁_mem_Icc",
+    "New.Data.levelPrime_mem_Ioo",
+    "New.Data.bigOmega_le_one",
+    "New.Data.log_M_div_bigOmega_mem_Icc",
+    "New.Data.abs_log_M_mul_rootDisc_le"
+  ],
+  "obligation_count": 20,
+  "proof_loc": 114,
+  "kernel_upstream": [
+    "RHV2_071",
+    "RHV2_119",
+    "RHV2_138",
+    "RHV2_597",
+    "RHV2_620",
+    "RHV2_639",
+    "RHV2_646",
+    "RHV2_665"
+  ]
+}

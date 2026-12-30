@@ -1,0 +1,53 @@
+{
+  "modules": [
+    "Lib.CM.KroneckerLimit"
+  ],
+  "upstream": [
+    "Lib.Adelic.Adeles.AdditiveCharacter",
+    "Lib.Adelic.Adeles.Basic",
+    "Lib.Adelic.Hecke.Basic",
+    "Lib.Adelic.QuotientMeasure.Basic",
+    "Lib.Base",
+    "Lib.CM.Sigma.Basic",
+    "Lib.General.Analysis.FourierTransforms",
+    "Lib.General.Analysis.GaussianIntegral",
+    "Lib.General.Analysis.HolomorphicIntegrals",
+    "Lib.General.Groups.CongruenceSubgroups",
+    "Lib.General.Measure.HaarNormalisation",
+    "Lib.General.Measure.IdempotentKernel",
+    "Lib.General.NumberTheory.EmbeddingsAndDifferent",
+    "Lib.General.NumberTheory.ImaginaryQuadraticField",
+    "Lib.General.Topology",
+    "Lib.Shimura.ComplexTheta.AppellHumbertData",
+    "Lib.Shimura.ComplexTheta.DimensionFormula",
+    "Lib.Speed"
+  ],
+  "required": {
+    "Lib.CM.KroneckerLimit": [
+      "New.betaFactor",
+      "New.betaFactor_one",
+      "New.continuousOn_tsum_meanError",
+      "New.continuousWithinAt_regularPart",
+      "New.continuous_meanError",
+      "New.continuous_uncurry_shiftedTerm",
+      "New.hasDerivAt_betaFactor",
+      "New.hasSum_pnat_rpow_neg",
+      "New.hasSum_shiftedTerm",
+      "New.integral_shiftedTerm",
+      "New.kronecker_limit",
+      "New.meanError",
+      "New.norm_eta_q_lt_one",
+      "New.norm_rpow_sub_rpow_le",
+      "New.regularPart",
+      "New.regularPart_one",
+      "New.shiftedTerm",
+      "New.sub_one_mul_tsum_norm_mul_add_rpow",
+      "New.summable_meanError",
+      "New.summable_norm_mul_add_rpow",
+      "New.tendstoUniformlyOn_sum_meanError",
+      "New.tprod_one_sub_eta_q",
+      "New.tsum_meanError_one",
+      "New.tsum_meanError_row_one"
+    ]
+  }
+}

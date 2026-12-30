@@ -1,0 +1,61 @@
+{
+  "modules": [
+    "Lib.Shimura.Uniformisation.AppellHumbert"
+  ],
+  "upstream": [
+    "Lib.Adelic.Adeles.AdditiveCharacter",
+    "Lib.Adelic.Adeles.Basic",
+    "Lib.Adelic.Hecke.Basic",
+    "Lib.Adelic.QuotientMeasure.Basic",
+    "Lib.Adelic.Unitary.Defs",
+    "Lib.Base",
+    "Lib.ClassField.GaloisCohomology.ContinuousCocycles",
+    "Lib.ClassField.Places.GaloisDefs",
+    "Lib.ClassField.Places.ProfiniteGalois",
+    "Lib.Cohomology.Etale.Basic",
+    "Lib.Cohomology.Etale.BijectiveComparisons",
+    "Lib.Cohomology.Etale.DenseSubfunctors",
+    "Lib.Cohomology.Etale.FilteredLimits",
+    "Lib.Cohomology.ProperBaseChange.PlaceSpace",
+    "Lib.GLn.SchurModule.Basic",
+    "Lib.General.Algebra.AbsIntegrallyClosed",
+    "Lib.General.Algebra.AdicCompletion",
+    "Lib.General.Algebra.LongExactSequences",
+    "Lib.General.Analysis.FourierTransforms",
+    "Lib.General.Analysis.GaussianIntegral",
+    "Lib.General.Analysis.HolomorphicIntegrals",
+    "Lib.General.Geometry.EtaleCharts",
+    "Lib.General.Geometry.LineBundles",
+    "Lib.General.Geometry.PointsOfProperSchemes",
+    "Lib.General.Geometry.ProjectiveSpace",
+    "Lib.General.Groups.CongruenceSubgroups",
+    "Lib.General.Measure.HaarNormalisation",
+    "Lib.General.Measure.IdempotentKernel",
+    "Lib.General.NumberTheory.EmbeddingsAndDifferent",
+    "Lib.General.Topology",
+    "Lib.PadicComparison.Descent.TestCategory",
+    "Lib.PadicHodge.PeriodRings.Ainf",
+    "Lib.PadicHodge.PeriodRings.AxTheorem",
+    "Lib.Shimura.AbelianScheme.Basic",
+    "Lib.Shimura.AbelianScheme.Pairings",
+    "Lib.Shimura.AbelianScheme.TangentCoordinates",
+    "Lib.Shimura.ComplexTheta.AppellHumbertData",
+    "Lib.Shimura.Uniformisation.HolomorphicFamilies",
+    "Lib.Speed"
+  ],
+  "required": {
+    "Lib.Shimura.Uniformisation.AppellHumbert": [
+      "New.Uniformisation.appell_humbert",
+      "New.exists_analyticAt_double_eq",
+      "New.exists_extension_double",
+      "New.floor_norm_half_div_lt",
+      "New.induction_on_double",
+      "_private.Lib.Shimura.Uniformisation.AppellHumbert.0.New.Uniformisation.isPosRiemann_of_hasThetaCoords",
+      "_private.Lib.Shimura.Uniformisation.AppellHumbert.0.New.exists_analyticAt_mul_double_eq",
+      "_private.Lib.Shimura.Uniformisation.AppellHumbert.0.New.exists_const_logDeriv",
+      "_private.Lib.Shimura.Uniformisation.AppellHumbert.0.New.exists_isAppellHumbert_of_analyticAt",
+      "_private.Lib.Shimura.Uniformisation.AppellHumbert.0.New.exists_linear_logDeriv_of_periodic",
+      "_private.Lib.Shimura.Uniformisation.AppellHumbert.0.New.isAppellHumbert_of_double_eq"
+    ]
+  }
+}

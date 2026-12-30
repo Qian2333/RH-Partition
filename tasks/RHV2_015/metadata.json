@@ -1,0 +1,30 @@
+{
+  "title_en": "The index of a pi-subgroup equals the product of the subgroup indices",
+  "title_zh": "Π 型子群的指数等于各分量子群指数之积",
+  "mathematical_techniques": [
+    "Index of subgroups",
+    "Direct products of groups",
+    "Pi subgroups of product groups",
+    "Coset spaces",
+    "Cardinality of finite products"
+  ],
+  "task_id": "RHV2_015",
+  "difficulty_tier": "L1",
+  "part": "Lib.General",
+  "modules": [
+    "Lib.General.Groups.IndexOfProduct"
+  ],
+  "dag_layer": 2,
+  "upstream_interfaces": [
+    "RHV2_001"
+  ],
+  "exported_targets": [
+    "New.Seesaw.index_pi_univ"
+  ],
+  "required_targets": [
+    "New.Seesaw.index_pi_univ"
+  ],
+  "obligation_count": 1,
+  "proof_loc": 7,
+  "kernel_upstream": []
+}

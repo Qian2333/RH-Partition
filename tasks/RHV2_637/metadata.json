@@ -1,0 +1,72 @@
+{
+  "title_en": "Same-section pairs and matched block data over semilocal fields",
+  "title_zh": "半局部域上的同截面对与块匹配数据",
+  "mathematical_techniques": [
+    "Schwartz-Bruhat functions on matrix spaces",
+    "multiplicative characters of semilocal fields",
+    "cosets of integral general linear groups",
+    "primitive matrices over the ring of integers",
+    "local sections in the Siegel-Weil tower",
+    "equivariant linear map factorization"
+  ],
+  "task_id": "RHV2_637",
+  "difficulty_tier": "L4",
+  "part": "New.Determinant",
+  "modules": [
+    "New.Determinant.Exchange.MatchingPartners"
+  ],
+  "dag_layer": 31,
+  "upstream_interfaces": [
+    "RHV2_607"
+  ],
+  "exported_targets": [
+    "New.AreMatched.mem_sameSectionPairs",
+    "New.Rows.areMatched_block",
+    "New.Rows.blockColDatum",
+    "New.Rows.blockRowDatum",
+    "New.localSection",
+    "New.mem_sameSectionPairs_iff",
+    "New.sameSectionPairs",
+    "New.sameSectionPairs.exists_linear_factor",
+    "New.sameSectionPairs.translate_mem"
+  ],
+  "required_targets": [
+    "New.Rows.areMatched_block",
+    "New.exists_linearMap_eq_sum",
+    "New.exists_isCommonCosetRep",
+    "New.exists_linearMap_eq_sum_and_isCommonCosetRep",
+    "New.commonCosetSum_eq_sum",
+    "New.isCommonCosetRep_commonCosetRep",
+    "New.existsUnique_isPrimitiveMatrix_mul_commonCosetRep",
+    "New.existsUnique_isPrimitiveMatrix_mul_inv_commonCosetRep",
+    "New.localSection_eq_sum",
+    "New.mem_sameSectionPairs_iff",
+    "New.mul_firstCols",
+    "New.sameSectionPairs.translate_mem",
+    "New.exists_isPrimitiveMatrix_localSection_eq",
+    "New.isIntegralUnit_one_sub_uniformizer_mul",
+    "New.isOpen_setOf_isIntegralUnit",
+    "New.isClopen_setOf_isPrimitiveMatrix",
+    "New.exists_eq_invLastRows_iff_isPrimitiveMatrix",
+    "New.exists_finset_isPrimitiveMatrix_mul_inv_commonCosetRep",
+    "New.sameSectionPairs.exists_linear_factor",
+    "New.AreMatched.apply_invLastRows_eq_of_isPrimitiveMatrix",
+    "New.AreMatched.isPrimitiveMatrix_of_apply_transpose_ne_zero",
+    "New.AreMatched.isLocallyConstant_comp_transpose",
+    "New.AreMatched.mem_sameSectionPairs"
+  ],
+  "obligation_count": 23,
+  "proof_loc": 334,
+  "kernel_upstream": [
+    "RHV2_014",
+    "RHV2_055",
+    "RHV2_061",
+    "RHV2_170",
+    "RHV2_189",
+    "RHV2_200",
+    "RHV2_221",
+    "RHV2_275",
+    "RHV2_305",
+    "RHV2_607"
+  ]
+}

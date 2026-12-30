@@ -1,0 +1,53 @@
+{
+  "title_en": "Existence of frames for Kisin period matrices over A_inf and B^+",
+  "title_zh": "A_inf 与 B^+ 上 Kisin 周期矩阵的标架存在性",
+  "mathematical_techniques": [
+    "p-adic Hodge theory",
+    "Kisin period matrices over A_inf and B^+",
+    "linear algebra over valuation rings",
+    "Determinants and Witt vector constant coefficients",
+    "Frobenius-equivariant lattice factorizations",
+    "Galois-equivariant descent data"
+  ],
+  "task_id": "RHV2_372",
+  "difficulty_tier": "L3",
+  "part": "Lib.PadicHodge",
+  "modules": [
+    "Lib.PadicHodge.Kisin.PeriodMatrixFrame"
+  ],
+  "dag_layer": 19,
+  "upstream_interfaces": [
+    "RHV2_351"
+  ],
+  "exported_targets": [
+    "New.Lift.Chart.IsPeriodMatrix.exists_frame"
+  ],
+  "required_targets": [
+    "New.Lift.Chart.exists_det_ne_zero",
+    "New.exists_mulVec_eq_zero_and_forall_comp_eq",
+    "New.Lift.Chart.exists_det_ne_zero_and_mulVec_eq_coord",
+    "RingHom.map_det_eq_zero_of_map_mulVec_eq_zero",
+    "New.Lift.Chart.map_mulVec_comp_eq_zero_of_eq_mul_smul",
+    "New.Lift.Chart.not_dvd_det_of_frobenius",
+    "New.Lift.Chart.mul_smul_mul_smul_eq_smul_map_of_mul_eq",
+    "New.Lift.Chart.map_dvd_of_forall_mul_eq_smul_map",
+    "New.Lift.Chart.constantCoeff_det_ne_zero",
+    "New.Lift.Chart.exists_mul_map_eq_frobenius_smul",
+    "New.Lift.Chart.IsPeriodMatrix.exists_mul_smul_eq_of_fixesThetaZ",
+    "New.Lift.Chart.constantCoeff_eq_zero_of_p_dvd_mulVec",
+    "New.Lift.Chart.IsPeriodMatrix.exists_eq_mul_smul_of_forall_smul_eq",
+    "New.Lift.Chart.exists_mul_eq_of_mul_eq_smul",
+    "New.Lift.Chart.IsPeriodMatrix.exists_frame"
+  ],
+  "obligation_count": 15,
+  "proof_loc": 305,
+  "kernel_upstream": [
+    "RHV2_009",
+    "RHV2_072",
+    "RHV2_092",
+    "RHV2_112",
+    "RHV2_163",
+    "RHV2_183",
+    "RHV2_351"
+  ]
+}

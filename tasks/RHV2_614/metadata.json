@@ -1,0 +1,80 @@
+{
+  "title_en": "p-adic jet integrality of theta products and stability of standard data",
+  "title_zh": "theta 幂积的 p 进 jet 整性与标准数据的稳定性",
+  "mathematical_techniques": [
+    "p-adic jet calculus for multivariate power series",
+    "integrality of theta products on CM lattices",
+    "subrings stable under p-adic differentiation",
+    "adelic lattices and standard Schwartz data",
+    "finite Heisenberg operators on symplectic spaces",
+    "Weil representation of the adelic symplectic group"
+  ],
+  "task_id": "RHV2_614",
+  "difficulty_tier": "L1",
+  "part": "New.Derivatives",
+  "modules": [
+    "New.Derivatives.Vacuum.JetIntegrality"
+  ],
+  "dag_layer": 30,
+  "upstream_interfaces": [
+    "RHV2_495",
+    "RHV2_581",
+    "RHV2_597"
+  ],
+  "exported_targets": [
+    "New.CMLattice.norm_jet_thetaProd_pow_mul_le_one",
+    "New.Parameters.finHeisenbergOp_mem_standardData",
+    "New.Parameters.integralAfter.stdLattice_le",
+    "New.Parameters.omega_mem_standardData"
+  ],
+  "required_targets": [
+    "New.norm_jet_le_one_of_pderiv_mem",
+    "New.CMLattice.smul_derivative_derivative_negLogTheta_mem",
+    "New.CMLattice.mem_jetRing_of_mem_multiSeriesRing",
+    "New.CMLattice.theta_mem_jetRing",
+    "New.CMLattice.derivative_negLogTheta_mem_jetRing",
+    "New.CMLattice.smul_mem_jetRing",
+    "New.CMLattice.thetaProd_mem_jetRing",
+    "New.CMLattice.norm_constantCoeff_le_of_mem_jetRing",
+    "New.CMLattice.pderiv_mem_jetRing",
+    "New.CMLattice.norm_jet_thetaProd_pow_mul_le_one",
+    "New.Parameters.integralAfter.stdLattice_le",
+    "New.Parameters.smul_mem_standardData_of_norm_le_one",
+    "New.Parameters.finHeisenbergOp_intVacuum_mem_standardData",
+    "New.Parameters.finHeisenbergOp_mem_standardData",
+    "New.Parameters.mulVec_mem_integralAfter",
+    "New.Parameters.omega_finHeisenbergOp_intVacuum",
+    "New.Parameters.omega_mem_standardData"
+  ],
+  "obligation_count": 17,
+  "proof_loc": 137,
+  "kernel_upstream": [
+    "RHV2_002",
+    "RHV2_007",
+    "RHV2_009",
+    "RHV2_014",
+    "RHV2_055",
+    "RHV2_061",
+    "RHV2_091",
+    "RHV2_099",
+    "RHV2_111",
+    "RHV2_119",
+    "RHV2_135",
+    "RHV2_147",
+    "RHV2_205",
+    "RHV2_208",
+    "RHV2_259",
+    "RHV2_304",
+    "RHV2_323",
+    "RHV2_338",
+    "RHV2_353",
+    "RHV2_375",
+    "RHV2_380",
+    "RHV2_478",
+    "RHV2_495",
+    "RHV2_535",
+    "RHV2_576",
+    "RHV2_581",
+    "RHV2_597"
+  ]
+}

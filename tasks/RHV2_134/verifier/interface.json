@@ -1,0 +1,45 @@
+{
+  "modules": [
+    "Lib.General.Algebra.CohomologyBaseChange"
+  ],
+  "upstream": [
+    "Lib.Base",
+    "Lib.ClassField.GaloisCohomology.ContinuousCocycles",
+    "Lib.ClassField.Places.GaloisDefs",
+    "Lib.ClassField.Places.ProfiniteGalois",
+    "Lib.Cohomology.Etale.Basic",
+    "Lib.Cohomology.Etale.BijectiveComparisons",
+    "Lib.General.Algebra.AbsIntegrallyClosed",
+    "Lib.General.Algebra.AdicCompletion",
+    "Lib.General.Algebra.LongExactSequences",
+    "Lib.PadicComparison.Descent.TestCategory",
+    "Lib.PadicHodge.PeriodRings.Ainf",
+    "Lib.PadicHodge.PeriodRings.AxTheorem",
+    "Lib.Speed"
+  ],
+  "required": {
+    "Lib.General.Algebra.CohomologyBaseChange": [
+      "New.Variety.CoeffCompBijective",
+      "New.Variety.Comparison.IsBijective.baseChangeMap_bijective_iff",
+      "New.Variety.Comparison.pullₗ",
+      "New.Variety.Comparison.pullₗ_apply",
+      "New.Variety.HasBaseChange.baseChangeMap_bijective_freeAb_reprBy",
+      "New.Variety.HasBaseChange.baseChangeMap_lTensor_precompₗ",
+      "New.Variety.HasBaseChange.devissage",
+      "New.Variety.HasBaseChange.precompₗ",
+      "New.Variety.HasBaseChange.tensoredSeq",
+      "New.Variety.HasBaseChange.yonedaEquiv₀",
+      "New.Variety.HasBaseChange.yonedaEquiv₀_apply",
+      "New.Variety.IsAcyclicAt",
+      "New.Variety.algBaseChangeAdj",
+      "New.Variety.baseChangeMap_pull",
+      "New.Variety.baseChangeMap_tmul",
+      "New.Variety.baseChangeTranspose",
+      "New.Variety.hasFlatBaseChange_freeAb_reprBy",
+      "New.Variety.pointMap_algBaseChange_unit_bijective",
+      "New.Variety.powers_le_comap_powers",
+      "New.Variety.push_homReprEquiv_symm",
+      "New.Variety.tensorWith.whiskerLeft_mk_comp_coeffHom"
+    ]
+  }
+}

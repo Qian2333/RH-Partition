@@ -1,0 +1,50 @@
+{
+  "modules": [
+    "Lib.General.LinearAlgebra.HermitianMatrices"
+  ],
+  "upstream": [
+    "Lib.Base",
+    "Lib.General.Analysis.GaussianIntegral",
+    "Lib.General.Groups.CongruenceSubgroups",
+    "Lib.Speed"
+  ],
+  "required": {
+    "Lib.General.LinearAlgebra.HermitianMatrices": [
+      "New.DiscreteSeries.principalMinor_of_forall_not",
+      "New.IsHermitianInvolution",
+      "New.IsHermitianInvolution.det_ne_zero",
+      "New.IsHermitianInvolution.isHermitian",
+      "New.IsHermitianInvolution.isUnit",
+      "New.IsHermitianInvolution.mem_unitary",
+      "New.IsHermitianInvolution.mk",
+      "New.IsHermitianInvolution.mul_self",
+      "New.U.norm_det",
+      "New.U.norm_inv",
+      "New.U.one_le_norm",
+      "New.U.principalMinor_coe_inv",
+      "New.U.principalMinor_compl",
+      "New.continuous_principalMinor",
+      "New.exists_lowerTriangular_conjTranspose_mul_mul_eq_one",
+      "New.instIsHermitianInvolutionOfNatMatrixComplex",
+      "New.instIsHermitianInvolutionSignMatrix",
+      "New.jacobi_complementary_minor",
+      "New.norm_det_le_norm_det_of_posSemidef",
+      "New.norm_det_le_norm_pow",
+      "New.norm_det_sq_le_of_posSemidef",
+      "New.norm_principalMinor_le_pow",
+      "New.principalMinor",
+      "New.principalMinor.congr_simp",
+      "New.principalMinor_blockDiagonal",
+      "New.principalMinor_conjTranspose",
+      "New.principalMinor_eq_det",
+      "New.principalMinor_fromBlocks",
+      "New.principalMinor_mul",
+      "New.principalMinor_of_forall",
+      "New.principalMinor_one",
+      "New.principalMinor_submatrix",
+      "New.principalMinor_transpose",
+      "New.skewCoords",
+      "New.skewOfReal"
+    ]
+  }
+}

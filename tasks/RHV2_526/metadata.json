@@ -1,0 +1,82 @@
+{
+  "title_en": "Tame chart existence and cokernel annihilation for Kummer congruence lifting",
+  "title_zh": "Kummer 同余提升中的驯顺图存在性与余核消灭",
+  "mathematical_techniques": [
+    "Kummer theory of Witt vectors and multiplicative characters",
+    "p-adic period rings, Ainf modules and untilting",
+    "tame ramification and primitive roots of unity",
+    "Frobenius-equivariant lattice filtrations and jump numbers",
+    "polynomial identities for linearized Frobenius actions",
+    "cokernel annihilation in module lattices over p-adic integer rings"
+  ],
+  "task_id": "RHV2_526",
+  "difficulty_tier": "L4",
+  "part": "New.Congruences",
+  "modules": [
+    "New.Congruences.Lifting.TameCharts"
+  ],
+  "dag_layer": 26,
+  "upstream_interfaces": [
+    "RHV2_507"
+  ],
+  "exported_targets": [
+    "New.Lift.TameChart",
+    "New.Lift.TameChart.apply_varpi",
+    "New.Lift.TameChart.isWeilPair_tameGen",
+    "New.Lift.TameChart.killsCokernel_of_isKilledBy",
+    "New.Lift.TameChart.tame",
+    "New.Lift.TameChart.tameGen",
+    "New.Lift.TameChart.toKummerChart",
+    "New.Lift.TameChart.varpi_pow_eq",
+    "New.Lift.TameChart.ϖ",
+    "New.Lift.exists_tameChart"
+  ],
+  "required_targets": [
+    "New.Lift.TameChart.conjForm_mem_crysForms",
+    "New.Lift.TameChart.sum_coeff_smul_conjForm_apply_eq_zero",
+    "New.Lift.TameChart.exists_z_smul_eq_sum_tameGen",
+    "New.Lift.TameChart.aeval_linearFrob_extensionLattice_eq_zero",
+    "New.Lift.TameChart.count_constantCoeff_aeval_tameMultiplier_pow_le",
+    "New.Lift.TameChart.aeval_tameMultiplier_pow_mul_mem_liftIdeal",
+    "New.Lift.TameChart.killsCokernel_of_isKilledBy",
+    "New.Lift.exists_normal_fixer_index_coprime",
+    "New.Lift.exists_chart_untilt_varpiFlat_eq",
+    "New.Lift.exists_inertia_smul_z_eq_teichmuller",
+    "New.Lift.fixesLambda_of_mem_inertiaGroup",
+    "New.Lift.exists_inertia_smul_z_eq_teichmuller_mul",
+    "New.Lift.pow_smul_z_eq_pow_mul",
+    "New.Lift.exists_coe_eq_of_pow_eq_p",
+    "New.Lift.exists_tameChart"
+  ],
+  "obligation_count": 15,
+  "proof_loc": 381,
+  "kernel_upstream": [
+    "RHV2_006",
+    "RHV2_009",
+    "RHV2_019",
+    "RHV2_025",
+    "RHV2_045",
+    "RHV2_063",
+    "RHV2_072",
+    "RHV2_092",
+    "RHV2_101",
+    "RHV2_112",
+    "RHV2_140",
+    "RHV2_162",
+    "RHV2_163",
+    "RHV2_177",
+    "RHV2_183",
+    "RHV2_217",
+    "RHV2_286",
+    "RHV2_300",
+    "RHV2_325",
+    "RHV2_326",
+    "RHV2_371",
+    "RHV2_388",
+    "RHV2_418",
+    "RHV2_444",
+    "RHV2_471",
+    "RHV2_493",
+    "RHV2_507"
+  ]
+}

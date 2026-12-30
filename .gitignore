@@ -1,0 +1,14 @@
+/.lake/
+/.rh-cache/
+/harbor_tasks/
+/jobs/
+/submission/
+/result/
+__pycache__/
+*.py[cod]
+*.olean
+*.ilean
+*.olean.*
+*.o
+.venv/
+.env

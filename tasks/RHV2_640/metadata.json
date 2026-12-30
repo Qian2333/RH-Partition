@@ -1,0 +1,79 @@
+{
+  "title_en": "Gram matrices and kernel identities for link vectors of remaining terms",
+  "title_zh": "剩余项链接向量的 Gram 矩阵与核恒等式",
+  "mathematical_techniques": [
+    "Gram matrices of vector systems over number fields",
+    "Kernel characterizations of adjoint linear maps",
+    "Determinant norm formulas at infinite places",
+    "Adelic lattice integrality and lifting criteria",
+    "Column span and submodule membership",
+    "Linear independence and archimedean product formulas"
+  ],
+  "task_id": "RHV2_640",
+  "difficulty_tier": "L3",
+  "part": "New.Spanning",
+  "modules": [
+    "New.Spanning.RemainingTerms.LinkVectors"
+  ],
+  "dag_layer": 31,
+  "upstream_interfaces": [
+    "RHV2_511",
+    "RHV2_625"
+  ],
+  "exported_targets": [
+    "New.Filling.HasCellRank.norm_det_gram_linkVectors",
+    "New.Filling.col_mem_of_colSpan_le",
+    "New.Filling.frameImage_conjTranspose_mulVec_eq_zero_iff",
+    "New.Filling.gram_linkVectorPairs",
+    "New.Filling.gram_linkVectors",
+    "New.Filling.linkVectorPairs",
+    "New.Filling.linkVectorPairs_mul_linkMetric_mul",
+    "New.Filling.linkVectors",
+    "New.Filling.zFormIndex",
+    "New.Filling.zFormIndex_injective"
+  ],
+  "required_targets": [
+    "New.Filling.linkVectors_mulVec",
+    "New.Filling.linkVectors_mulVec_eq_zero_iff",
+    "New.Filling.frameImage_conjTranspose_mulVec_eq_zero_iff",
+    "New.Filling.linkIsometry_perpToPositive_apply",
+    "New.Filling.linkVectors_mulVec_perpToPositive",
+    "New.Filling.isIntMatrix_lastFramePair_mul",
+    "New.Filling.linkVectors_mulVec_perpToPositive_mem",
+    "New.Filling.elim_mem_preimageLattice_classCoord_iff",
+    "New.Filling.exists_lift_mem_linkedX₀_iff_exists_orthogonal",
+    "New.Filling.HasCellRank.exists_linkIsometry_symm_eq_smul",
+    "New.Filling.HasCellRank.termDisc_eq_mul_linkIsometry_symm",
+    "New.Filling.gram_linkVectors",
+    "New.Filling.HasCellRank.det_gram_linkVectors_mul",
+    "New.Filling.HasCellRank.norm_det_gram_linkVectors",
+    "New.Filling.linearIndependent_linkVectors",
+    "New.Filling.prod_norm_det_gram_linkVectors",
+    "New.Filling.linearIndependent_linkVectors_and_prod_norm_det",
+    "New.Filling.zFormIndex_injective",
+    "New.Filling.col_linkVectorPairs_mem",
+    "New.Filling.linkSource_col_linkVectorPairs",
+    "New.Filling.conjTranspose_linkVectorPairs_mul_mulVec_apply",
+    "New.Filling.col_mem_of_colSpan_le",
+    "New.Filling.linkVectorPairs_mul_linkMetric_mul",
+    "New.Filling.gram_linkVectorPairs"
+  ],
+  "obligation_count": 24,
+  "proof_loc": 233,
+  "kernel_upstream": [
+    "RHV2_002",
+    "RHV2_014",
+    "RHV2_031",
+    "RHV2_055",
+    "RHV2_170",
+    "RHV2_197",
+    "RHV2_239",
+    "RHV2_272",
+    "RHV2_383",
+    "RHV2_455",
+    "RHV2_476",
+    "RHV2_497",
+    "RHV2_511",
+    "RHV2_625"
+  ]
+}

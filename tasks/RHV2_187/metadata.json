@@ -1,0 +1,50 @@
+{
+  "title_en": "Increment and eventual decay bounds for the prime remainder in residue classes",
+  "title_zh": "剩余类素数余项的增量界与最终衰减界",
+  "mathematical_techniques": [
+    "Prime number theorem for arithmetic progressions",
+    "Tauberian theorems for integral transforms",
+    "Zero-free regions for Dirichlet L-functions",
+    "Von Mangoldt function estimates",
+    "Dirichlet characters and logarithmic derivatives of L-functions",
+    "Integral representations of remainder terms"
+  ],
+  "task_id": "RHV2_187",
+  "difficulty_tier": "L1",
+  "part": "New.Reduction",
+  "modules": [
+    "New.Reduction.Zeros.PrimeNumberTheorem"
+  ],
+  "dag_layer": 10,
+  "upstream_interfaces": [
+    "RHV2_123",
+    "RHV2_145",
+    "RHV2_146"
+  ],
+  "exported_targets": [
+    "New.abs_primeRemainder_sub_le",
+    "New.eventually_abs_primeRemainder_le"
+  ],
+  "required_targets": [
+    "New.sum_Icc_vonMangoldt_le_six_mul",
+    "New.abs_countError_le",
+    "New.intervalIntegrable_countError_div_sq",
+    "New.primeRemainder_eq_integral_countError_sub",
+    "New.abs_primeRemainder_sub_le",
+    "New.abs_primeRemainder_exp_sub_le",
+    "New.analyticAt_logDerivMean",
+    "New.norm_logDerivMean_le",
+    "New.eventually_norm_logDerivMean_div_le",
+    "New.eventually_abs_primeRemainder_le",
+    "New.tendsto_primeRemainder"
+  ],
+  "obligation_count": 11,
+  "proof_loc": 130,
+  "kernel_upstream": [
+    "RHV2_091",
+    "RHV2_098",
+    "RHV2_123",
+    "RHV2_145",
+    "RHV2_146"
+  ]
+}

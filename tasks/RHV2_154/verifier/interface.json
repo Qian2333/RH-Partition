@@ -1,0 +1,45 @@
+{
+  "modules": [
+    "Lib.General.Geometry.PointsOfProperSchemes"
+  ],
+  "upstream": [
+    "Lib.Base",
+    "Lib.Cohomology.Etale.Basic",
+    "Lib.Cohomology.Etale.BijectiveComparisons",
+    "Lib.Cohomology.Etale.DenseSubfunctors",
+    "Lib.Cohomology.Etale.FilteredLimits",
+    "Lib.Cohomology.ProperBaseChange.PlaceSpace",
+    "Lib.General.Algebra.AbsIntegrallyClosed",
+    "Lib.General.Algebra.LongExactSequences",
+    "Lib.General.Geometry.EtaleCharts",
+    "Lib.General.Geometry.LineBundles",
+    "Lib.General.Groups.CongruenceSubgroups",
+    "Lib.Shimura.AbelianScheme.Basic",
+    "Lib.Speed"
+  ],
+  "required": {
+    "Lib.General.Geometry.PointsOfProperSchemes": [
+      "New.Variety.PointsIn.eq_of_left_eq",
+      "New.Variety.PointsIn.map_left",
+      "New.Variety.exists_etaleChart_of_smooth",
+      "New.Variety.exists_etale_coordinates_of_smooth",
+      "New.Variety.exists_hom_of_rel",
+      "New.Variety.exists_hom_specMap_eq",
+      "New.Variety.exists_ideal_le_ker_iff_factors",
+      "New.Variety.exists_ideal_preimage_eq_top_iff",
+      "New.Variety.exists_locallyOfFiniteType_forall_factors",
+      "New.Variety.hasAtlas_algPointsOf",
+      "New.Variety.isAffinelyCovered_algPointsOf",
+      "New.Variety.isOpenSubfunctor_of_landsIn",
+      "New.Variety.isProperOver_pointsToBase",
+      "New.Variety.isSeparatedFunctor_algPointsOf",
+      "New.Variety.le_ker_iff_factors",
+      "New.Variety.left_comp_hom",
+      "New.specOver.map",
+      "New.specOver.map_bijective",
+      "New.specOver.map_comp",
+      "New.specOver.map_comp_assoc",
+      "New.specOver.map_id"
+    ]
+  }
+}

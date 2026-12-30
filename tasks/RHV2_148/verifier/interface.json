@@ -1,0 +1,60 @@
+{
+  "modules": [
+    "Lib.ClassField.HeckeL.IdelicThetaSum"
+  ],
+  "upstream": [
+    "Lib.Adelic.Adeles.AdditiveCharacter",
+    "Lib.Adelic.Adeles.Basic",
+    "Lib.Adelic.Adeles.IdeleModulus",
+    "Lib.Adelic.Adeles.StrongApproximation",
+    "Lib.Adelic.Hecke.Basic",
+    "Lib.Adelic.QuotientMeasure.Basic",
+    "Lib.Adelic.Unitary.Defs",
+    "Lib.Base",
+    "Lib.ClassField.GaloisCohomology.ContinuousCocycles",
+    "Lib.ClassField.Places.GaloisDefs",
+    "Lib.ClassField.Places.Ideles",
+    "Lib.General.Analysis.FourierTransforms",
+    "Lib.General.Groups.BesselGroups",
+    "Lib.General.Groups.CongruenceSubgroups",
+    "Lib.General.Groups.ProfiniteCharacters",
+    "Lib.General.LinearAlgebra.IntegralLattices",
+    "Lib.General.Measure.HaarModulus",
+    "Lib.General.Measure.IdempotentKernel",
+    "Lib.General.NumberTheory.EmbeddingsAndDifferent",
+    "Lib.General.Topology",
+    "Lib.Speed",
+    "Lib.Weil.DualPair.Kronecker"
+  ],
+  "required": {
+    "Lib.ClassField.HeckeL.IdelicThetaSum": [
+      "New.ZetaIntegral.abs_adelicTent_add_sub_le",
+      "New.ZetaIntegral.adelicBox",
+      "New.ZetaIntegral.adelicTent",
+      "New.ZetaIntegral.continuous_adelicTent",
+      "New.ZetaIntegral.continuous_ideleModule",
+      "New.ZetaIntegral.discreteTopology_principalIdeles",
+      "New.ZetaIntegral.dist_le_and_mem_of_adelicTent_ne_zero",
+      "New.ZetaIntegral.exists_abs_sub_thetaSum_le",
+      "New.ZetaIntegral.exists_abs_sub_thetaSum_le_mul_rpow",
+      "New.ZetaIntegral.exists_principal_mul_mem_box",
+      "New.ZetaIntegral.hasCompactSupport_adelicTent_mul",
+      "New.ZetaIntegral.hasSum_adelicTent_mul_range",
+      "New.ZetaIntegral.ideleModule",
+      "New.ZetaIntegral.ideleModule_pos",
+      "New.ZetaIntegral.ideleModule_pos._simp_1",
+      "New.ZetaIntegral.ideleModule_principal_eq_one",
+      "New.ZetaIntegral.instPolishSpaceMixedSpaceOfNumberField_lib",
+      "New.ZetaIntegral.isOpen_adelicBox",
+      "New.ZetaIntegral.map_val_val_mem_range_of_mem_principalIdeles",
+      "New.ZetaIntegral.measurePreserving_idele_mul",
+      "New.ZetaIntegral.norm_setIntegral_vadd_sub_adelicTent_le",
+      "New.ZetaIntegral.principalIdeles",
+      "New.ZetaIntegral.thetaSum",
+      "New.ZetaIntegral.volume_preimage_idele_mul_adelicBox",
+      "_private.Lib.ClassField.HeckeL.IdelicThetaSum.0.New.ZetaIntegral.principalIdelesToRange",
+      "_private.Lib.ClassField.HeckeL.IdelicThetaSum.0.New.ZetaIntegral.principalIdelesToRange_injective",
+      "abs_max_sub_max_le_mul_max"
+    ]
+  }
+}

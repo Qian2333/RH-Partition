@@ -1,0 +1,56 @@
+{
+  "modules": [
+    "Lib.Weil.Fock.WeightedNorms"
+  ],
+  "upstream": [
+    "Lib.Adelic.Hecke.Basic",
+    "Lib.Adelic.QuotientMeasure.Basic",
+    "Lib.Base",
+    "Lib.General.Analysis.GaussianIntegral",
+    "Lib.General.Analysis.HolomorphicIntegrals",
+    "Lib.General.Groups.BesselGroups",
+    "Lib.General.Groups.CongruenceSubgroups",
+    "Lib.General.LinearAlgebra.HermitianMatrices",
+    "Lib.General.LinearAlgebra.IntegralLattices",
+    "Lib.General.Measure.HaarModulus",
+    "Lib.General.Measure.HaarNormalisation",
+    "Lib.General.Measure.IdempotentKernel",
+    "Lib.General.Measure.IntegralOperators",
+    "Lib.General.Topology",
+    "Lib.Speed",
+    "Lib.Weil.Construction.HeisenbergModel",
+    "Lib.Weil.Construction.WeilOperators",
+    "Lib.Weil.Fock.Basic"
+  ],
+  "required": {
+    "Lib.Weil.Fock.WeightedNorms": [
+      "New.Exchange.IsSchwartzVector",
+      "New.Fock.enorm_le_mul_fockMoment",
+      "New.Fock.exists_enorm_le_mul_fockMoment_of_norm_sub_le",
+      "New.Fock.exists_norm_realHeisenbergOp_polyVector_le",
+      "New.Fock.exists_tendsto_fockMoment",
+      "New.Fock.fockMoment",
+      "New.Fock.fockMoment_eq",
+      "New.Fock.fockMoment_integral_le",
+      "New.Fock.fockMoment_polyVector_ne_top",
+      "New.Fock.fockMoment_realHeisenbergOp_le",
+      "New.Fock.fockMoment_realWeil_le",
+      "New.Fock.fockMoment_smul",
+      "New.Fock.fockMoment_zero",
+      "New.Fock.hasDerivAt_realHeisenbergOp_realHeisenbergOp",
+      "New.Fock.isSchwartzVector_integral",
+      "New.Fock.isSchwartzVector_vacVector",
+      "New.Fock.lintegral_fockMoment_smul_le",
+      "New.Fock.one_add_enorm_mulVec_le",
+      "New.Fock.pow_mul_realVac_le",
+      "New.Fock.pow_mul_realVac_mul_realVac_mul_exp_le",
+      "_private.Lib.Weil.Fock.WeightedNorms.0.New.Fock.enorm_eq_lintegral_enorm",
+      "_private.Lib.Weil.Fock.WeightedNorms.0.New.Fock.integrable_fockVector",
+      "_private.Lib.Weil.Fock.WeightedNorms.0.New.Fock.norm_smul_mul_sum_le",
+      "_private.Lib.Weil.Fock.WeightedNorms.0.New.Fock.partialKernelOp",
+      "_private.Lib.Weil.Fock.WeightedNorms.0.New.Fock.prodX",
+      "_private.Lib.Weil.Fock.WeightedNorms.0.New.Fock.realWeil_eq_integral",
+      "_private.Lib.Weil.Fock.WeightedNorms.0.New.Fock.smul_one_sub_partialKernelOp_apply"
+    ]
+  }
+}

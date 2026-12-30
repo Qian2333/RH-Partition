@@ -1,0 +1,56 @@
+{
+  "title_en": "Main reduction inequality: m · totalRemainder ≤ f · a · (log B)^5",
+  "title_zh": "约化主不等式：m · totalRemainder ≤ f · a · (log B)^5",
+  "mathematical_techniques": [
+    "lattice index and covolume bounds",
+    "normalized Poincaré series operators",
+    "ramified source forms and dimension counting",
+    "range estimates for operators on complex vector spaces",
+    "error-term and remainder analysis with logarithmic scales"
+  ],
+  "task_id": "RHV2_797",
+  "difficulty_tier": "L1",
+  "part": "New.Reduction",
+  "modules": [
+    "New.Reduction.MainInequality"
+  ],
+  "dag_layer": 50,
+  "upstream_interfaces": [
+    "RHV2_794",
+    "RHV2_796"
+  ],
+  "exported_targets": [
+    "New.star_inequality"
+  ],
+  "required_targets": [
+    "New.star_inequality"
+  ],
+  "obligation_count": 1,
+  "proof_loc": 66,
+  "kernel_upstream": [
+    "RHV2_002",
+    "RHV2_007",
+    "RHV2_014",
+    "RHV2_061",
+    "RHV2_119",
+    "RHV2_357",
+    "RHV2_381",
+    "RHV2_478",
+    "RHV2_535",
+    "RHV2_620",
+    "RHV2_639",
+    "RHV2_665",
+    "RHV2_678",
+    "RHV2_679",
+    "RHV2_687",
+    "RHV2_692",
+    "RHV2_699",
+    "RHV2_704",
+    "RHV2_705",
+    "RHV2_713",
+    "RHV2_785",
+    "RHV2_791",
+    "RHV2_794",
+    "RHV2_796"
+  ]
+}

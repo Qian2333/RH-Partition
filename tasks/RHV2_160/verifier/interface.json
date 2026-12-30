@@ -1,0 +1,56 @@
+{
+  "modules": [
+    "Lib.PadicComparison.Descent.TestCovers"
+  ],
+  "upstream": [
+    "Lib.Base",
+    "Lib.ClassField.GaloisCohomology.ContinuousCocycles",
+    "Lib.ClassField.Places.GaloisDefs",
+    "Lib.ClassField.Places.ProfiniteGalois",
+    "Lib.Cohomology.Etale.Basic",
+    "Lib.Cohomology.Etale.BijectiveComparisons",
+    "Lib.Cohomology.Etale.DenseSubfunctors",
+    "Lib.Cohomology.Etale.FilteredLimits",
+    "Lib.General.Algebra.AbsIntegrallyClosed",
+    "Lib.General.Algebra.AdicCompletion",
+    "Lib.General.Algebra.CohomologyBaseChange",
+    "Lib.General.Algebra.LongExactSequences",
+    "Lib.General.Geometry.EtaleCharts",
+    "Lib.PadicComparison.Descent.TestCategory",
+    "Lib.PadicHodge.PeriodRings.Ainf",
+    "Lib.PadicHodge.PeriodRings.AxTheorem",
+    "Lib.Speed"
+  ],
+  "required": {
+    "Lib.PadicComparison.Descent.TestCovers": [
+      "New.Variety.HasFlatBaseChange.isClosedClass",
+      "New.Variety.IsAffinelyCovered.devissage_bijective",
+      "New.Variety.IsAffinelyCovered.hasFlatBaseChange",
+      "New.Variety.PadicTest.dvd_of_untilt_dvd",
+      "New.Variety.PadicTest.exists_isQuotientByElem",
+      "New.Variety.PadicTest.instIsAbsIntegrallyClosedProdRing",
+      "New.Variety.PadicTest.isLeftRegular_p",
+      "New.Variety.PadicTest.isPerfectTorsionFree_tilt",
+      "New.Variety.PadicTest.isTest",
+      "New.Variety.PadicTest.ker_theta",
+      "New.Variety.PadicTest.thetaIso",
+      "New.Variety.PadicTest.thetaIso_hom_one_tmul",
+      "New.Variety.PadicTest.tiltPiEquiv",
+      "New.Variety.cellPoint",
+      "New.Variety.exists_cell_over",
+      "New.Variety.hasCoveringPoints_padic",
+      "New.Variety.hasFlatBaseChange_of_iso_reprBy",
+      "New.Variety.homTiltIso",
+      "New.Variety.instFaithfulPadicTestCommAlgOCAlgFunctor",
+      "New.Variety.instFaithfulPadicTestCommAlgOFlatTilt",
+      "New.Variety.instFullPadicTestCommAlgOCAlgFunctor",
+      "New.Variety.instFullPadicTestCommAlgOFlatTilt",
+      "New.Variety.isAffinelyCovered_cech",
+      "New.Variety.isAffinelyCovered_reprBy",
+      "New.Variety.isCell_of_isSolutionClosed",
+      "New.Variety.preValuationRing_hyperfilter_germ",
+      "New.Variety.surjective_shiftDiff_hyperfilter_germ",
+      "New.Variety.theta_comp_bijective"
+    ]
+  }
+}

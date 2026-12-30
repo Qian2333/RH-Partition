@@ -1,0 +1,14 @@
+{
+  "modules": [
+    "Lib.General.Groups.IndexOfProduct"
+  ],
+  "upstream": [
+    "Lib.Base",
+    "Lib.Speed"
+  ],
+  "required": {
+    "Lib.General.Groups.IndexOfProduct": [
+      "New.Seesaw.index_pi_univ"
+    ]
+  }
+}

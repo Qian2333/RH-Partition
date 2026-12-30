@@ -1,0 +1,48 @@
+{
+  "modules": [
+    "Lib.Cohomology.Hodge.DiagonalClass"
+  ],
+  "upstream": [
+    "Lib.Base",
+    "Lib.ClassField.GaloisCohomology.ContinuousCocycles",
+    "Lib.ClassField.Places.GaloisDefs",
+    "Lib.ClassField.Places.ProfiniteGalois",
+    "Lib.Cohomology.Etale.Basic",
+    "Lib.Cohomology.Etale.BijectiveComparisons",
+    "Lib.Cohomology.Etale.DenseSubfunctors",
+    "Lib.Cohomology.Etale.FilteredLimits",
+    "Lib.Cohomology.Etale.RelativeChains",
+    "Lib.Cohomology.Hodge.CupProduct",
+    "Lib.Cohomology.Hodge.DepthVanishing",
+    "Lib.Cohomology.Hodge.GrothendieckSymbol",
+    "Lib.Cohomology.Hodge.Site",
+    "Lib.General.Algebra.AbsIntegrallyClosed",
+    "Lib.General.Algebra.AdicCompletion",
+    "Lib.General.Algebra.CohomologyBaseChange",
+    "Lib.General.Algebra.LongExactSequences",
+    "Lib.General.Algebra.PerfectAlgebras",
+    "Lib.General.Geometry.EtaleCharts",
+    "Lib.General.Groups.CongruenceSubgroups",
+    "Lib.PadicComparison.Descent.AlmostDescent",
+    "Lib.PadicComparison.Descent.TestCategory",
+    "Lib.PadicComparison.Descent.TestCovers",
+    "Lib.PadicComparison.HodgeTate.ExtCocycles",
+    "Lib.PadicHodge.PeriodRings.Ainf",
+    "Lib.PadicHodge.PeriodRings.AxTheorem",
+    "Lib.Speed"
+  ],
+  "required": {
+    "Lib.Cohomology.Hodge.DiagonalClass": [
+      "New.Variety.EtaleChart.exists_chart_near_diagonal",
+      "New.Variety.EtaleChart.isCohomEquiv_relFreeAb_map_pointMap",
+      "New.Variety.EtaleChart.subsingleton_hodgeH_offDiagonal",
+      "New.Variety.IsDiagonalSymbolOn",
+      "New.Variety.IsDiagonalSymbolOn.fst_mem_locus",
+      "New.Variety.IsDiagonalSymbolOn.isLocalSymbol",
+      "New.Variety.IsDiagonalSymbolOn.mk",
+      "New.Variety.IsDiagonalSymbolOn.snd_mem_locus",
+      "New.Variety.exists_diagonal_class",
+      "New.Variety.exists_isLocalSymbol_of_charts_near_diagonal"
+    ]
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "title_en": "Column fillings, minors matrices, and the Schur intertwining identity",
+  "title_zh": "列填充、子式矩阵与舒尔交织恒等式",
+  "mathematical_techniques": [
+    "Cauchy-Binet type determinant expansions",
+    "Minors and compound matrices",
+    "Schur modules and Weyl constructions",
+    "Tableaux and column fillings",
+    "Multivariate polynomial identities",
+    "Intertwining of matrix representations"
+  ],
+  "task_id": "RHV2_106",
+  "difficulty_tier": "L1",
+  "part": "Lib.GLn",
+  "modules": [
+    "Lib.GLn.SchurModule.TensorModel"
+  ],
+  "dag_layer": 7,
+  "upstream_interfaces": [
+    "RHV2_047",
+    "RHV2_090"
+  ],
+  "exported_targets": [
+    "New.ColumnFilling",
+    "New.IncreasingMap",
+    "New.det_mul_eq_sum_increasing",
+    "New.det_sum_smul_X",
+    "New.exists_fillingMatrix_leftInverse",
+    "New.fillingMatrix",
+    "New.fillingMatrixOver",
+    "New.fillingMatrixOver_int",
+    "New.fillingMatrixOver_mulVec_weylEval",
+    "New.fillingMatrixOver_mul_schur",
+    "New.fillingPoly",
+    "New.fillingRows",
+    "New.minorsMatrix",
+    "New.minorsMatrix_transpose",
+    "New.nablaCombination_transpose_mulVec",
+    "New.rowSubst_prod_tableauPoly"
+  ],
+  "required_targets": [
+    "New.det_mul_eq_sum_increasing",
+    "New.det_sum_smul_X",
+    "New.minorsMatrix_transpose",
+    "New.rowSubst_minor_comp_sigmaMk",
+    "New.rowSubst_prod_tableauPoly",
+    "New.rowSubst_fillingPoly",
+    "New.fillingMatrixOver_int",
+    "New.nablaCombination_fillingMatrixOver",
+    "New.fillingMatrixOver_mulVec_weylEval",
+    "New.nablaCombination_transpose_mulVec",
+    "New.nablaCombination_schur_row",
+    "New.fillingMatrixOver_mul_schur",
+    "New.span_fillingPoly",
+    "New.exists_fillingMatrix_leftInverse",
+    "New.range_fillingMatrixOver_eq_span",
+    "New.exists_fillingMatrix_mulVec_eq_iff_mem_span"
+  ],
+  "obligation_count": 16,
+  "proof_loc": 131,
+  "kernel_upstream": [
+    "RHV2_007",
+    "RHV2_047",
+    "RHV2_090"
+  ]
+}

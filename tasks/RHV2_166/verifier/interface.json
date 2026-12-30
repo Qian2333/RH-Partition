@@ -1,0 +1,56 @@
+{
+  "modules": [
+    "Lib.Weil.MixedModel.FockSections"
+  ],
+  "upstream": [
+    "Lib.Adelic.Adeles.AdditiveCharacter",
+    "Lib.Adelic.Adeles.Basic",
+    "Lib.Adelic.Hecke.Basic",
+    "Lib.Adelic.QuotientMeasure.Basic",
+    "Lib.Base",
+    "Lib.CM.Sigma.Basic",
+    "Lib.General.Analysis.FourierTransforms",
+    "Lib.General.Analysis.GaussianIntegral",
+    "Lib.General.Analysis.HolomorphicIntegrals",
+    "Lib.General.Analysis.MeanValueAndTaylor",
+    "Lib.General.Groups.BesselGroups",
+    "Lib.General.Groups.CongruenceSubgroups",
+    "Lib.General.LinearAlgebra.HermitianMatrices",
+    "Lib.General.LinearAlgebra.IntegralLattices",
+    "Lib.General.Measure.HaarModulus",
+    "Lib.General.Measure.HaarNormalisation",
+    "Lib.General.Measure.IdempotentKernel",
+    "Lib.General.Measure.IntegralOperators",
+    "Lib.General.NumberTheory.EmbeddingsAndDifferent",
+    "Lib.General.NumberTheory.ImaginaryQuadraticField",
+    "Lib.General.Topology",
+    "Lib.Shimura.ComplexTheta.AppellHumbertData",
+    "Lib.Shimura.ComplexTheta.DimensionFormula",
+    "Lib.Speed",
+    "Lib.Weil.Construction.HeisenbergModel",
+    "Lib.Weil.Construction.WeilOperators",
+    "Lib.Weil.Fock.Basic",
+    "Lib.Weil.Fock.WeightedNorms"
+  ],
+  "required": {
+    "Lib.Weil.MixedModel.FockSections": [
+      "New.Fock.MixedModel",
+      "New.Fock.MixedModel.I",
+      "New.Fock.MixedModel.K",
+      "New.Fock.MixedModel.L",
+      "New.Fock.MixedModel.exists_decomp",
+      "New.Fock.MixedModel.exists_fockMoment_slice_le",
+      "New.Fock.MixedModel.exists_isSchwartzVector_slice_eq",
+      "New.Fock.MixedModel.isSchwartzVector_slice",
+      "New.Fock.MixedModel.mk",
+      "New.Fock.MixedModel.slice",
+      "New.Fock.MixedModel.slice_realHeisenbergOp",
+      "New.Fock.MixedModel.slice_vac",
+      "New.Fock.exists_norm_fourier_coherent_le",
+      "New.Fock.exists_smooth_exponent_coherent",
+      "New.Fock.lintegral_fockMoment_realHeisenbergOp_fourier_ne_top",
+      "_private.Lib.Weil.MixedModel.FockSections.0.New.Fock.realHeisenbergOp_vacVector_apply",
+      "_private.Lib.Weil.MixedModel.FockSections.0.New.Fock.realHeisenberg_β_eq_fourierChar"
+    ]
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "modules": [
+    "Lib.ClassField.Places.LocalFields"
+  ],
+  "upstream": [
+    "Lib.Adelic.Adeles.Basic",
+    "Lib.Base",
+    "Lib.ClassField.GaloisCohomology.ContinuousCocycles",
+    "Lib.ClassField.Places.DecompositionCyclotomic",
+    "Lib.ClassField.Places.GaloisDefs",
+    "Lib.ClassField.Places.ProfiniteGalois",
+    "Lib.ClassField.Places.ValuationSubrings",
+    "Lib.General.Algebra.AdicCompletion",
+    "Lib.General.Groups.ProfiniteCharacters",
+    "Lib.General.Topology",
+    "Lib.Speed"
+  ],
+  "required": {
+    "Lib.ClassField.Places.LocalFields": [
+      "New.Cohomology.exists_val_eq_pow_index",
+      "New.IsLocalExtension",
+      "New.IsLocalExtension.card_quotient",
+      "New.IsLocalExtension.exists_isRamificationData",
+      "New.IsLocalExtension.isLocalGalois",
+      "New.IsLocalExtension.mk",
+      "New.IsLocalGalois.denseRange_frob_pow_mul_inertia",
+      "New.IsLocalGalois.exists_isFrob",
+      "New.IsLocalGalois.exists_isUniformiser",
+      "New.IsLocalGalois.exists_ordRat_eq_intCast",
+      "New.IsLocalGalois.frobenius_spec",
+      "New.IsLocalGalois.isIntegral_valRingBelow",
+      "New.IsLocalGalois.isLocalExtension",
+      "New.IsLocalGalois.isLocalExtension_fixedFieldOf",
+      "New.IsLocalGalois.of_finite",
+      "New.IsLocalGalois.ordRat_eq_zero",
+      "New.IsRamificationData",
+      "New.IsRamificationData.mk",
+      "New.IsRamificationData.mul_eq",
+      "New.IsRamificationData.ordRat_eq",
+      "New.IsRamificationData.residueCard_eq",
+      "New.IsUniformiser.card_quotient_span_eq_pow",
+      "New.IsUniformiser.exists_addMonoidHom_valuation_pow_eq_iff",
+      "New.IsUniformiser.exists_valuationVia_eq_zpow",
+      "New.IsUniformiser.ordRat_eq_one",
+      "New.IsUniformiser.valuationVia_lt_one",
+      "New.IsUniformiser.valuation_pow_eq_zpow_iff_mul_ordRat_eq",
+      "New.dvd_iff_valuationVia_le",
+      "New.existsUnique_unramified_char",
+      "New.exists_openNormalSubgroup_apply_eq",
+      "New.isUniformiser_iff_irreducible",
+      "New.valuation_residueCard_lt_one",
+      "_private.Lib.ClassField.Places.LocalFields.0.New.index_le_of_isFrob_pow_mem",
+      "_private.Lib.ClassField.Places.LocalFields.0.New.isFrob_iff_forall_smul_residue_eq_pow",
+      "_private.Lib.ClassField.Places.LocalFields.0.New.isInvariantSubring_valRingBelow_of_forall_mem_decompGroup",
+      "_private.Lib.ClassField.Places.LocalFields.0.New.ordRat_eq_nsmul_ordRat_of_valuationVia_eq_zpow"
+    ]
+  }
+}

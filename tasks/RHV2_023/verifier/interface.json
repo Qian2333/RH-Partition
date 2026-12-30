@@ -1,0 +1,23 @@
+{
+  "modules": [
+    "Lib.Adelic.TraceFormula.LevelAlgebra"
+  ],
+  "upstream": [
+    "Lib.Adelic.Hecke.Basic",
+    "Lib.Base",
+    "Lib.Speed"
+  ],
+  "required": {
+    "Lib.Adelic.TraceFormula.LevelAlgebra": [
+      "New.asAlgebraHom_mapDomain",
+      "New.coe_levelAction_apply",
+      "New.commute_asAlgebraHom",
+      "New.levelAction",
+      "New.levelAlgebra",
+      "New.mem_levelAlgebra",
+      "New.mem_universalLevelAlgebra",
+      "New.universalLevelAlgebra",
+      "New.universalLevelAlgebra_le"
+    ]
+  }
+}

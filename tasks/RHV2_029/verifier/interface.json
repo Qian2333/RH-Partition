@@ -1,0 +1,40 @@
+{
+  "modules": [
+    "Lib.General.Algebra.SeriesCongruences"
+  ],
+  "upstream": [
+    "Lib.Base",
+    "Lib.General.Algebra.AdicCompletion",
+    "Lib.Speed"
+  ],
+  "required": {
+    "Lib.General.Algebra.SeriesCongruences": [
+      "New.C_dvd_iff_dvd_coeff",
+      "New.C_dvd_iff_forall_dvd_coeff",
+      "New.C_dvd_of_hasSum",
+      "New.coeff_primePowerSeries_mul",
+      "New.coeff_primePowerSeries_odd_mul_even",
+      "New.coeff_primePowerSeries_univ_sq",
+      "New.continuous_pderiv",
+      "New.continuous_subst_of_constantCoeff_eq_zero",
+      "New.degree_le_order_prod_pow",
+      "New.dvd_iff_norm_le",
+      "New.dvd_of_hasSum",
+      "New.dvd_sub_smul_of_dvd_sub",
+      "New.dvd_sum_pow_sub_sum",
+      "New.exists_eq_pow_add_pow_of_coeff_mul_ne_zero",
+      "New.exists_pow_add_pow_eq",
+      "New.hasSum_primePowerSeries_odd_mul_even",
+      "New.hasSum_primePowerSeries_univ_sq_sub",
+      "New.hasSum_smul_X_pow_mul_X_pow",
+      "New.injective_pow_add_one_mul_pow",
+      "New.map_primePowerSeries",
+      "New.norm_sub_le_of_norm_one_sub_mul_sub_le",
+      "New.pow_add_pow_eq_iff",
+      "New.primePowerSeries",
+      "New.primePowerSeries_even_pow",
+      "New.summable_of_finite_order_le",
+      "New.summable_smul_pow_pow"
+    ]
+  }
+}

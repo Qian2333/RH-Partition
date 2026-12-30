@@ -1,0 +1,60 @@
+{
+  "modules": [
+    "Lib.Adelic.Unitary.RationalPoints"
+  ],
+  "upstream": [
+    "Lib.Adelic.Adeles.AdditiveCharacter",
+    "Lib.Adelic.Adeles.Basic",
+    "Lib.Adelic.Adeles.IdeleModulus",
+    "Lib.Adelic.Adeles.StrongApproximation",
+    "Lib.Adelic.Hecke.Basic",
+    "Lib.Adelic.QuotientMeasure.Basic",
+    "Lib.Adelic.Unitary.ComponentsAndBlockSums",
+    "Lib.Adelic.Unitary.Defs",
+    "Lib.Adelic.Unitary.GramMatrix",
+    "Lib.Adelic.Unitary.WeakApproximation",
+    "Lib.Adelic.Witt.WittTheorem",
+    "Lib.Base",
+    "Lib.ClassField.GaloisCohomology.ContinuousCocycles",
+    "Lib.ClassField.Places.GaloisDefs",
+    "Lib.ClassField.Places.Ideles",
+    "Lib.GaloisRep.BaseChange.Defs",
+    "Lib.GaloisRep.Hilbert90.TameActions",
+    "Lib.GaloisRep.Hilbert90.UnitaryGroups",
+    "Lib.General.Analysis.FourierTransforms",
+    "Lib.General.Groups.BesselGroups",
+    "Lib.General.Groups.CongruenceSubgroups",
+    "Lib.General.Groups.ProfiniteCharacters",
+    "Lib.General.LinearAlgebra.HermiteForm",
+    "Lib.General.LinearAlgebra.IntegralLattices",
+    "Lib.General.LinearAlgebra.MatrixPolynomials",
+    "Lib.General.LinearAlgebra.PartnerAlgebra",
+    "Lib.General.Measure.HaarModulus",
+    "Lib.General.Measure.IdempotentKernel",
+    "Lib.General.NumberTheory.EmbeddingsAndDifferent",
+    "Lib.General.Topology",
+    "Lib.Speed",
+    "Lib.Weil.DualPair.Kronecker"
+  ],
+  "required": {
+    "Lib.Adelic.Unitary.RationalPoints": [
+      "New.G.continuous_neg",
+      "New.G.continuous_reindex",
+      "New.G.isClosedEmbedding_sum",
+      "New.Space.ext",
+      "New.Space.mem_Gamma_iff_range",
+      "New.Space.mem_move_Gamma",
+      "New.Space.ratEmbed_mulVec_vecAtPoint",
+      "New.Space.signedSpace_eq_reindex",
+      "New.Space.stdForm_vecAtPoint",
+      "New.Space.sum_mem_Gamma",
+      "New.Space.sum_ratEmbed",
+      "New.Space.sum_vecAtPoint",
+      "New.Space.vecAtPoint_injective",
+      "New.Space.witt",
+      "New.U.exists_sum_eq_iff_toCols_eq",
+      "New.U.mem_range_sum_left",
+      "New.U.mem_range_sum_right"
+    ]
+  }
+}

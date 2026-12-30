@@ -1,0 +1,47 @@
+{
+  "modules": [
+    "Lib.Adelic.TraceFormula.LineDeterminant"
+  ],
+  "upstream": [
+    "Lib.Base",
+    "Lib.Speed"
+  ],
+  "required": {
+    "Lib.Adelic.TraceFormula.LineDeterminant": [
+      "New.LineRelation",
+      "New.LineRelation.adjoint",
+      "New.LineRelation.c_pos",
+      "New.LineRelation.commute_mean",
+      "New.LineRelation.commute_minus",
+      "New.LineRelation.commute_plus",
+      "New.LineRelation.d_pos",
+      "New.LineRelation.det_ne_zero",
+      "New.LineRelation.finrank_range_eq_of_charpoly_eq",
+      "New.LineRelation.finrank_range_restrictGenEigenspace_eq",
+      "New.LineRelation.idem",
+      "New.LineRelation.mapsTo_mean",
+      "New.LineRelation.mean_eq",
+      "New.LineRelation.mk",
+      "New.LineRelation.mul_eq",
+      "New.LineRelation.norm_det_sq",
+      "New.LineRelation.restrict",
+      "New.LineRelation.restrict_maxGenEigenspace",
+      "New.LineRelation.trace_mul_mean_eq",
+      "New.charpoly_eq_of_finrank_maxGenEigenspace_eq",
+      "New.charpoly_eq_of_trace_pow_eq",
+      "New.charpoly_eq_of_trace_pow_succ_eq",
+      "New.det_one_add_smul_of_isIdempotentElem",
+      "New.eq_of_sum_pow_mul_eq",
+      "New.exists_finset_maxGenEigenspace_eq_bot",
+      "New.finrank_maxGenEigenspace_zero_of_det_ne_zero",
+      "New.restrictGenEigenspace",
+      "New.restrictGenEigenspace_pow",
+      "New.trace_pow_mul_eq_sum",
+      "New.trace_restrictGenEigenspace_eq",
+      "New.trace_restrictGenEigenspace_eq_of_ne_zero",
+      "New.trace_restrictGenEigenspace_mul",
+      "New.trace_restrictGenEigenspace_one",
+      "New.trace_restrictGenEigenspace_pow_mul"
+    ]
+  }
+}

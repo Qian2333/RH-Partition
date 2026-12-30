@@ -1,0 +1,50 @@
+{
+  "modules": [
+    "Lib.General.Analysis.HolomorphicIntegrals"
+  ],
+  "upstream": [
+    "Lib.Adelic.Hecke.Basic",
+    "Lib.Base",
+    "Lib.General.Analysis.GaussianIntegral",
+    "Lib.General.Groups.CongruenceSubgroups",
+    "Lib.General.Measure.HaarNormalisation",
+    "Lib.General.Topology",
+    "Lib.Speed"
+  ],
+  "required": {
+    "Lib.General.Analysis.HolomorphicIntegrals": [
+      "HasDerivAt.map_clm",
+      "New.DiscreteSeries.IsAnalyticFamily",
+      "New.DiscreteSeries.IsAnalyticFamily.analyticAt_integral",
+      "New.DiscreteSeries.IsAnalyticFamily.of_analyticAt",
+      "New.aestronglyMeasurable_clm_of_apply",
+      "New.analyticAt_of_eventually_differentiableAt",
+      "New.analyticOnNhd_integral_mul_rpow",
+      "New.eq_fderiv_of_double",
+      "New.eq_zero_of_submersion",
+      "New.eventually_differentiableAt_integral",
+      "New.exists_continuousLinearMap_apply_eq_integral",
+      "New.hasFDerivAt_mvPolynomial_eval",
+      "New.hua_integral_le",
+      "New.integral_cauchyKernel_circleMap",
+      "New.isAnalyticFamily_of_continuousAt_of_differentiableAt",
+      "New.isAnalyticFamily_of_differentiable",
+      "New.lintegral_comp_mul_add",
+      "New.lintegral_norm_add_rpow",
+      "New.lintegral_norm_det_add_inv_pow_le",
+      "New.lintegral_norm_det_add_vecMulVec_inv_pow_le",
+      "New.lintegral_one_add_sum_norm_sq_inv_pow",
+      "New.measurable_det_add_conjTranspose_mul",
+      "New.norm_det_star_mul_self_add_vecMulVec",
+      "New.norm_sub_le_of_holomorphic_bdd",
+      "New.pi_pow_div_factorial_le_one",
+      "New.rep_apply_apply",
+      "New.ringInverse_apply_of_isUnit",
+      "New.strongIntegral",
+      "New.strongIntegral_apply",
+      "New.strongIntegral_apply_of_exists",
+      "New.strongIntegral_eval",
+      "instNormedSpaceComplexSubtypeMemSubmodule_lib"
+    ]
+  }
+}

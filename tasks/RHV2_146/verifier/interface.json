@@ -1,0 +1,28 @@
+{
+  "modules": [
+    "Lib.Analytic.PrimeNumberTheorem.ZeroFreeRegion"
+  ],
+  "upstream": [
+    "Lib.Adelic.Adeles.AdditiveCharacter",
+    "Lib.Adelic.Adeles.Basic",
+    "Lib.Adelic.QuotientMeasure.Basic",
+    "Lib.Analytic.EntireLFunction",
+    "Lib.Analytic.PrimeNumberTheorem.LFunctionGrowth",
+    "Lib.Base",
+    "Lib.General.Groups.CongruenceSubgroups",
+    "Lib.General.Measure.IdempotentKernel",
+    "Lib.General.NumberTheory.EmbeddingsAndDifferent",
+    "Lib.General.NumberTheory.ImaginaryQuadraticField",
+    "Lib.Speed"
+  ],
+  "required": {
+    "Lib.Analytic.PrimeNumberTheorem.ZeroFreeRegion": [
+      "New.div_pow_le_norm_regularL",
+      "New.eventually_le_norm_regularL",
+      "New.eventually_norm_logDeriv_entireL_le",
+      "New.norm_logDeriv_entireL_le",
+      "New.norm_logDeriv_regularL_le",
+      "New.pow_three_le_mul_norm_regularL_pow"
+    ]
+  }
+}

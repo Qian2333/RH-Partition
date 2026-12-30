@@ -1,0 +1,55 @@
+{
+  "title_en": "CM criterion and adelic presentation of a simple extension by a root",
+  "title_zh": "添加单个根所得单扩张的 CM 判别法与阿代尔表现",
+  "mathematical_techniques": [
+    "CM fields and complex conjugation",
+    "Irreducible polynomials and simple field extensions",
+    "Complex embeddings of number fields",
+    "Finite adeles and adelic base change",
+    "Power bases of algebraic extensions"
+  ],
+  "task_id": "RHV2_156",
+  "difficulty_tier": "L1",
+  "part": "Lib.General",
+  "modules": [
+    "Lib.General.NumberTheory.CMFields"
+  ],
+  "dag_layer": 9,
+  "upstream_interfaces": [
+    "RHV2_120"
+  ],
+  "exported_targets": [
+    "New.IsFinAdelePresentation",
+    "New.IsFinAdelePresentation.apply_map",
+    "New.IsFinAdelePresentation.apply_map_conj_comp",
+    "New.IsFinAdelePresentation.surjective",
+    "New.adjoinRoot_cm_presentation",
+    "New.adjoinRoot_root_mul_star",
+    "New.aeval_root_finAdele_eq_zero_iff",
+    "New.aeval_root_finAdele_map",
+    "New.aeval_root_finAdele_map_conj_comp",
+    "New.aeval_root_finAdele_surjective",
+    "New.instNumberFieldAdjoinRoot_lib",
+    "New.isCMField_adjoinRoot_of_forall_root_mul_star_eq",
+    "New.isCMField_of_forall_exists_conj"
+  ],
+  "required_targets": [
+    "New.isCMField_of_forall_exists_conj",
+    "New.adjoinRoot_embedding_root_mul_star",
+    "New.isCMField_adjoinRoot_of_forall_root_mul_star_eq",
+    "New.adjoinRoot_root_mul_star",
+    "New.aeval_root_finAdele_map",
+    "New.aeval_root_finAdele_surjective",
+    "New.aeval_root_finAdele_eq_zero_iff",
+    "New.aeval_root_finAdele_map_conj_comp",
+    "New.adjoinRoot_cm_presentation",
+    "New.instNumberFieldAdjoinRoot_lib"
+  ],
+  "obligation_count": 10,
+  "proof_loc": 73,
+  "kernel_upstream": [
+    "RHV2_002",
+    "RHV2_079",
+    "RHV2_120"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "modules": [
+    "Lib.General.Measure.FibreMeasure"
+  ],
+  "upstream": [
+    "Lib.Base",
+    "Lib.Speed"
+  ],
+  "required": {
+    "Lib.General.Measure.FibreMeasure": [
+      "New.LeFibreMeasure",
+      "New.LeFibreMeasure.comp_homeomorph",
+      "New.LeFibreMeasure.congr",
+      "New.LeFibreMeasure.map",
+      "New.LeFibreMeasure.map_prod",
+      "New.LeFibreMeasure.mono",
+      "New.LeFibreMeasure.of_coordinates",
+      "New.LeFibreMeasure.of_measurePreserving",
+      "New.LeFibreMeasure.smul",
+      "New.LeFibreMeasure.trans",
+      "New.le_of_setLIntegral_le",
+      "New.lowerSemicontinuousAt_lintegral"
+    ]
+  }
+}

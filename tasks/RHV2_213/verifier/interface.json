@@ -1,0 +1,56 @@
+{
+  "modules": [
+    "Lib.DiscreteSeries.Bruhat.QuadricBlocks"
+  ],
+  "upstream": [
+    "Lib.Adelic.Adeles.AdditiveCharacter",
+    "Lib.Adelic.Adeles.Basic",
+    "Lib.Adelic.Adeles.IdeleModulus",
+    "Lib.Adelic.Adeles.StrongApproximation",
+    "Lib.Adelic.Hecke.Basic",
+    "Lib.Adelic.QuotientMeasure.Basic",
+    "Lib.Adelic.Unitary.Defs",
+    "Lib.Adelic.Witt.WittTheorem",
+    "Lib.Base",
+    "Lib.ClassField.GaloisCohomology.ContinuousCocycles",
+    "Lib.ClassField.Places.GaloisDefs",
+    "Lib.ClassField.Places.Ideles",
+    "Lib.DiscreteSeries.Bruhat.FloorGroups",
+    "Lib.GaloisRep.BaseChange.Defs",
+    "Lib.GaloisRep.Hilbert90.TameActions",
+    "Lib.GaloisRep.Hilbert90.UnitaryGroups",
+    "Lib.General.Analysis.FourierTransforms",
+    "Lib.General.Groups.BesselGroups",
+    "Lib.General.Groups.CongruenceSubgroups",
+    "Lib.General.Groups.ProfiniteCharacters",
+    "Lib.General.LinearAlgebra.IntegralLattices",
+    "Lib.General.LinearAlgebra.MatrixPolynomials",
+    "Lib.General.Measure.HaarModulus",
+    "Lib.General.Measure.IdempotentKernel",
+    "Lib.General.Measure.QuadricDisintegration",
+    "Lib.General.NumberTheory.EmbeddingsAndDifferent",
+    "Lib.General.Topology",
+    "Lib.Speed",
+    "Lib.Weil.DualPair.Kronecker"
+  ],
+  "required": {
+    "Lib.DiscreteSeries.Bruhat.QuadricBlocks": [
+      "New.Floors.Place.IsDisintegration.isSolvedIn_quadricMeasure",
+      "New.Floors.Place.IsDisintegration.lintegral_lintegral_comm",
+      "New.Floors.Place.IsDisintegration.lintegral_quadricIndex",
+      "New.Floors.Place.IsSolvedIn",
+      "New.Floors.Place.coe_quadricIndex",
+      "New.Floors.Place.flatChart_sumElim_comp_symm",
+      "New.Floors.Place.isSolvedIn_volume",
+      "New.Floors.Place.measurable_quadricIndex",
+      "New.Floors.Place.measurePreserving_join_coordinates",
+      "New.Floors.Place.quadricIndex",
+      "New.Floors.Place.submatrix_eq_fromBlocks_one_of_orthonormal",
+      "New.Floors.coordinateBox",
+      "New.Floors.exists_equiv_comp_inr_eq",
+      "New.Floors.exists_kernel_eq_map",
+      "New.Floors.measurePreserving_sumElim_comp_symm",
+      "New.Floors.volume_coordinateBox"
+    ]
+  }
+}

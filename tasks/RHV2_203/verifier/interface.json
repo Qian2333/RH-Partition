@@ -1,0 +1,59 @@
+{
+  "modules": [
+    "Lib.PadicHodge.TateSen"
+  ],
+  "upstream": [
+    "Lib.Adelic.Adeles.Basic",
+    "Lib.Adelic.Hecke.Basic",
+    "Lib.Adelic.Hecke.ClassSums",
+    "Lib.Adelic.QuotientMeasure.Basic",
+    "Lib.Base",
+    "Lib.ClassField.GaloisCohomology.ContinuousCocycles",
+    "Lib.ClassField.GaloisCohomology.KummerCyclicClasses",
+    "Lib.ClassField.GaloisCohomology.ShapiroCorestriction",
+    "Lib.ClassField.Places.DecompositionCompletion",
+    "Lib.ClassField.Places.DecompositionCyclotomic",
+    "Lib.ClassField.Places.GaloisDefs",
+    "Lib.ClassField.Places.LocalFields",
+    "Lib.ClassField.Places.ProfiniteGalois",
+    "Lib.ClassField.Places.TameInertia",
+    "Lib.ClassField.Places.ValuationSubrings",
+    "Lib.General.Algebra.AbsIntegrallyClosed",
+    "Lib.General.Algebra.AdicCompletion",
+    "Lib.General.Groups.CongruenceSubgroups",
+    "Lib.General.Groups.ProfiniteCharacters",
+    "Lib.General.Measure.IdempotentKernel",
+    "Lib.General.Topology",
+    "Lib.PadicHodge.Crystalline.Basic",
+    "Lib.PadicHodge.PeriodRings.Ainf",
+    "Lib.PadicHodge.PeriodRings.AxTheorem",
+    "Lib.PadicHodge.PeriodRings.CrystallineRings",
+    "Lib.PadicHodge.PeriodRings.DeRhamPeriods",
+    "Lib.Speed"
+  ],
+  "required": {
+    "Lib.PadicHodge.TateSen": [
+      "New.Period.BdR.exists_sub_mem_of_smul_sub_mem",
+      "New.Period.algebraMap_mem_hodgeFil_iff_xi_pow_dvd",
+      "New.Period.algebraMap_mem_hodgeFil_one_iff",
+      "New.Period.algebraMap_mem_hodgeFil_zero",
+      "New.Period.algebraMap_mem_hodgeFil_zero._simp_1",
+      "New.Period.coe_mem_hodgeFil_iff",
+      "New.Period.eq_zero_of_smul_eq_cyclotomicGp_zpow_smul",
+      "New.Period.exists_norm_normalizedTrace_le",
+      "New.Period.forall_smul_eq_iff_mem_localFieldOf",
+      "New.Period.hodgeFil",
+      "New.Period.hodgeFil_anti",
+      "New.Period.le_of_echelon",
+      "New.Period.le_of_hodgeTate_stable",
+      "New.Period.mem_hodgeFil",
+      "New.Period.mul_mem_hodgeFil",
+      "New.Period.prime_tPeriod",
+      "New.Period.smul_tUnit_zpow",
+      "New.Period.tUnit",
+      "New.Period.tate_eq_zero_of_cyclotomicGp_twist",
+      "_private.Lib.PadicHodge.TateSen.0.New.Period.exists_norm_normalizedTrace_le_of_pow_eq_one",
+      "_private.Lib.PadicHodge.TateSen.0.New.Period.exists_sum_smul_sub_one_pow_eq"
+    ]
+  }
+}

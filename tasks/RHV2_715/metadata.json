@@ -1,0 +1,48 @@
+{
+  "title_en": "Upper bound for the number of standard classes of a CM level structure",
+  "title_zh": "CM层结构标准类个数的上界",
+  "mathematical_techniques": [
+    "CM fields and CM types",
+    "different ideal and integrality in number fields",
+    "matrix norm inequalities under complex embeddings",
+    "Gram matrices of lattice representative classes",
+    "lattice point counting",
+    "adelic matrices and maximal compact subgroups"
+  ],
+  "task_id": "RHV2_715",
+  "difficulty_tier": "L1",
+  "part": "New.UpperBound",
+  "modules": [
+    "New.UpperBound.Size.ClassCount"
+  ],
+  "dag_layer": 38,
+  "upstream_interfaces": [
+    "RHV2_433",
+    "RHV2_705"
+  ],
+  "exported_targets": [
+    "New.Space.card_stdClasses_le"
+  ],
+  "required_targets": [
+    "New.Space.norm_map_mul_apply_le",
+    "New.Space.norm_gram_apply_le_cube",
+    "New.Space.isIntegral_conjTranspose_mul_apply",
+    "New.Space.stdClasses_eq_of_gram_eq",
+    "New.Space.card_stdClasses_le"
+  ],
+  "obligation_count": 5,
+  "proof_loc": 109,
+  "kernel_upstream": [
+    "RHV2_002",
+    "RHV2_014",
+    "RHV2_055",
+    "RHV2_061",
+    "RHV2_071",
+    "RHV2_079",
+    "RHV2_120",
+    "RHV2_291",
+    "RHV2_384",
+    "RHV2_433",
+    "RHV2_535"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "modules": [
+    "Lib.General.Algebra.ResidueSums"
+  ],
+  "upstream": [
+    "Lib.Adelic.Hecke.Basic",
+    "Lib.Base",
+    "Lib.DiscreteSeries.FlenstedJensen.Defs",
+    "Lib.DiscreteSeries.Haar.CayleyChart",
+    "Lib.General.Analysis.GaussianIntegral",
+    "Lib.General.Groups.CongruenceSubgroups",
+    "Lib.General.LinearAlgebra.HermitianMatrices",
+    "Lib.General.Measure.HaarNormalisation",
+    "Lib.Speed"
+  ],
+  "required": {
+    "Lib.General.Algebra.ResidueSums": [
+      "New.DiscreteSeries.derivative_nodal_sign_of_strictAnti",
+      "New.DiscreteSeries.derivative_nodal_sign_of_strictMono",
+      "New.DiscreteSeries.eval_derivative_nodal",
+      "New.DiscreteSeries.sum_eval_div_eval_derivative_nodal",
+      "New.DiscreteSeries.sum_eval_div_sub_mul_eval_derivative_nodal",
+      "_private.Lib.General.Algebra.ResidueSums.0.New.DiscreteSeries.prod_erase_eq_prod_Ioi_mul_prod_Iio"
+    ]
+  }
+}

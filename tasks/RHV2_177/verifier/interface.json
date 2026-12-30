@@ -1,0 +1,63 @@
+{
+  "modules": [
+    "Lib.ClassField.Places.TameInertia"
+  ],
+  "upstream": [
+    "Lib.Adelic.Adeles.Basic",
+    "Lib.Adelic.Hecke.Basic",
+    "Lib.Adelic.Hecke.ClassSums",
+    "Lib.Adelic.QuotientMeasure.Basic",
+    "Lib.Base",
+    "Lib.ClassField.GaloisCohomology.ContinuousCocycles",
+    "Lib.ClassField.GaloisCohomology.KummerCyclicClasses",
+    "Lib.ClassField.GaloisCohomology.ShapiroCorestriction",
+    "Lib.ClassField.Places.DecompositionCompletion",
+    "Lib.ClassField.Places.DecompositionCyclotomic",
+    "Lib.ClassField.Places.GaloisDefs",
+    "Lib.ClassField.Places.LocalFields",
+    "Lib.ClassField.Places.ProfiniteGalois",
+    "Lib.ClassField.Places.ValuationSubrings",
+    "Lib.General.Algebra.AbsIntegrallyClosed",
+    "Lib.General.Algebra.AdicCompletion",
+    "Lib.General.Groups.ProfiniteCharacters",
+    "Lib.General.Measure.IdempotentKernel",
+    "Lib.General.Topology",
+    "Lib.PadicHodge.Crystalline.Basic",
+    "Lib.PadicHodge.PeriodRings.Ainf",
+    "Lib.PadicHodge.PeriodRings.AxTheorem",
+    "Lib.PadicHodge.PeriodRings.CrystallineRings",
+    "Lib.PadicHodge.PeriodRings.DeRhamPeriods",
+    "Lib.Speed"
+  ],
+  "required": {
+    "Lib.ClassField.Places.TameInertia": [
+      "New.Cohomology.exists_inertia_smul_eq_of_orbit_subset",
+      "New.Cohomology.inertia_fixes_root_of_unit",
+      "New.Cohomology.inertia_pow_smul_div",
+      "New.Cohomology.ne_zero_of_tame_root",
+      "New.Cohomology.smul_root_eq_ratio_mul",
+      "New.Cohomology.valuation_smul_div_sub_one_lt_one",
+      "New.IsFrob.conj_mem_inertiaGroup",
+      "New.IsLocalGalois.exists_inertia_smul_eq_of_pow_eq",
+      "New.IsLocalGalois.exists_map_eq_pow_of_isPrimitiveRoot",
+      "New.IsLocalGalois.exists_valuation_pow_inertia_index",
+      "New.IsLocalGalois.map_conj_eq_pow_of_isFrob",
+      "New.IsLocalGalois.stabilizer_le_ker_of_pow_eq_one",
+      "New.IsLocalGalois.tame_inertia",
+      "New.Period.IsWeilPair.eq_pow_of_isFrob",
+      "New.Period.IsWeilPair.mul",
+      "New.Period.IsWeilPair.pow",
+      "New.Selmer.apply_eq_pow_of_isFrob",
+      "New.Selmer.apply_eq_self_of_mem_inertiaGroup",
+      "New.Selmer.exists_apply_eq_pow",
+      "New.Selmer.exists_cyclotomicGp_eq_of_isClosed",
+      "New.Selmer.exists_inertia_cyclotomicGp_eq",
+      "New.Selmer.instNeZeroNatHSubHPowOfNat_lib",
+      "New.Selmer.isUniformiser_ell",
+      "New.Selmer.not_dvd_pow_sub_one",
+      "New.Selmer.valuation_natCast_eq_one",
+      "_private.Lib.ClassField.Places.TameInertia.0.New.IsLocalGalois.stabilizer_le_ker_of_pow_eq",
+      "_private.Lib.ClassField.Places.TameInertia.0.New.map_eq_pow_of_smul_div_eq"
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "modules": [
+    "Lib.Cohomology.LerayHirsch"
+  ],
+  "upstream": [
+    "Lib.Base",
+    "Lib.Cohomology.Etale.Basic",
+    "Lib.Cohomology.Etale.BijectiveComparisons",
+    "Lib.Cohomology.Hodge.CupProduct",
+    "Lib.General.Algebra.AbsIntegrallyClosed",
+    "Lib.General.Algebra.LongExactSequences",
+    "Lib.Speed"
+  ],
+  "required": {
+    "Lib.Cohomology.LerayHirsch": [
+      "New.Variety.Devissage.allBijective_of_allBijective_sigma_reprBy",
+      "New.Variety.IsLerayHirschBasis",
+      "New.Variety.degreeTrunc",
+      "New.Variety.degreeTrunc_comp_lerayHirsch",
+      "New.Variety.degreeTrunc_comp_precomp",
+      "New.Variety.isClosedClass_isLerayHirschBasis",
+      "New.Variety.isLerayHirschBasis_iff_allBijective_truncMap",
+      "New.Variety.isLerayHirschBasis_of_reprBy",
+      "New.Variety.lerayHirsch",
+      "New.Variety.lerayHirsch.devissage",
+      "New.Variety.lerayHirsch.longExact_hom",
+      "New.Variety.lerayHirsch_mapRange_comp",
+      "New.Variety.lerayHirsch_naturality",
+      "New.Variety.lerayHirsch_single",
+      "New.Variety.truncMap",
+      "New.Variety.truncMap.exact_of_exact",
+      "New.Variety.truncMap.longExact"
+    ]
+  }
+}

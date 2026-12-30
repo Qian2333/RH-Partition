@@ -1,0 +1,44 @@
+{
+  "modules": [
+    "Lib.Cohomology.Hodge.Kunneth"
+  ],
+  "upstream": [
+    "Lib.Base",
+    "Lib.ClassField.GaloisCohomology.ContinuousCocycles",
+    "Lib.ClassField.Places.GaloisDefs",
+    "Lib.ClassField.Places.ProfiniteGalois",
+    "Lib.Cohomology.Etale.Basic",
+    "Lib.Cohomology.Etale.BijectiveComparisons",
+    "Lib.Cohomology.Etale.DenseSubfunctors",
+    "Lib.Cohomology.Etale.FilteredLimits",
+    "Lib.Cohomology.Etale.RelativeChains",
+    "Lib.Cohomology.Hodge.CupProduct",
+    "Lib.Cohomology.Hodge.DepthVanishing",
+    "Lib.Cohomology.Hodge.Site",
+    "Lib.Cohomology.LerayHirsch",
+    "Lib.General.Algebra.AbsIntegrallyClosed",
+    "Lib.General.Algebra.AdicCompletion",
+    "Lib.General.Algebra.CohomologyBaseChange",
+    "Lib.General.Algebra.LongExactSequences",
+    "Lib.General.Algebra.PerfectAlgebras",
+    "Lib.General.Geometry.EtaleCharts",
+    "Lib.PadicComparison.Descent.AlmostDescent",
+    "Lib.PadicComparison.Descent.TestCategory",
+    "Lib.PadicComparison.Descent.TestCovers",
+    "Lib.PadicHodge.PeriodRings.Ainf",
+    "Lib.PadicHodge.PeriodRings.AxTheorem",
+    "Lib.Speed"
+  ],
+  "required": {
+    "Lib.Cohomology.Hodge.Kunneth": [
+      "New.Variety.cup.congr_simp",
+      "New.Variety.exists_basis_forms_lerayHirsch",
+      "New.Variety.kunneth",
+      "_private.Lib.Cohomology.Hodge.Kunneth.0.New.Variety.bijective_lerayHirsch_reprBy",
+      "_private.Lib.Cohomology.Hodge.Kunneth.0.New.Variety.cross_comp_eq_comp_cross",
+      "_private.Lib.Cohomology.Hodge.Kunneth.0.New.Variety.formCoord",
+      "_private.Lib.Cohomology.Hodge.Kunneth.0.New.Variety.formTensor",
+      "_private.Lib.Cohomology.Hodge.Kunneth.0.New.Variety.pullbackAlong_cross_sectionEquiv"
+    ]
+  }
+}

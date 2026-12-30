@@ -1,0 +1,64 @@
+{
+  "title_en": "Rescaled string-map image of the plus-lattice lies in the minus-lattice",
+  "title_zh": "加格在弦映射下的像经缩放后包含于减格",
+  "mathematical_techniques": [
+    "Weil representations over adelic points",
+    "Heisenberg-Fock vacuum models and integrated vectors",
+    "Coordinate gradings and string maps",
+    "Adelic lattice inclusions and Bessel sets",
+    "Fourier constant terms and frequency bounds",
+    "Restriction of scalars for linear maps of lattices"
+  ],
+  "task_id": "RHV2_727",
+  "difficulty_tier": "L2",
+  "part": "New.UpperBound",
+  "modules": [
+    "New.UpperBound.Seesaw.Frequency"
+  ],
+  "dag_layer": 39,
+  "upstream_interfaces": [
+    "RHV2_470",
+    "RHV2_714"
+  ],
+  "exported_targets": [
+    "New.Grading.smul_map_stringMapFin_latticePlus_le"
+  ],
+  "required_targets": [
+    "New.Space.Splitting.conjTranspose_isotropicBasisFin",
+    "New.Grading.IsGraded.mulVec_mem_of_homogeneous",
+    "New.Grading.stringMap_eq_zero_of_gradeOf_ne",
+    "New.Grading.stringMapFin_stringProj",
+    "New.Grading.stringProj_stringMapFin",
+    "New.Grading.hasDegreeGe_zero_ratCoordMatrixFin",
+    "New.Grading.hasDegreeGe_zero_mul_mul_sub",
+    "New.Grading.zeroTermFin_finHeisenbergOp_stringMap_ne_zero",
+    "New.Grading.xFin_mulVec_finCoord_homAtPoint_sub",
+    "New.Grading.exists_mapsTo_lattice_hasDegreeGe_sub_smul_stringMap",
+    "New.Grading.smul_map_stringMapFin_latticePlus_le"
+  ],
+  "obligation_count": 11,
+  "proof_loc": 161,
+  "kernel_upstream": [
+    "RHV2_002",
+    "RHV2_011",
+    "RHV2_014",
+    "RHV2_055",
+    "RHV2_061",
+    "RHV2_075",
+    "RHV2_079",
+    "RHV2_116",
+    "RHV2_174",
+    "RHV2_269",
+    "RHV2_304",
+    "RHV2_353",
+    "RHV2_375",
+    "RHV2_376",
+    "RHV2_448",
+    "RHV2_449",
+    "RHV2_450",
+    "RHV2_470",
+    "RHV2_505",
+    "RHV2_569",
+    "RHV2_714"
+  ]
+}

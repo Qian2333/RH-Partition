@@ -1,0 +1,50 @@
+{
+  "title_en": "Scaled integral lattices in κ → A: membership, compactness, openness and exact volume of residue classes",
+  "title_zh": "κ → A 中缩放整格的刻画、紧性、开性与剩余类的精确体积",
+  "mathematical_techniques": [
+    "Haar volume of scaled integral lattices in products of local fields",
+    "Additive subgroups and cosets of κ-indexed vector spaces",
+    "Compactness and openness of integer rings of local fields",
+    "Product measures on Fintype-indexed powers",
+    "Modulus of an integral place",
+    "Semilocal field arithmetic and scaled fractional ideals"
+  ],
+  "task_id": "RHV2_425",
+  "difficulty_tier": "L1",
+  "part": "Lib.SiegelWeil",
+  "modules": [
+    "Lib.SiegelWeil.OneVector.ResidueClasses"
+  ],
+  "dag_layer": 21,
+  "upstream_interfaces": [
+    "RHV2_401"
+  ],
+  "exported_targets": [
+    "New.Floors.IntegralPlace.isCompact_latticeMultiple",
+    "New.Floors.IntegralPlace.isCompact_residueClass",
+    "New.Floors.IntegralPlace.isOpen_latticeMultiple",
+    "New.Floors.IntegralPlace.isOpen_residueClass",
+    "New.Floors.IntegralPlace.latticeMultiple",
+    "New.Floors.IntegralPlace.mem_latticeMultiple",
+    "New.Floors.IntegralPlace.residueClass",
+    "New.Floors.IntegralPlace.volume_latticeMultiple",
+    "New.Floors.IntegralPlace.volume_residueClass"
+  ],
+  "required_targets": [
+    "New.Floors.IntegralPlace.mem_latticeMultiple",
+    "New.Floors.IntegralPlace.coe_latticeMultiple",
+    "New.Floors.IntegralPlace.isCompact_latticeMultiple",
+    "New.Floors.IntegralPlace.isCompact_residueClass",
+    "New.Floors.IntegralPlace.isOpen_latticeMultiple",
+    "New.Floors.IntegralPlace.volume_latticeMultiple",
+    "New.Floors.IntegralPlace.isOpen_residueClass",
+    "New.Floors.IntegralPlace.volume_residueClass"
+  ],
+  "obligation_count": 8,
+  "proof_loc": 27,
+  "kernel_upstream": [
+    "RHV2_201",
+    "RHV2_275",
+    "RHV2_401"
+  ]
+}

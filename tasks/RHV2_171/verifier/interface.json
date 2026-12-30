@@ -1,0 +1,37 @@
+{
+  "modules": [
+    "Lib.Analytic.Primes"
+  ],
+  "upstream": [
+    "Lib.Adelic.Adeles.AdditiveCharacter",
+    "Lib.Adelic.Adeles.Basic",
+    "Lib.Adelic.QuotientMeasure.Basic",
+    "Lib.Analytic.EntireLFunction",
+    "Lib.Analytic.PrimeNumberTheorem.LFunctionGrowth",
+    "Lib.Analytic.PrimeNumberTheorem.ZeroFreeRegion",
+    "Lib.Base",
+    "Lib.General.Groups.CongruenceSubgroups",
+    "Lib.General.Measure.IdempotentKernel",
+    "Lib.General.NumberTheory.EmbeddingsAndDifferent",
+    "Lib.General.NumberTheory.ImaginaryQuadraticField",
+    "Lib.Speed"
+  ],
+  "required": {
+    "Lib.Analytic.Primes": [
+      "New.analyticOnNhd_sub_mul_sum_term",
+      "New.div_add_card_le_prod_one_sub_inv",
+      "New.eventually_norm_logDeriv_entireL_le_near_one",
+      "New.exists_prime_modEq_one_log_mem",
+      "New.exists_regularL_eq_of_sq_eq_one",
+      "New.exists_shift_le_re_exponent",
+      "New.factorsThrough_sq_of_sq_eq_one",
+      "New.hasSum_residueClass_one",
+      "New.le_totient_mul_log",
+      "New.norm_le_of_term_le_majorant",
+      "New.norm_one_sub_mul_sum_div_totient_le",
+      "New.norm_sub_mul_sum_term_le",
+      "New.norm_term_le_exp_mul",
+      "New.summable_vonMangoldt_not_prime"
+    ]
+  }
+}

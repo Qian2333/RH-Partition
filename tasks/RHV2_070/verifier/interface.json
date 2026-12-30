@@ -1,0 +1,52 @@
+{
+  "modules": [
+    "Lib.General.Measure.HaarModulus"
+  ],
+  "upstream": [
+    "Lib.Adelic.Hecke.Basic",
+    "Lib.Base",
+    "Lib.General.Groups.BesselGroups",
+    "Lib.General.Groups.CongruenceSubgroups",
+    "Lib.General.LinearAlgebra.IntegralLattices",
+    "Lib.Speed"
+  ],
+  "required": {
+    "Lib.General.Measure.HaarModulus": [
+      "New.HasAddStableLifts",
+      "New.HasStableLifts",
+      "New.IsIntMatrix.adjugate",
+      "New.IsIntMatrix.det_mem",
+      "New.distribHaarChar_diagGL",
+      "New.distribHaarChar_eq_one_of_mem_intGL",
+      "New.exists_GL_col_mem_of_span",
+      "New.genIndex",
+      "New.genIndex_det_eq_one",
+      "New.genIndex_eq_card",
+      "New.genIndex_eq_inv_distribHaarChar",
+      "New.genIndex_eq_relIndex_div",
+      "New.genIndex_pos",
+      "New.genIndex_star",
+      "New.instContinuousConstSMulGeneralLinearGroupForall_lib",
+      "New.instContinuousSMulGeneralLinearGroupForall_lib",
+      "New.inv_distribHaarChar_GL_eq_genIndex_det",
+      "New.inv_distribHaarChar_eq_relIndex_div",
+      "New.isMulLeftInvariant_map_restrict",
+      "New.isMulLeftInvariant_measure_smul_inv",
+      "New.map_addHaar_eq_smul_of_semiconj",
+      "New.map_const_smul_eq_inv_distribHaarChar_smul",
+      "New.map_restrict_apply_preimage_mul_mul",
+      "New.map_restrict_haar_eq",
+      "New.map_smul_eq_inv_distribHaarChar_smul",
+      "New.measure_le_of_div_mem",
+      "New.measure_le_of_sub_mem",
+      "New.measure_smul_map_restrict_eq_smul_inv",
+      "New.measure_smul_map_restrict_eq_smul_neg",
+      "New.one_le_genIndex",
+      "New.submoduleIndex_colLattice_div",
+      "New.submoduleIndex_colLattice_intVectors",
+      "New.toAddSubgroup_colLattice",
+      "New.unitsMapNonUnital",
+      "New.val_unitsMapNonUnital_apply"
+    ]
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "title_en": "Fourier Inversion for Theta Functions of Standard Weil Spaces over a CM Field",
+  "title_zh": "CM 域上标准韦伊空间 theta 函数的傅里叶反演",
+  "mathematical_techniques": [
+    "Weil representations and finite Heisenberg operators",
+    "Theta functions and entire theta maps over CM fields",
+    "Lattice coset representative systems and additive character sums",
+    "Fourier inversion on ideal lattices and their scalings",
+    "Self-dual additive characters of finite adeles",
+    "p-adic integrality bounds for values of scalar multiples of the vacuum vector"
+  ],
+  "task_id": "RHV2_504",
+  "difficulty_tier": "L2",
+  "part": "Lib.Weil",
+  "modules": [
+    "Lib.Weil.Construction.FourierInversion"
+  ],
+  "dag_layer": 25,
+  "upstream_interfaces": [
+    "RHV2_487"
+  ],
+  "exported_targets": [
+    "New.Space.exists_entireTheta_eq_of_isThetaFunction",
+    "New.Space.exists_fourier_coefficients",
+    "New.Space.exists_sum_finHeisenbergOp_apply_eq",
+    "New.Space.norm_mul_vacElem_le_one_of_eq_sum"
+  ],
+  "required_targets": [
+    "New.IsRepresentativeSystem.mk_eq_mk_iff_sub_mem",
+    "New.IsRepresentativeSystem.out",
+    "New.IsRepresentativeSystem.eq_of_sub_mem",
+    "New.IsRepresentativeSystem.exists_mem_iff_eq",
+    "New.IsRepresentativeSystem.card_eq_relIndex",
+    "New.IsRepresentativeSystem.sum_add_left",
+    "New.IsRepresentativeSystem.sum_character",
+    "New.IsRepresentativeSystem.exists_of_relIndex_ne_zero",
+    "New.relIndex_map_nsmul_toAddSubgroup",
+    "New.ratShift_neg_ratShift",
+    "New.ratPhase_swap",
+    "New.IsThetaFunction.ratShift",
+    "New.IsThetaFunction.sum_signedShift",
+    "New.ne_zero_of_mul_star_eq",
+    "New.star_smul_idealLattice_le",
+    "New.idealLattice_le_inv_smul",
+    "New.relIndex_star_smul_inv_smul",
+    "New.relIndex_map_nsmul_idealLattice",
+    "New.relIndex_mul_relIndex_idealLattice",
+    "New.exists_isRepresentativeSystem_inv_smul",
+    "New.exists_isRepresentativeSystem_star_smul",
+    "New.sum_ratPhase_inv_smul",
+    "New.sum_ratPhase_star_smul",
+    "New.card_representatives_inv_smul_eq_card_star_smul",
+    "New.card_representatives_idealLattice",
+    "New.IsThetaFunction.sum_ratShift_sum_signedShift",
+    "New.Space.exists_smul_entireTheta_vacElem_eq",
+    "New.Space.fourier_inversion",
+    "New.Space.exists_entireTheta_eq_of_isThetaFunction",
+    "New.Space.exists_fourier_coefficients",
+    "New.Space.exists_sum_finHeisenbergOp_apply_eq",
+    "New.Space.norm_mul_vacElem_le_one_of_eq_sum"
+  ],
+  "obligation_count": 32,
+  "proof_loc": 195,
+  "kernel_upstream": [
+    "RHV2_002",
+    "RHV2_009",
+    "RHV2_026",
+    "RHV2_038",
+    "RHV2_061",
+    "RHV2_073",
+    "RHV2_079",
+    "RHV2_269",
+    "RHV2_282",
+    "RHV2_304",
+    "RHV2_353",
+    "RHV2_375",
+    "RHV2_427",
+    "RHV2_467",
+    "RHV2_487"
+  ]
+}

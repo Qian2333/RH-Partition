@@ -1,0 +1,18 @@
+{
+  "modules": [
+    "Lib.Adelic.QuotientMeasure.MovingTheQuotient"
+  ],
+  "upstream": [
+    "Lib.Adelic.QuotientMeasure.Basic",
+    "Lib.Base",
+    "Lib.General.Measure.IdempotentKernel",
+    "Lib.Speed"
+  ],
+  "required": {
+    "Lib.Adelic.QuotientMeasure.MovingTheQuotient": [
+      "New.IsCutoff.integrable_orbitMeasure_iff",
+      "New.integrable_mul_comp_inv_mul",
+      "New.integral_cutoff_swap"
+    ]
+  }
+}

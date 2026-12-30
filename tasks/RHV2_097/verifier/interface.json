@@ -1,0 +1,60 @@
+{
+  "modules": [
+    "New.UpperBound.ElementaryDivisors.FrobeniusFactors"
+  ],
+  "upstream": [
+    "Lib.Base",
+    "Lib.GLn.SchurModule.Basic",
+    "Lib.General.Groups.BesselGroups",
+    "Lib.General.Groups.CongruenceSubgroups",
+    "Lib.Speed",
+    "New.UpperBound.ElementaryDivisors.RootLemma",
+    "New.UpperBound.ElementaryDivisors.TwistingData"
+  ],
+  "required": {
+    "New.UpperBound.ElementaryDivisors.FrobeniusFactors": [
+      "New.FrobeniusCycle.X_mem_gaussFiltration",
+      "New.FrobeniusCycle.abs_defect_sub_copyWeight_le",
+      "New.FrobeniusCycle.abs_defect_sub_mul_le_one",
+      "New.FrobeniusCycle.abs_entryWeight_le",
+      "New.FrobeniusCycle.abs_indexWeight_le",
+      "New.FrobeniusCycle.abs_scaledIndexWeight_le",
+      "New.FrobeniusCycle.abs_scaledIndexWeight_sub_scaledIndexWeight_sub_entryWeight_le",
+      "New.FrobeniusCycle.conjFrobGenericMatrix",
+      "New.FrobeniusCycle.conjFrobGenericMatrix_mem_gaussFiltration",
+      "New.FrobeniusCycle.conjFrobGenericMatrix_one",
+      "New.FrobeniusCycle.copyWeight",
+      "New.FrobeniusCycle.degree_le_of_coeff_substitutionOperator",
+      "New.FrobeniusCycle.entryWeight",
+      "New.FrobeniusCycle.frobGenericMatrix",
+      "New.FrobeniusCycle.indexWeight",
+      "New.FrobeniusCycle.letterConj",
+      "New.FrobeniusCycle.letterConj_mem_gaussFiltration",
+      "New.FrobeniusCycle.letterMatrix_inv_apply_eq_zero",
+      "New.FrobeniusCycle.letterMatrix_mul_parityCofactor_letterConj_mul",
+      "New.FrobeniusCycle.mul_defectWeight_eq_indexWeight_mul",
+      "New.FrobeniusCycle.p_dvd_letterConj_pow_sub",
+      "New.FrobeniusCycle.parityCofactor",
+      "New.FrobeniusCycle.parityCofactor_map",
+      "New.FrobeniusCycle.parityCofactor_mem",
+      "New.FrobeniusCycle.scaledIndexWeight",
+      "New.FrobeniusCycle.substitutionLetterMatrix",
+      "New.FrobeniusCycle.substitutionLetterMatrix_map",
+      "New.FrobeniusCycle.substitutionOperator",
+      "New.FrobeniusCycle.substitutionOperator.congr_simp",
+      "New.FrobeniusCycle.substitutionOperator_conj_mem_gaussFiltration",
+      "New.FrobeniusCycle.substitutionOperator_frobeniusCycle_map",
+      "New.FrobeniusCycle.substitutionOperator_map_eq_conj",
+      "New.FrobeniusCycle.substitutionOperator_mem",
+      "New.FrobeniusCycle.substitutionOperator_one",
+      "New.FrobeniusCycle.weight_entryWeight",
+      "New.adjugate_transpose_mem",
+      "New.le_weight_of_mem_gaussFiltration_zero",
+      "New.mem_gaussFiltration_adicFiltration_iff",
+      "New.mul_adjugate_conj_mul",
+      "New.reverse_prod_map_range_mem",
+      "New.rootVector",
+      "New.symPowMatrix_mem"
+    ]
+  }
+}

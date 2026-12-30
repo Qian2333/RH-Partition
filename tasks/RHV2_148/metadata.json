@@ -1,0 +1,65 @@
+{
+  "title_en": "Positivity of the Idele Module and Bounds for Adelic Theta Sums",
+  "title_zh": "伊代尔模的正性与阿代尔 theta 级数的估计",
+  "mathematical_techniques": [
+    "Idelic and adelic harmonic analysis over number fields",
+    "Haar measure and measure-preserving group actions",
+    "Lattices, fundamental domains and discreteness of principal ideles",
+    "Compact support and continuity of adelic test functions",
+    "Theta sums over principal idele orbits",
+    "Absolute values, norms and modulus of ideles"
+  ],
+  "task_id": "RHV2_148",
+  "difficulty_tier": "L3",
+  "part": "Lib.ClassField",
+  "modules": [
+    "Lib.ClassField.HeckeL.IdelicThetaSum"
+  ],
+  "dag_layer": 9,
+  "upstream_interfaces": [
+    "RHV2_120"
+  ],
+  "exported_targets": [
+    "New.ZetaIntegral.adelicTent",
+    "New.ZetaIntegral.continuous_ideleModule",
+    "New.ZetaIntegral.exists_abs_sub_thetaSum_le",
+    "New.ZetaIntegral.ideleModule",
+    "New.ZetaIntegral.ideleModule_pos",
+    "New.ZetaIntegral.ideleModule_principal_eq_one",
+    "New.ZetaIntegral.instPolishSpaceMixedSpaceOfNumberField_lib",
+    "New.ZetaIntegral.principalIdeles"
+  ],
+  "required_targets": [
+    "abs_max_sub_max_le_mul_max",
+    "New.ZetaIntegral.ideleModule_pos",
+    "New.ZetaIntegral.continuous_ideleModule",
+    "New.ZetaIntegral.continuous_adelicTent",
+    "New.ZetaIntegral.measurePreserving_idele_mul",
+    "New.ZetaIntegral.ideleModule_principal_eq_one",
+    "New.ZetaIntegral.dist_le_and_mem_of_adelicTent_ne_zero",
+    "New.ZetaIntegral.hasCompactSupport_adelicTent_mul",
+    "New.ZetaIntegral.abs_adelicTent_add_sub_le",
+    "New.ZetaIntegral.isOpen_adelicBox",
+    "New.ZetaIntegral.exists_principal_mul_mem_box",
+    "New.ZetaIntegral.map_val_val_mem_range_of_mem_principalIdeles",
+    "_private.Lib.ClassField.HeckeL.IdelicThetaSum.0.New.ZetaIntegral.principalIdelesToRange_injective",
+    "New.ZetaIntegral.discreteTopology_principalIdeles",
+    "New.ZetaIntegral.hasSum_adelicTent_mul_range",
+    "New.ZetaIntegral.volume_preimage_idele_mul_adelicBox",
+    "New.ZetaIntegral.norm_setIntegral_vadd_sub_adelicTent_le",
+    "New.ZetaIntegral.exists_abs_sub_thetaSum_le_mul_rpow",
+    "New.ZetaIntegral.exists_abs_sub_thetaSum_le"
+  ],
+  "obligation_count": 19,
+  "proof_loc": 233,
+  "kernel_upstream": [
+    "RHV2_002",
+    "RHV2_014",
+    "RHV2_022",
+    "RHV2_038",
+    "RHV2_070",
+    "RHV2_079",
+    "RHV2_102",
+    "RHV2_120"
+  ]
+}

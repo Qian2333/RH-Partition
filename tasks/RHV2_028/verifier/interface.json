@@ -1,0 +1,51 @@
+{
+  "modules": [
+    "Lib.GLn.SchurModule.MinorBasis"
+  ],
+  "upstream": [
+    "Lib.Base",
+    "Lib.GLn.SchurModule.Basic",
+    "Lib.Speed"
+  ],
+  "required": {
+    "Lib.GLn.SchurModule.MinorBasis": [
+      "Matrix.det_pow_eq_det_sub_mul_geom_sum",
+      "New.GL.ColouredTableau",
+      "New.GL.HasLeadingTerm",
+      "New.GL.HasLeadingTerm.coeff_eq",
+      "New.GL.HasLeadingTerm.degree_le",
+      "New.GL.HasLeadingTerm.finsuppProd_pow",
+      "New.GL.HasLeadingTerm.leadingCoeff_mem_nabla",
+      "New.GL.HasLeadingTerm.mul",
+      "New.GL.HasLeadingTerm.of_monomial",
+      "New.GL.HasLeadingTerm.prod",
+      "New.GL.HasLeadingTerm.rowExpansion_combination",
+      "New.GL.HasLeadingTerm.sum",
+      "New.GL.IsStdMinorFamily",
+      "New.GL.IsStdMinorFamily.character",
+      "New.GL.IsStdMinorFamily.linearIndependent",
+      "New.GL.IsStdMinorFamily.mk",
+      "New.GL.IsStdMinorFamily.nabla_le_span",
+      "New.GL.alternant_succ",
+      "New.GL.antitone_columnWeight_curry",
+      "New.GL.columnOrder",
+      "New.GL.columnOrder_lt_of_eq_above",
+      "New.GL.columnWeight",
+      "New.GL.degree_rowExpansion_mem_interlacing",
+      "New.GL.diagramWeight_eq_columnWeight",
+      "New.GL.exists_bordering",
+      "New.GL.exists_isStdMinorFamily",
+      "New.GL.exists_isStdMinorFamily_of_isEmpty",
+      "New.GL.hasLeadingTerm_rowExpansion_minor_border",
+      "New.GL.interlacing",
+      "New.GL.linearIndependent_of_hasLeadingTerm",
+      "New.GL.mem_interlacing_iff",
+      "New.GL.minorProduct",
+      "New.GL.minorProduct_mem_nabla",
+      "New.GL.nabla_le_span_of_hasLeadingTerm",
+      "New.GL.rowExpansion",
+      "_private.Lib.GLn.SchurModule.MinorBasis.0.MvPolynomial.aevalTower_apply",
+      "_private.Lib.GLn.SchurModule.MinorBasis.0.New.GL.columnOrder_lt_of_forall_add_ite_eq"
+    ]
+  }
+}

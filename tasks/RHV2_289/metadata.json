@@ -1,0 +1,51 @@
+{
+  "title_en": "Orthonormality of full Bessel functions and an energy bound for the cut component",
+  "title_zh": "全 Bessel 函数的正交归一性与截分量的能量估计",
+  "mathematical_techniques": [
+    "Schur-type orthogonality relations for Bessel function coordinates",
+    "Bessel systems and their full/cut decomposition on unipotent quotients",
+    "Haar measure theory on unipotent groups and quotient measures",
+    "commutant and irreducibility arguments for compact matrix groups",
+    "L2 energy estimates with extended norms",
+    "translation invariance of coordinate product integrals"
+  ],
+  "task_id": "RHV2_289",
+  "difficulty_tier": "L1",
+  "part": "New.Spanning",
+  "modules": [
+    "New.Spanning.Bessel.Orthonormality"
+  ],
+  "dag_layer": 15,
+  "upstream_interfaces": [
+    "RHV2_261",
+    "RHV2_262",
+    "RHV2_272"
+  ],
+  "exported_targets": [
+    "New.BesselSystem.orthonormal",
+    "New.IsCutPair.lintegral_sq_inner_cut_le"
+  ],
+  "required_targets": [
+    "New.IsBesselFunction.integral_mul_conj_embedH_mul",
+    "New.IsBesselFunction.integral_mul_conj_eq",
+    "New.BesselSystem.orthonormal",
+    "New.IsCutPair.integrable_cut",
+    "New.IsCutPair.exists_integral_cut_mul_conj_eq",
+    "New.IsCutPair.lintegral_sq_inner_cut_le"
+  ],
+  "obligation_count": 6,
+  "proof_loc": 105,
+  "kernel_upstream": [
+    "RHV2_014",
+    "RHV2_018",
+    "RHV2_022",
+    "RHV2_031",
+    "RHV2_046",
+    "RHV2_055",
+    "RHV2_197",
+    "RHV2_239",
+    "RHV2_261",
+    "RHV2_262",
+    "RHV2_272"
+  ]
+}

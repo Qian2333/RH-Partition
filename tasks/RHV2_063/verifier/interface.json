@@ -1,0 +1,49 @@
+{
+  "modules": [
+    "Lib.ClassField.Places.DecompositionCyclotomic"
+  ],
+  "upstream": [
+    "Lib.Base",
+    "Lib.ClassField.GaloisCohomology.ContinuousCocycles",
+    "Lib.ClassField.Places.GaloisDefs",
+    "Lib.ClassField.Places.ProfiniteGalois",
+    "Lib.General.Topology",
+    "Lib.Speed"
+  ],
+  "required": {
+    "Lib.ClassField.Places.DecompositionCyclotomic": [
+      "New.IsFrob.cyclotomicCharMod_eq",
+      "New.IsFrob.cyclotomicChar_eq",
+      "New.IsFrob.mem_ker_cyclotomicCharMod_iff",
+      "New.continuous_cyclotomicChar",
+      "New.cycloField",
+      "New.cycloGalGroup",
+      "New.cyclotomicCharMod_eq_iff",
+      "New.cyclotomicCharMod_eq_iff_unitsRep",
+      "New.cyclotomicCharMod_eq_of_dvd",
+      "New.cyclotomicCharMod_eq_of_equivariant",
+      "New.cyclotomicCharMod_eq_of_isPrimitiveRoot",
+      "New.cyclotomicCharMod_eq_one_iff",
+      "New.cyclotomicCharMod_eq_one_of_dvd",
+      "New.cyclotomicCharMod_eq_one_of_mem_inertiaGroup",
+      "New.cyclotomicCharMod_prime_pow_eq",
+      "New.cyclotomicCharMod_surjective",
+      "New.cyclotomicChar_eq_of_equivariant",
+      "New.cyclotomicChar_eq_one_of_mem_inertiaGroup",
+      "New.decompGroup.val_smul",
+      "New.eq_of_pow_eq_one_of_val_sub_lt",
+      "New.eq_of_val_sub_lt_one",
+      "New.instIsCyclotomicExtensionSingletonNatSetRatSubtypeΩMemIntermediateFieldCycloField",
+      "New.isClosed_decompGroup",
+      "New.isClosed_inertiaGroup",
+      "New.isOpen_ker_cyclotomicCharMod",
+      "New.isPrimitiveRoot_rootPowHom_one",
+      "New.map_cyclotomicCharMod_mul",
+      "New.map_cyclotomicChar_smul",
+      "New.pow_dvd_cyclotomicChar_sub_iff",
+      "New.rootPowHom",
+      "New.smul_eq_pow_cyclotomicCharMod",
+      "New.zmod_eq_natCast_val"
+    ]
+  }
+}

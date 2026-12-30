@@ -1,0 +1,50 @@
+{
+  "modules": [
+    "Lib.General.NumberTheory.CMFields"
+  ],
+  "upstream": [
+    "Lib.Adelic.Adeles.AdditiveCharacter",
+    "Lib.Adelic.Adeles.Basic",
+    "Lib.Adelic.Adeles.IdeleModulus",
+    "Lib.Adelic.Adeles.StrongApproximation",
+    "Lib.Adelic.Hecke.Basic",
+    "Lib.Adelic.QuotientMeasure.Basic",
+    "Lib.Adelic.Unitary.Defs",
+    "Lib.Base",
+    "Lib.ClassField.GaloisCohomology.ContinuousCocycles",
+    "Lib.ClassField.Places.GaloisDefs",
+    "Lib.ClassField.Places.Ideles",
+    "Lib.General.Analysis.FourierTransforms",
+    "Lib.General.Groups.BesselGroups",
+    "Lib.General.Groups.CongruenceSubgroups",
+    "Lib.General.Groups.ProfiniteCharacters",
+    "Lib.General.LinearAlgebra.IntegralLattices",
+    "Lib.General.Measure.HaarModulus",
+    "Lib.General.Measure.IdempotentKernel",
+    "Lib.General.NumberTheory.EmbeddingsAndDifferent",
+    "Lib.General.Topology",
+    "Lib.Speed",
+    "Lib.Weil.DualPair.Kronecker"
+  ],
+  "required": {
+    "Lib.General.NumberTheory.CMFields": [
+      "New.IsFinAdelePresentation",
+      "New.IsFinAdelePresentation.apply_map",
+      "New.IsFinAdelePresentation.apply_map_conj_comp",
+      "New.IsFinAdelePresentation.eq_zero_iff",
+      "New.IsFinAdelePresentation.mk",
+      "New.IsFinAdelePresentation.surjective",
+      "New.adjoinRootAdelePowerBasis",
+      "New.adjoinRoot_cm_presentation",
+      "New.adjoinRoot_embedding_root_mul_star",
+      "New.adjoinRoot_root_mul_star",
+      "New.aeval_root_finAdele_eq_zero_iff",
+      "New.aeval_root_finAdele_map",
+      "New.aeval_root_finAdele_map_conj_comp",
+      "New.aeval_root_finAdele_surjective",
+      "New.instNumberFieldAdjoinRoot_lib",
+      "New.isCMField_adjoinRoot_of_forall_root_mul_star_eq",
+      "New.isCMField_of_forall_exists_conj"
+    ]
+  }
+}

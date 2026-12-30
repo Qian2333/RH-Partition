@@ -1,0 +1,63 @@
+{
+  "modules": [
+    "Lib.General.Groups.BesselGroups"
+  ],
+  "upstream": [
+    "Lib.Base",
+    "Lib.General.Groups.CongruenceSubgroups",
+    "Lib.Speed"
+  ],
+  "required": {
+    "Lib.General.Groups.BesselGroups": [
+      "New.BesselIndex.level",
+      "New.Filling.scaleAt",
+      "New.Floors.hyperbolicGram",
+      "New.Shape",
+      "New.Shape.BesselIndex",
+      "New.Shape.Form",
+      "New.Shape.Form.G",
+      "New.Shape.Form.besselFixer",
+      "New.Shape.Form.besselU",
+      "New.Shape.Form.besselU0",
+      "New.Shape.Form.frameGram",
+      "New.Shape.Form.splitGram",
+      "New.Shape.MiddleIndex",
+      "New.Shape.besselFrame",
+      "New.Shape.decEqIndex",
+      "New.Shape.fintypeIndex",
+      "New.Shape.indexX₀",
+      "New.Shape.k",
+      "New.Shape.k₀",
+      "New.Shape.middleGram",
+      "New.Shape.mk",
+      "New.Shape.n",
+      "New.Shape.r",
+      "New.Shape.top",
+      "New.Shape.z",
+      "New.Shape.κ",
+      "New.Shape.ϱ",
+      "New.SplitIndex",
+      "New.agreeWithOneOn",
+      "New.agreeWithOneOn.congr_simp",
+      "New.blockHom",
+      "New.conj_mem_unitriangular",
+      "New.det_eq_one_of_unitriangular",
+      "New.eStar",
+      "New.frameImage",
+      "New.frameMatrix",
+      "New.kroneckerPi",
+      "New.kroneckerPi_map",
+      "New.kroneckerPi_mul",
+      "New.kroneckerPi_one",
+      "New.leadingMinor",
+      "New.levi",
+      "New.mem_agreeWithOneOn",
+      "New.mem_agreeWithOneOn._simp_1",
+      "New.norm_wave",
+      "New.parabolic",
+      "New.parahoric",
+      "New.unitriangular",
+      "New.wave"
+    ]
+  }
+}

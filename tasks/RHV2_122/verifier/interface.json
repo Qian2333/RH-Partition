@@ -1,0 +1,39 @@
+{
+  "modules": [
+    "Lib.Analytic.PrimeNumberTheorem.LFunctionGrowth"
+  ],
+  "upstream": [
+    "Lib.Adelic.Adeles.AdditiveCharacter",
+    "Lib.Adelic.Adeles.Basic",
+    "Lib.Adelic.QuotientMeasure.Basic",
+    "Lib.Analytic.EntireLFunction",
+    "Lib.Base",
+    "Lib.General.Groups.CongruenceSubgroups",
+    "Lib.General.Measure.IdempotentKernel",
+    "Lib.General.NumberTheory.EmbeddingsAndDifferent",
+    "Lib.General.NumberTheory.ImaginaryQuadraticField",
+    "Lib.Speed"
+  ],
+  "required": {
+    "Lib.Analytic.PrimeNumberTheorem.LFunctionGrowth": [
+      "New.charMean",
+      "New.charMean_eq_zero",
+      "New.differentiableAt_integral_mul_cpow",
+      "New.differentiableAt_regularL",
+      "New.integrableOn_mul_cpow_of_bounded",
+      "New.norm_LSeries_char_le",
+      "New.norm_LSeries_le_mul_norm_regularL",
+      "New.norm_charMean_le_one",
+      "New.norm_deriv_regularL_le",
+      "New.norm_integral_mul_cpow_le",
+      "New.norm_mul_cpow_neg_add_one_le",
+      "New.norm_regularL_le_linear",
+      "New.norm_regularL_le_sq",
+      "New.norm_sub_ite_le",
+      "New.norm_sum_char_sub_le",
+      "New.regularL",
+      "New.regularL_eq",
+      "New.sum_range_char_add"
+    ]
+  }
+}

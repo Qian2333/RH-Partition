@@ -1,0 +1,62 @@
+{
+  "modules": [
+    "Lib.PadicHodge.PeriodRings.DeRhamPeriods"
+  ],
+  "upstream": [
+    "Lib.Base",
+    "Lib.ClassField.GaloisCohomology.ContinuousCocycles",
+    "Lib.ClassField.Places.DecompositionCyclotomic",
+    "Lib.ClassField.Places.GaloisDefs",
+    "Lib.ClassField.Places.ProfiniteGalois",
+    "Lib.General.Algebra.AbsIntegrallyClosed",
+    "Lib.General.Algebra.AdicCompletion",
+    "Lib.General.Topology",
+    "Lib.PadicHodge.PeriodRings.Ainf",
+    "Lib.PadicHodge.PeriodRings.AxTheorem",
+    "Lib.PadicHodge.PeriodRings.CrystallineRings",
+    "Lib.Speed"
+  ],
+  "required": {
+    "Lib.PadicHodge.PeriodRings.DeRhamPeriods": [
+      "New.Lift.iterate_frobEnd_teichmuller",
+      "New.Lift.mu_sq_dvd_smul_mu_sub",
+      "New.Lift.pow_p_pow_sub_mem_of_xi_dvd",
+      "New.Period.Amax.exists_sub_mul_frobEnd_eq",
+      "New.Period.BdR",
+      "New.Period.BdR.smul_algebraMap_padicAlgCl",
+      "New.Period.BdRPlus.associated_xi_tPeriod",
+      "New.Period.Bmax.exists_coe_eq_sub",
+      "New.Period.Bmax.exists_frobEnd_sub_eq_and_coe_eq",
+      "New.Period.Bmax.fundamental_sequence_surjective",
+      "New.Period.actBdR",
+      "New.Period.actBdRPlus",
+      "New.Period.associated_mu_mul_p_tPeriodAmax",
+      "New.Period.exists_tPeriod",
+      "New.Period.frobEnd_tPeriodAmax",
+      "New.Period.instAlgebraBdROfBdRPlus",
+      "New.Period.instAlgebraBmaxBdR",
+      "New.Period.instAlgebraPadicAlgClBdRPlus",
+      "New.Period.instCharZeroBdR",
+      "New.Period.instFaithfulSMulBdROfBdRPlus",
+      "New.Period.instFaithfulSMulBmaxBdR",
+      "New.Period.instFieldBdR",
+      "New.Period.instIsFractionRingBdRPlusBdR",
+      "New.Period.instIsScalarTowerBdROfBdRPlus",
+      "New.Period.instIsScalarTowerBmaxBdR",
+      "New.Period.instIsScalarTowerPadicIntPadicAlgClBdRPlus",
+      "New.Period.instSMulCommClassFrobGalPadicBmax",
+      "New.Period.instSMulDistribClassGpBdR",
+      "New.Period.instSMulDistribClassGpBdRPlus",
+      "New.Period.instSMulDistribClassGpBmaxBdR",
+      "New.Period.smul_tPeriod",
+      "New.Period.smul_tPeriodAmax",
+      "New.Period.tPeriod",
+      "New.Period.tPeriodAmax",
+      "New.Period.tPeriod_def",
+      "New.Period.thetaBdR_algebraMap_padicAlgCl",
+      "New.Period.thetaBdR_smul",
+      "_private.Lib.PadicHodge.PeriodRings.DeRhamPeriods.0.New.Period.frobEnd_eq_smul",
+      "_private.Lib.PadicHodge.PeriodRings.DeRhamPeriods.0.New.Period.isUnit_coe_Bmax_of_dvd_mu"
+    ]
+  }
+}

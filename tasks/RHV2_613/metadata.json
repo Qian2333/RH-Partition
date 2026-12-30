@@ -1,0 +1,61 @@
+{
+  "title_en": "Monomial maximality of substituted power series coefficients and Katz's divisibility limit",
+  "title_zh": "代入幂级数系数的单项式极大性与 Katz 可除性下界",
+  "mathematical_techniques": [
+    "p-adic non-Archimedean analysis",
+    "multivariate power series and substitution",
+    "ultrametric norm estimates",
+    "p-adic valuation of factorials",
+    "Taylor expansions of formal group and CM lattice series",
+    "suprema of coefficient norms and submultiplicative sequences"
+  ],
+  "task_id": "RHV2_613",
+  "difficulty_tier": "L2",
+  "part": "New.Derivatives",
+  "modules": [
+    "New.Derivatives.Sharpness.OneCurve"
+  ],
+  "dag_layer": 30,
+  "upstream_interfaces": [
+    "RHV2_596"
+  ],
+  "exported_targets": [
+    "New.CMLattice.katz_divisibility_limit",
+    "New.exists_monomial_max_norm_coeff"
+  ],
+  "required_targets": [
+    "New.exists_monomial_max_norm_coeff",
+    "New.pow_le_of_submultiplicative",
+    "New.rpow_pow_le_norm_factorial_succ",
+    "New.factorial_mul_coeff_subst_add",
+    "New.coeff_subst_mul_subst",
+    "New.CMLattice.exists_isGreatest_norm_deriv",
+    "New.CMLattice.exists_norm_deriv_eq_maxDerivNorm",
+    "New.CMLattice.norm_deriv_le_maxDerivNorm",
+    "New.CMLattice.maxDerivNorm_nonneg",
+    "New.CMLattice.norm_deriv_le_one",
+    "New.CMLattice.maxDerivNorm_le_one",
+    "New.CMLattice.maxDerivNorm_zero",
+    "New.CMLattice.exists_norm_coeff_le_norm_coeff_prod_pow",
+    "New.CMLattice.exists_norm_coeff_subst_add_le",
+    "New.CMLattice.maxDerivNorm_add_le",
+    "New.CMLattice.norm_eq_one_of_piPrimeInt_dvd_sub_one",
+    "New.CMLattice.norm_coeff_formalParam_of_eq_primeNorm_pow",
+    "New.CMLattice.pow_le_maxDerivNorm_of_eq_primeNorm_pow",
+    "New.CMLattice.katz_divisibility_limit"
+  ],
+  "obligation_count": 19,
+  "proof_loc": 190,
+  "kernel_upstream": [
+    "RHV2_009",
+    "RHV2_091",
+    "RHV2_099",
+    "RHV2_135",
+    "RHV2_147",
+    "RHV2_208",
+    "RHV2_337",
+    "RHV2_338",
+    "RHV2_386",
+    "RHV2_596"
+  ]
+}

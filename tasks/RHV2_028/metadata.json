@@ -1,0 +1,66 @@
+{
+  "title_en": "Standard minor families and the minor basis for Schur modules of the general linear group",
+  "title_zh": "一般线性群舒尔模的标准子式族与子式基",
+  "mathematical_techniques": [
+    "Schur modules and polynomial representations",
+    "minors of generic matrices",
+    "monomial orders and leading terms",
+    "interlacing weights and bordering",
+    "Weyl character formula",
+    "alternant determinant identities"
+  ],
+  "task_id": "RHV2_028",
+  "difficulty_tier": "L5",
+  "part": "Lib.GLn",
+  "modules": [
+    "Lib.GLn.SchurModule.MinorBasis"
+  ],
+  "dag_layer": 3,
+  "upstream_interfaces": [
+    "RHV2_007"
+  ],
+  "exported_targets": [
+    "New.GL.ColouredTableau",
+    "New.GL.IsStdMinorFamily",
+    "New.GL.IsStdMinorFamily.character",
+    "New.GL.IsStdMinorFamily.linearIndependent",
+    "New.GL.IsStdMinorFamily.nabla_le_span",
+    "New.GL.columnWeight",
+    "New.GL.diagramWeight_eq_columnWeight",
+    "New.GL.exists_isStdMinorFamily",
+    "New.GL.minorProduct",
+    "New.GL.minorProduct_mem_nabla"
+  ],
+  "required_targets": [
+    "New.GL.columnOrder_lt_of_eq_above",
+    "New.GL.HasLeadingTerm.degree_le",
+    "New.GL.HasLeadingTerm.coeff_eq",
+    "New.GL.HasLeadingTerm.mul",
+    "New.GL.HasLeadingTerm.of_monomial",
+    "New.GL.HasLeadingTerm.prod",
+    "New.GL.HasLeadingTerm.sum",
+    "New.GL.HasLeadingTerm.finsuppProd_pow",
+    "New.GL.mem_interlacing_iff",
+    "New.GL.diagramWeight_eq_columnWeight",
+    "New.GL.minorProduct_mem_nabla",
+    "New.GL.hasLeadingTerm_rowExpansion_minor_border",
+    "New.GL.exists_bordering",
+    "Matrix.det_pow_eq_det_sub_mul_geom_sum",
+    "New.GL.alternant_succ",
+    "_private.Lib.GLn.SchurModule.MinorBasis.0.MvPolynomial.aevalTower_apply",
+    "_private.Lib.GLn.SchurModule.MinorBasis.0.New.GL.columnOrder_lt_of_forall_add_ite_eq",
+    "New.GL.degree_rowExpansion_mem_interlacing",
+    "New.GL.HasLeadingTerm.leadingCoeff_mem_nabla",
+    "New.GL.HasLeadingTerm.rowExpansion_combination",
+    "New.GL.linearIndependent_of_hasLeadingTerm",
+    "New.GL.nabla_le_span_of_hasLeadingTerm",
+    "New.GL.antitone_columnWeight_curry",
+    "New.GL.exists_isStdMinorFamily_of_isEmpty",
+    "New.GL.exists_isStdMinorFamily"
+  ],
+  "obligation_count": 25,
+  "proof_loc": 498,
+  "kernel_upstream": [
+    "RHV2_007"
+  ]
+}

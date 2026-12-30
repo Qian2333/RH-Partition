@@ -1,0 +1,63 @@
+{
+  "modules": [
+    "Lib.Shimura.ThetaGroup"
+  ],
+  "upstream": [
+    "Lib.Adelic.Adeles.AdditiveCharacter",
+    "Lib.Adelic.Adeles.Basic",
+    "Lib.Adelic.Hecke.Basic",
+    "Lib.Adelic.QuotientMeasure.Basic",
+    "Lib.Adelic.Unitary.Defs",
+    "Lib.Base",
+    "Lib.Cohomology.Etale.Basic",
+    "Lib.General.Algebra.AbsIntegrallyClosed",
+    "Lib.General.Geometry.LineBundles",
+    "Lib.General.Geometry.ProjectiveSpace",
+    "Lib.General.Groups.CongruenceSubgroups",
+    "Lib.General.Measure.IdempotentKernel",
+    "Lib.General.NumberTheory.EmbeddingsAndDifferent",
+    "Lib.General.Topology",
+    "Lib.Shimura.AbelianScheme.Basic",
+    "Lib.Shimura.AbelianScheme.Pairings",
+    "Lib.Speed"
+  ],
+  "required": {
+    "Lib.Shimura.ThetaGroup": [
+      "New.LineBundle.mk.congr_simp",
+      "New.Variety.H0_ext",
+      "New.Variety.H0_smul",
+      "New.Variety.IsPullbackVia",
+      "New.Variety.IsSectionLift",
+      "New.Variety.IsSectionLift.comp",
+      "New.Variety.IsSectionLift.exists_eq_smul",
+      "New.Variety.IsSectionLift.injective",
+      "New.Variety.IsSectionLift.picClass_eq",
+      "New.Variety.IsSectionLift.pull_eq_of_coordSection",
+      "New.Variety.IsThetaStructure",
+      "New.Variety.IsThetaStructure.card_nsmul_eq_zero_of_isTranslationLift",
+      "New.Variety.IsThetaStructure.coordSection_eq_of_mem",
+      "New.Variety.IsThetaStructure.isUnit_card",
+      "New.Variety.IsThetaStructure.mk",
+      "New.Variety.IsThetaStructure.neg_eq_swap",
+      "New.Variety.IsThetaStructure.pull_eq_of_intertwines",
+      "New.Variety.IsThetaStructure.pull_eq_of_picClass_eq",
+      "New.Variety.IsThetaStructure.sum_sq_eq_zero",
+      "New.Variety.IsThetaStructure.theta_law",
+      "New.Variety.IsTranslationLift",
+      "New.Variety.IsTranslationLift.mul",
+      "New.Variety.IsTranslationLift.pow",
+      "New.Variety.coordSection",
+      "New.Variety.coordSection.congr_simp",
+      "New.Variety.coordSection_val",
+      "New.Variety.exists_isPullbackVia",
+      "New.Variety.exists_isSectionLift",
+      "New.Variety.exists_isSectionLift_coordSection",
+      "New.Variety.exists_isTranslationLift_iff",
+      "New.Variety.isSectionLift_pullSections",
+      "New.Variety.isSection_val",
+      "New.Variety.pullSections",
+      "New.Variety.pullSections_apply_coe",
+      "New.Variety.pullSections_coordSection"
+    ]
+  }
+}

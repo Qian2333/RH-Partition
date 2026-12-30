@@ -1,0 +1,62 @@
+{
+  "title_en": "Gram-coordinate sections and polar decomposition of matrix volume",
+  "title_zh": "Gram坐标截面与矩阵体积的极分解",
+  "mathematical_techniques": [
+    "Haar measure on unitary groups of Hermitian involutions",
+    "polar decomposition of matrix measures",
+    "change of variables for Lebesgue integration",
+    "differentiable local sections of Gram maps",
+    "Cayley transform and Jacobian determinants"
+  ],
+  "task_id": "RHV2_084",
+  "difficulty_tier": "L3",
+  "part": "Lib.DiscreteSeries",
+  "modules": [
+    "Lib.DiscreteSeries.Haar.GramPolar"
+  ],
+  "dag_layer": 6,
+  "upstream_interfaces": [
+    "RHV2_067"
+  ],
+  "exported_targets": [
+    "New.IsGramSection",
+    "New.IsGramSection.differentiableAt",
+    "New.IsGramSection.gramCoords_eq",
+    "New.IsGramSection.isOpen",
+    "New.IsGramSection.isUnit",
+    "New.IsGramSection.lintegral_eq",
+    "New.IsGramSection.measurable",
+    "New.IsGramSection.mono",
+    "New.exists_isGramSection",
+    "New.gramCoords_U_mul",
+    "New.instIsMulRightInvariantSubtypeGeneralLinearGroupComplexMemSubgroupUVolume",
+    "New.measurePreserving_U_mul"
+  ],
+  "required_targets": [
+    "New.IsHermitianInvolution.norm_det",
+    "New.measurePreserving_U_mul",
+    "New.gramCoords_U_mul",
+    "New.ae_isUnit_add_one",
+    "New.exists_isGramSection",
+    "New.IsGramSection.skewCoords_fderiv_gram",
+    "New.IsGramSection.mono",
+    "New.IsGramSection.abs_det_skewAddHerm_mulLeft_comp",
+    "New.IsGramSection.abs_det_skewAddHerm_symm_comp",
+    "New.IsGramSection.exists_hasFDerivAt_cayleyChart_mul",
+    "New.IsGramSection.exists_mul_eq",
+    "New.IsGramSection.ae_isUnit_add",
+    "New.IsGramSection.injOn_cayleyChart_mul",
+    "New.IsGramSection.preimage_gramCoords_ae_eq_image",
+    "New.IsGramSection.lintegral_eq_cayleyChart_mul",
+    "New.IsGramSection.lintegral_eq",
+    "New.instIsMulRightInvariantSubtypeGeneralLinearGroupComplexMemSubgroupUVolume"
+  ],
+  "obligation_count": 17,
+  "proof_loc": 247,
+  "kernel_upstream": [
+    "RHV2_014",
+    "RHV2_033",
+    "RHV2_046",
+    "RHV2_067"
+  ]
+}

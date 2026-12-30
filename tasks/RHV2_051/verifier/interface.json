@@ -1,0 +1,39 @@
+{
+  "modules": [
+    "Lib.General.Analysis.FourierTransforms"
+  ],
+  "upstream": [
+    "Lib.Adelic.QuotientMeasure.Basic",
+    "Lib.Base",
+    "Lib.General.Measure.IdempotentKernel",
+    "Lib.Speed"
+  ],
+  "required": {
+    "Lib.General.Analysis.FourierTransforms": [
+      "New.IsDualFamily",
+      "New.IsDualFamily.add_left",
+      "New.IsDualFamily.add_right",
+      "New.IsDualFamily.apply_ne_zero",
+      "New.IsDualFamily.conj_apply",
+      "New.IsDualFamily.eq_of_forall_apply_out_eq",
+      "New.IsDualFamily.eq_zero_of_forall_eq_one",
+      "New.IsDualFamily.eq_zero_of_quotMean_mul_eq_zero",
+      "New.IsDualFamily.fourier_inversion",
+      "New.IsDualFamily.isContPeriodic_mul",
+      "New.IsDualFamily.mem_of_forall_eq_one",
+      "New.IsDualFamily.mk",
+      "New.IsDualFamily.mul_quotMean_translate",
+      "New.IsDualFamily.norm_eq_one",
+      "New.IsDualFamily.periodic",
+      "New.IsDualFamily.quotMean_eq_ite",
+      "New.IsDualFamily.tsum_coeff_eq_quotMean",
+      "New.IsDualFamily.zero_apply",
+      "New.RespectsQuasiPeriods",
+      "New.exists_pow_mul_norm_fourier_le",
+      "New.one_add_norm_le_norm_I_add_inner",
+      "New.quotMean.congr_simp",
+      "New.stone_weierstrass_span",
+      "fderiv_mul_exp_div_apply"
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "modules": [
+    "Lib.DiscreteSeries.Haar.GramPolar"
+  ],
+  "upstream": [
+    "Lib.Adelic.Hecke.Basic",
+    "Lib.Base",
+    "Lib.DiscreteSeries.Haar.CayleyChart",
+    "Lib.DiscreteSeries.Haar.GramCoordinates",
+    "Lib.General.Analysis.GaussianIntegral",
+    "Lib.General.Groups.CongruenceSubgroups",
+    "Lib.General.LinearAlgebra.HermitianMatrices",
+    "Lib.General.Measure.HaarNormalisation",
+    "Lib.Speed"
+  ],
+  "required": {
+    "Lib.DiscreteSeries.Haar.GramPolar": [
+      "New.IsGramSection",
+      "New.IsGramSection.abs_det_skewAddHerm_mulLeft_comp",
+      "New.IsGramSection.abs_det_skewAddHerm_symm_comp",
+      "New.IsGramSection.ae_isUnit_add",
+      "New.IsGramSection.differentiableAt",
+      "New.IsGramSection.exists_hasFDerivAt_cayleyChart_mul",
+      "New.IsGramSection.exists_mul_eq",
+      "New.IsGramSection.gramCoords_eq",
+      "New.IsGramSection.injOn_cayleyChart_mul",
+      "New.IsGramSection.isOpen",
+      "New.IsGramSection.isUnit",
+      "New.IsGramSection.lintegral_eq",
+      "New.IsGramSection.lintegral_eq_cayleyChart_mul",
+      "New.IsGramSection.measurable",
+      "New.IsGramSection.mk",
+      "New.IsGramSection.mono",
+      "New.IsGramSection.preimage_gramCoords_ae_eq_image",
+      "New.IsGramSection.skewCoords_fderiv_gram",
+      "New.IsHermitianInvolution.norm_det",
+      "New.ae_isUnit_add_one",
+      "New.exists_isGramSection",
+      "New.gramCoords_U_mul",
+      "New.instIsMulRightInvariantSubtypeGeneralLinearGroupComplexMemSubgroupUVolume",
+      "New.measurePreserving_U_mul"
+    ]
+  }
+}

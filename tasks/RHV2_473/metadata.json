@@ -1,0 +1,74 @@
+{
+  "title_en": "Bessel graph subgroup: membership criterion and first projection in the Bessel subgroup",
+  "title_zh": "Bessel图子群：成员判别与第一分量属于Bessel子群",
+  "mathematical_techniques": [
+    "Subgroup membership criteria in matrix groups",
+    "Unitary embeddings and Bessel unipotent subgroups",
+    "Bessel subgroups attached to discrete series representations",
+    "Conjugation preserving the Bessel unipotent subgroup",
+    "Haar measures and bi-invariance on topological groups",
+    "Pushforward measures along homeomorphisms of topological groups"
+  ],
+  "task_id": "RHV2_473",
+  "difficulty_tier": "L1",
+  "part": "New.Spanning",
+  "modules": [
+    "New.Spanning.Bessel.Average"
+  ],
+  "dag_layer": 23,
+  "upstream_interfaces": [
+    "RHV2_262",
+    "RHV2_450"
+  ],
+  "exported_targets": [
+    "New.DiscreteSeries.besselAverage",
+    "New.DiscreteSeries.besselGraph_fst_mem_besselS",
+    "New.DiscreteSeries.besselIntegrand",
+    "New.Shape.besselGraph",
+    "New.Shape.besselGraphChart",
+    "New.Shape.besselGraphChart_apply_coe",
+    "New.Shape.besselGraphMeasure",
+    "New.Shape.besselGraphMeasure_finiteOnCompacts",
+    "New.Shape.besselGraphMeasure_isMulLeftInvariant",
+    "New.Shape.besselGraphMeasure_isMulRightInvariant",
+    "New.Shape.mem_besselGraph_iff_mul_inv_mem",
+    "New.instIsClosedProdSubtypeGeneralLinearGroupBesselIndexComplexMemSubgroupG₁κUOfNatMatrixCoeBesselGraph",
+    "New.instIsHaarMeasureSubtypeProdGeneralLinearGroupBesselIndexComplexMemSubgroupG₁κUOfNatMatrixBesselGraphBesselGraphMeasure",
+    "New.instIsOpenPosMeasureSubtypeProdGeneralLinearGroupBesselIndexComplexMemSubgroupG₁κUOfNatMatrixBesselGraphBesselGraphMeasure",
+    "New.instSecondCountableTopologySubtypeProdGeneralLinearGroupBesselIndexComplexMemSubgroupG₁κUOfNatMatrixBesselGraph"
+  ],
+  "required_targets": [
+    "New.Shape.embedH_mem_besselS",
+    "New.Shape.embedH_conj_mem_besselU_iff",
+    "New.Shape.mem_besselGraph",
+    "New.Shape.mem_besselGraph_iff_mul_inv_mem",
+    "New.DiscreteSeries.besselGraph_fst_mem_besselS",
+    "New.instIsClosedProdSubtypeGeneralLinearGroupBesselIndexComplexMemSubgroupG₁κUOfNatMatrixCoeBesselGraph",
+    "New.instSecondCountableTopologySubtypeProdGeneralLinearGroupBesselIndexComplexMemSubgroupG₁κUOfNatMatrixBesselGraph",
+    "New.instIsOpenPosMeasureSubtypeProdGeneralLinearGroupBesselIndexComplexMemSubgroupG₁κUOfNatMatrixBesselGraphBesselGraphMeasure",
+    "New.Shape.besselGraphMeasure_finiteOnCompacts",
+    "New.Shape.besselGraphMeasure_isMulRightInvariant",
+    "New.Shape.besselGraphMeasure_isMulLeftInvariant",
+    "New.instIsHaarMeasureSubtypeProdGeneralLinearGroupBesselIndexComplexMemSubgroupG₁κUOfNatMatrixBesselGraphBesselGraphMeasure"
+  ],
+  "obligation_count": 12,
+  "proof_loc": 11,
+  "kernel_upstream": [
+    "RHV2_014",
+    "RHV2_022",
+    "RHV2_031",
+    "RHV2_033",
+    "RHV2_046",
+    "RHV2_055",
+    "RHV2_066",
+    "RHV2_073",
+    "RHV2_084",
+    "RHV2_197",
+    "RHV2_201",
+    "RHV2_212",
+    "RHV2_239",
+    "RHV2_262",
+    "RHV2_365",
+    "RHV2_450"
+  ]
+}

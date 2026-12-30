@@ -1,0 +1,72 @@
+{
+  "title_en": "Formal-degree ball bounds and cut pairs for Bessel averages",
+  "title_zh": "Bessel平均的形式次数球体积界与截断对",
+  "mathematical_techniques": [
+    "discrete series representations and formal degree",
+    "Bessel models on reductive groups",
+    "L2 and lintegral estimates with ENNReal",
+    "cutoff and truncation arguments",
+    "convolution invariance and decay majorants"
+  ],
+  "task_id": "RHV2_550",
+  "difficulty_tier": "L3",
+  "part": "New.Spanning",
+  "modules": [
+    "New.Spanning.Bessel.CutTailBound"
+  ],
+  "dag_layer": 27,
+  "upstream_interfaces": [
+    "RHV2_527"
+  ],
+  "exported_targets": [
+    "New.besselCut",
+    "New.exists_isCutPair_besselAverage",
+    "New.formalDegree_mul_volume_ball_le"
+  ],
+  "required_targets": [
+    "New.norm_frameEquiv",
+    "New.lintegral_formalDegree_mul_decay_le",
+    "New.formalDegree_mul_lintegral_decay_le",
+    "New.formalDegree_mul_volume_ball_le",
+    "New.besselLength_div_le_half_norm",
+    "New.scaledBesselLength_pow_mul_enorm_besselAverage_le",
+    "New.IsBesselFunction.smul_of_invariant",
+    "New.exists_enorm_sq_mul_eq",
+    "New.besselCutoff_mem_Icc",
+    "New.besselCutoff_eq_one",
+    "New.besselCutoff_eq_zero",
+    "New.besselCut_apply",
+    "New.enorm_besselCut_le",
+    "New.enorm_besselCut_sub_le",
+    "New.inCut_of_besselCut_ne_zero",
+    "New.lt_besselLength_of_besselCut_ne",
+    "New.IsBesselFunction.besselCut",
+    "New.IsDecayMajorant.lintegral_sq_besselCut_sub_le",
+    "New.lintegral_besselGraph_mul_eq",
+    "New.exists_isDecayMajorant_besselAverage",
+    "New.exists_isCutPair_besselAverage"
+  ],
+  "obligation_count": 21,
+  "proof_loc": 236,
+  "kernel_upstream": [
+    "RHV2_014",
+    "RHV2_018",
+    "RHV2_022",
+    "RHV2_031",
+    "RHV2_033",
+    "RHV2_038",
+    "RHV2_046",
+    "RHV2_066",
+    "RHV2_073",
+    "RHV2_084",
+    "RHV2_197",
+    "RHV2_201",
+    "RHV2_239",
+    "RHV2_261",
+    "RHV2_272",
+    "RHV2_392",
+    "RHV2_450",
+    "RHV2_473",
+    "RHV2_527"
+  ]
+}

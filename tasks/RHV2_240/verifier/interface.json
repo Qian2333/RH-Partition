@@ -1,0 +1,58 @@
+{
+  "modules": [
+    "Lib.DiscreteSeries.Bruhat.BigCell"
+  ],
+  "upstream": [
+    "Lib.Adelic.Adeles.AdditiveCharacter",
+    "Lib.Adelic.Adeles.Basic",
+    "Lib.Adelic.Adeles.IdeleModulus",
+    "Lib.Adelic.Adeles.StrongApproximation",
+    "Lib.Adelic.Hecke.Basic",
+    "Lib.Adelic.QuotientMeasure.Basic",
+    "Lib.Adelic.Unitary.Defs",
+    "Lib.Adelic.Witt.WittTheorem",
+    "Lib.Base",
+    "Lib.ClassField.GaloisCohomology.ContinuousCocycles",
+    "Lib.ClassField.Places.GaloisDefs",
+    "Lib.ClassField.Places.Ideles",
+    "Lib.DiscreteSeries.Bruhat.FloorGroups",
+    "Lib.DiscreteSeries.Bruhat.FloorMeasures",
+    "Lib.GaloisRep.BaseChange.Defs",
+    "Lib.GaloisRep.Hilbert90.TameActions",
+    "Lib.GaloisRep.Hilbert90.UnitaryGroups",
+    "Lib.General.Analysis.FourierTransforms",
+    "Lib.General.Groups.BesselGroups",
+    "Lib.General.Groups.CongruenceSubgroups",
+    "Lib.General.Groups.ProfiniteCharacters",
+    "Lib.General.LinearAlgebra.IntegralLattices",
+    "Lib.General.LinearAlgebra.MatrixPolynomials",
+    "Lib.General.Measure.HaarModulus",
+    "Lib.General.Measure.IdempotentKernel",
+    "Lib.General.Measure.IntegralOperators",
+    "Lib.General.Measure.QuadricDisintegration",
+    "Lib.General.NumberTheory.EmbeddingsAndDifferent",
+    "Lib.General.Topology",
+    "Lib.Speed",
+    "Lib.Weil.DualPair.Kronecker"
+  ],
+  "required": {
+    "Lib.DiscreteSeries.Bruhat.BigCell": [
+      "New.Filling.big_cell_column_eq",
+      "New.Filling.big_cell_factors_mem_intGL",
+      "New.Filling.big_cell_factors_unique",
+      "New.Filling.big_cell_unique",
+      "New.Filling.coe_weylElem_mul",
+      "New.Filling.exists_big_cell_decomp",
+      "New.Filling.exists_eq_mul_floorWeyl_mul_of_mem_intGL",
+      "New.Filling.exists_integral_big_cell_decomp",
+      "New.Filling.exists_pivot_mul_eq_one",
+      "New.Filling.frameGram_weylElem_mul",
+      "New.Filling.heisenbergElem_mem_intGL",
+      "New.Filling.leadingMinor_weylElem_mul",
+      "New.Filling.leadingMinor_weylElem_mul_of_last_entry",
+      "New.Filling.mem_intGL_of_isIntMatrix",
+      "New.Filling.weylElem_congr",
+      "New.Filling.weylOn_mem_intGL"
+    ]
+  }
+}

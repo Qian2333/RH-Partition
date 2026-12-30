@@ -1,0 +1,48 @@
+{
+  "modules": [
+    "New.Derivatives.Divisibility.NullFrames"
+  ],
+  "upstream": [
+    "Lib.Base",
+    "Lib.Cohomology.Etale.Basic",
+    "Lib.General.Algebra.AbsIntegrallyClosed",
+    "Lib.General.Algebra.AdicCompletion",
+    "Lib.General.Algebra.SeriesCongruences",
+    "Lib.Speed"
+  ],
+  "required": {
+    "New.Derivatives.Divisibility.NullFrames": [
+      "New.CongruenceChoice",
+      "New.CongruenceChoice.Covers",
+      "New.CongruenceChoice.cost",
+      "New.CongruenceChoice.imposes",
+      "New.CongruenceChoice.mk",
+      "New.CongruenceChoice.partnerCount",
+      "New.CongruenceChoice.partnerEntries",
+      "New.CongruenceChoice.partnerPairing",
+      "New.CongruenceChoice.sourceCount",
+      "New.CongruenceChoice.sourceEntries",
+      "New.CongruenceChoice.sourcePairing",
+      "New.CongruenceChoice.sum_imposes_partner",
+      "New.CongruenceChoice.sum_imposes_source",
+      "New.IsExemptPair",
+      "New.PairingSide",
+      "New.PairingSide.instFintype",
+      "New.PairingSide.partner",
+      "New.PairingSide.place",
+      "New.PairingSide.rootExponent",
+      "New.PairingSide.source",
+      "New.PairingSide.sum_univ",
+      "New.congruenceModulus",
+      "New.deductionTerm",
+      "New.dotProduct_sum_mul",
+      "New.dvd_sum_pow_mul_of_root_dvd",
+      "New.exists_congruenceChoice_cost_eq_and_covers",
+      "New.exists_det_dvd_and_dvd_mulVec",
+      "New.exists_det_dvd_prod_and_dvd_mulVec",
+      "New.exists_newDirection_dvd",
+      "New.newDirection",
+      "New.norm_rpow_sum_cost_eq_prod_congruenceModulus"
+    ]
+  }
+}

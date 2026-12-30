@@ -1,0 +1,58 @@
+{
+  "title_en": "Hook multiples of filling polynomials with prescribed leading rows lie in the toPoly image",
+  "title_zh": "具有给定首部行的列填充多项式之钩数倍落在 toPoly 的像中",
+  "mathematical_techniques": [
+    "Strictly increasing maps on finite ordinals",
+    "Column-strict tableaux of multipartite shapes",
+    "Multivariate polynomial evaluation over commutative rings",
+    "Schur complement and block determinant identities",
+    "Hook-length formula for column shapes",
+    "Weyl/Schur module polynomial realizations"
+  ],
+  "task_id": "RHV2_216",
+  "difficulty_tier": "L2",
+  "part": "Lib.GLn",
+  "modules": [
+    "Lib.GLn.SchurModule.LeadingRows"
+  ],
+  "dag_layer": 12,
+  "upstream_interfaces": [
+    "RHV2_199"
+  ],
+  "exported_targets": [
+    "New.exists_toPoly_eq_hookNumber_smul_leadingWedge",
+    "New.flatColumns",
+    "New.leadingWedge",
+    "New.leadingWedge_castAdd",
+    "New.leadingWedge_natAdd"
+  ],
+  "required_targets": [
+    "New.strictMono_append_natAdd",
+    "New.le_val_of_increasingMap",
+    "New.val_eq_of_forall_exists_val_eq",
+    "New.leadingWedge_castAdd",
+    "New.leadingWedge_natAdd",
+    "New.leadingWedge_injective",
+    "New.mem_range_leadingWedge",
+    "New.eq_of_aeval_eq_of_isUnit_topBlock",
+    "New.det_positionEntry_append",
+    "New.aeval_fillingPoly_leadingWedge",
+    "New.aeval_fillingPoly_blockArray",
+    "New.exists_row_eq_of_aeval_blockArray_ne_zero",
+    "New.mem_range_leadingWedge_of_aeval_blockArray_ne_zero",
+    "New.sum_leadingWedgeMatrix_mulVec_smul",
+    "New.fillingMatrix_mulVec_weylEval_int",
+    "New.leadingWedgeMatrix_mulVec_weylEval",
+    "New.exists_fillingMatrix_mulVec_eq_leadingWedgeMatrix_mulVec",
+    "New.exists_toPoly_eq_hookNumber_smul_leadingWedge"
+  ],
+  "obligation_count": 18,
+  "proof_loc": 213,
+  "kernel_upstream": [
+    "RHV2_007",
+    "RHV2_047",
+    "RHV2_106",
+    "RHV2_132",
+    "RHV2_199"
+  ]
+}

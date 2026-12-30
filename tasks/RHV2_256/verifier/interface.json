@@ -1,0 +1,51 @@
+{
+  "modules": [
+    "New.Spanning.Frames.TwoGauges"
+  ],
+  "upstream": [
+    "Lib.Adelic.Adeles.AdditiveCharacter",
+    "Lib.Adelic.Adeles.Basic",
+    "Lib.Adelic.Adeles.IdeleModulus",
+    "Lib.Adelic.Adeles.StrongApproximation",
+    "Lib.Adelic.Hecke.Basic",
+    "Lib.Adelic.QuotientMeasure.Basic",
+    "Lib.Adelic.Unitary.Defs",
+    "Lib.Adelic.Witt.WittTheorem",
+    "Lib.Base",
+    "Lib.ClassField.GaloisCohomology.ContinuousCocycles",
+    "Lib.ClassField.Places.GaloisDefs",
+    "Lib.ClassField.Places.Ideles",
+    "Lib.DiscreteSeries.Bruhat.FloorGroups",
+    "Lib.GaloisRep.BaseChange.Defs",
+    "Lib.GaloisRep.Hilbert90.TameActions",
+    "Lib.GaloisRep.Hilbert90.UnitaryGroups",
+    "Lib.General.Analysis.FourierTransforms",
+    "Lib.General.Groups.BesselGroups",
+    "Lib.General.Groups.CongruenceSubgroups",
+    "Lib.General.Groups.ProfiniteCharacters",
+    "Lib.General.LinearAlgebra.IntegralLattices",
+    "Lib.General.LinearAlgebra.MatrixPolynomials",
+    "Lib.General.Measure.HaarModulus",
+    "Lib.General.Measure.IdempotentKernel",
+    "Lib.General.NumberTheory.EmbeddingsAndDifferent",
+    "Lib.General.Topology",
+    "Lib.Speed",
+    "Lib.Weil.DualPair.Kronecker",
+    "New.Spanning.Frames.Lengths"
+  ],
+  "required": {
+    "New.Spanning.Frames.TwoGauges": [
+      "New.Floors.Size.GaugesDifferLe.hasMatrixSize_sub_one",
+      "New.Floors.Size.GaugesDifferLe.of_succ",
+      "New.Floors.Size.GaugesDifferLe.on_whole_space_of_hasShortDual",
+      "New.Floors.Size.dual_mem_vecsOfSize",
+      "New.Floors.Size.hasMatrixSize_inv_of_mem_unipotentBelow",
+      "New.Floors.Size.hasMatrixSize_of_isHead",
+      "New.Floors.Size.hasMatrixSize_weylElem_inv",
+      "New.Floors.Size.head_entries_mem_ofSize",
+      "New.Floors.Size.head_prod_mul_dual_mem_ofSize",
+      "New.Floors.Size.head_products_mem_ofSize",
+      "New.Floors.Size.leadingMinor_mem_ofSize"
+    ]
+  }
+}

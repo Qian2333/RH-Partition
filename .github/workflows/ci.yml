@@ -1,0 +1,30 @@
+name: Release checks
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install --upgrade pip
+      - run: python -m pip install --group audit
+      - name: Materialize the complete dataset
+        run: python scripts/materialize_harbor.py --output "$RUNNER_TEMP/harbor_tasks"
+      - name: Audit all files and load every Harbor task
+        run: python scripts/audit_release.py --harbor-dir "$RUNNER_TEMP/harbor_tasks"
+      - name: Parse the public Dockerfile
+        run: |
+          python - <<'PY'
+          from dockerfile_parse import DockerfileParser
+          rows = DockerfileParser(path="docker").structure
+          assert sum(row["instruction"] == "FROM" for row in rows) == 2
+          PY

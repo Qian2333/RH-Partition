@@ -1,0 +1,60 @@
+{
+  "title_en": "Vector kernel for normalized descent via the Gram form and theta pairing",
+  "title_zh": "归一化下降的向量核：Gram 形式与 theta 配对",
+  "mathematical_techniques": [
+    "Weil representation and theta correspondence",
+    "Gram forms on Weyl index sets",
+    "Fock space models of oscillator representations",
+    "Smooth vectors and level character eigenspaces",
+    "Equivariant vector-valued kernels",
+    "Unitary dual pairs and theta kernels"
+  ],
+  "task_id": "RHV2_617",
+  "difficulty_tier": "L1",
+  "part": "New.Determinant",
+  "modules": [
+    "New.Determinant.Norms.VectorKernel"
+  ],
+  "dag_layer": 30,
+  "upstream_interfaces": [
+    "RHV2_601"
+  ],
+  "exported_targets": [
+    "New.DescentPair.gramForm_vectorKernel",
+    "New.DescentPair.normalizedDescent_eq_inner_vectorKernelForm",
+    "New.DescentPair.vectorKernel",
+    "New.DescentPair.vectorKernelForm"
+  ],
+  "required_targets": [
+    "New.DescentPair.conjKernel_apply",
+    "New.DescentPair.normalizedDescent_apply",
+    "New.DescentPair.gramForm_vectorKernel",
+    "New.DescentPair.gramForm_vectorKernel_left",
+    "New.DescentPair.vectorKernel_equivariant",
+    "New.DescentPair.vectorKernel_rational_mul",
+    "New.DescentPair.vectorKernel_mul_level",
+    "New.DescentPair.vectorKernelForm_apply",
+    "New.DescentPair.normalizedDescent_eq_inner_vectorKernelForm"
+  ],
+  "obligation_count": 9,
+  "proof_loc": 47,
+  "kernel_upstream": [
+    "RHV2_002",
+    "RHV2_003",
+    "RHV2_007",
+    "RHV2_014",
+    "RHV2_039",
+    "RHV2_061",
+    "RHV2_132",
+    "RHV2_207",
+    "RHV2_269",
+    "RHV2_393",
+    "RHV2_448",
+    "RHV2_478",
+    "RHV2_500",
+    "RHV2_516",
+    "RHV2_518",
+    "RHV2_535",
+    "RHV2_601"
+  ]
+}

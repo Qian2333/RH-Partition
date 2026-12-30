@@ -1,0 +1,81 @@
+{
+  "title_en": "Tangent coordinates and infinitesimal charts on abelian schemes",
+  "title_zh": "阿贝尔概形的切坐标与无穷小图卡",
+  "mathematical_techniques": [
+    "square-zero extensions of commutative rings",
+    "infinitesimal deformation theory",
+    "abelian schemes over a base scheme",
+    "etale charts and tangent coordinates",
+    "matrix descriptions of scalar actions on tangent spaces",
+    "torsion points of group schemes over local rings"
+  ],
+  "task_id": "RHV2_185",
+  "difficulty_tier": "L3",
+  "part": "Lib.Shimura",
+  "modules": [
+    "Lib.Shimura.AbelianScheme.TangentCoordinates"
+  ],
+  "dag_layer": 10,
+  "upstream_interfaces": [
+    "RHV2_154"
+  ],
+  "exported_targets": [
+    "New.HasSignature",
+    "New.HasSignature.of_points",
+    "New.IsEtaleChart",
+    "New.IsEtaleChart.existsUnique_tangentCoords_eq",
+    "New.IsEtaleChart.map_tangentCoords_eq_zero",
+    "New.IsEtaleChart.tangentCoords_comp",
+    "New.IsInfinitesimal",
+    "New.IsInfinitesimal.nsmul_eq_zero",
+    "New.IsInfinitesimal.precomp",
+    "New.IsInfinitesimal.smul",
+    "New.IsLieChart",
+    "New.IsSqZeroExt",
+    "New.IsSqZeroExt.coe_surjective",
+    "New.IsSqZeroExt.mk",
+    "New.IsSqZeroExt.surjective_specMap",
+    "New.Variety.sqZeroReduction",
+    "New.exists_isAffineOpen_landsIn",
+    "New.exists_isEtaleChart",
+    "New.exists_isLieChart",
+    "New.isSqZeroExt_fstHom",
+    "New.tangentCoords",
+    "New.tangentCoords_zero"
+  ],
+  "required_targets": [
+    "New.exists_isAffineOpen_landsIn",
+    "New.IsSqZeroExt.surjective_and_mul_eq_zero",
+    "New.IsSqZeroExt.isNilpotent_ker",
+    "New.IsSqZeroExt.surjective_specMap",
+    "New.IsSqZeroExt.landsIn_of_comp",
+    "New.exists_isEtaleChart",
+    "New.tangentCoords_zero",
+    "New.HasSignature.of_points",
+    "New.IsInfinitesimal.smul",
+    "New.IsInfinitesimal.map_comp_left",
+    "New.IsInfinitesimal.precomp",
+    "New.IsEtaleChart.existsUnique_tangentCoords_eq",
+    "New.IsEtaleChart.tangentCoords_comp",
+    "New.IsEtaleChart.map_tangentCoords_eq_zero",
+    "New.IsEtaleChart.eq_zero_of_tangentCoords_eq_zero",
+    "New.IsLieChart.isEtaleChart",
+    "New.IsLieChart.zero_landsIn",
+    "New.IsLieChart.tangentCoords_smul",
+    "New.IsLieChart.tangentCoords_add",
+    "New.IsLieChart.of_isEtaleChart",
+    "New.exists_isLieChart",
+    "New.IsInfinitesimal.eq_zero_of_isUnit_and_nsmul_eq_zero_of_cast_eq_zero",
+    "New.IsInfinitesimal.eq_zero_of_nsmul_eq_zero",
+    "New.IsInfinitesimal.nsmul_eq_zero",
+    "New.Variety.eq_zero_of_nsmul_eq_zero_of_comp_eq_zero",
+    "New.isSqZeroExt_fstHom"
+  ],
+  "obligation_count": 26,
+  "proof_loc": 268,
+  "kernel_upstream": [
+    "RHV2_013",
+    "RHV2_036",
+    "RHV2_154"
+  ]
+}
