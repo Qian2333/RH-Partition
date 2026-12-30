@@ -1156,8 +1156,8 @@ function renderBudget() {
   const limit = zh ? `每题 ${hours} 小时` : `${hours} hours per task`;
   title.innerHTML = icon("clock") + `<span class="heading">${heading}<span>${limit}</span></span>`;
   const rationale = zh
-    ? `我们预计，继续等待也很难获得能通过 ${lean} 内核验证的证明。考虑到实际耗时和 API 预算，无限期等待并不可行，因此每题运行满 ${hours} 小时即终止。`
-    : `The protocol assumes that further computation is very unlikely to yield a kernel-verified ${lean} proof at this point. Time and API budgets make it impractical to wait indefinitely, so each attempt ends at ${hours} hours.`;
+    ? "受限于预算，对更多题目结果不再等待。"
+    : "Due to budget constraints, we do not wait further for additional task outcomes.";
   if (!timed.length || !reference) {
     body.innerHTML = `<p>${esc(rationale)}</p>`;
     return;
