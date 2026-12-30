@@ -1,0 +1,81 @@
+/* A small set of selectable landmarks first, the full canvas on demand. */
+#graphView {margin-inline-start:auto}
+#graphModel {max-width:100%}
+#dagLens {container-type:inline-size}
+#dagLens .dag-heading {margin:18px 0 10px;font-size:14px}
+#dagLens .chartnote,#dagModules .chartnote {margin:10px 0 0;line-height:1.65;font-size:13px}
+#dagCanvas .dag-colors {margin-bottom:14px}
+#dagCanvas #graphKey {margin:0}
+#dagLens .traceText {margin-bottom:16px}
+#dagFlow {
+  --dag-pitch:clamp(36px,6cqi,84px);
+  position:relative;display:flex;justify-content:center;align-items:center;
+  padding:24px clamp(16px,3.5cqi,46px);gap:var(--dag-pitch);
+  border:1px solid var(--line);border-radius:11px;
+  background:radial-gradient(circle at 1px 1px,color-mix(in srgb,var(--sub) 13%,transparent) .8px,transparent 1px) 0 0/15px 15px,
+    linear-gradient(var(--paper),var(--soft));
+}
+#dagFlow svg {position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.dag-stage {display:flex;flex-direction:column;gap:14px;min-width:0;flex:1;max-width:244px}
+.dag-item {
+  display:grid;justify-items:start;gap:3px;min-width:0;position:relative;width:100%;
+  padding:11px clamp(11px,1.5cqi,18px);border:1px solid var(--rule);border-radius:10px;
+  background:var(--card);box-shadow:var(--shade);overflow-wrap:anywhere;
+}
+.dag-item:is(:hover,:focus-visible),.dag-item[data-id] {border-color:var(--accent);box-shadow:var(--lift)}
+.dag-item[data-id] {background:color-mix(in srgb,var(--accent) 5%,var(--card))}
+.dag-item .num {font-size:14px;font-weight:600}
+.dag-name {font-size:12px;color:var(--sub)}
+.dag-result {display:flex;align-items:center;flex-wrap:wrap;gap:5px;margin-top:2px;font-size:12px;color:var(--sub)}
+.dag-result::before,.dag-group-items i {content:"";width:8px;height:8px;border-radius:50%;background:var(--dag-color)}
+.dag-result .num {color:var(--accent-strong);font-size:13px;margin-left:2px}
+.dag-many .dag-item {display:flex;align-items:center;flex-wrap:wrap;gap:4px 12px;padding-block:8px}
+.dag-many .dag-name {order:3;width:100%}
+.dag-many .dag-stage {gap:7px}
+.dag-many .dag-result {margin:0}
+.dag-stats {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:18px}
+.dag-stats>div {display:grid;gap:3px;font-size:13px;color:var(--sub)}
+.dag-stats strong {font-weight:500;font-size:20px;color:var(--ink)}
+.dag-gaps {margin-top:10px;font-size:13px;color:var(--sub)}
+.dag-gaps button {padding:4px 7px;background:var(--soft);color:var(--accent-strong);border-radius:5px;font-size:12px}
+.dag-gaps button:hover {text-decoration:underline}
+#dagNeighbors {margin-top:10px;font-size:12px}
+#dagLens:not([hidden]) ~ #nodeInfo {margin-top:18px}
+#dagModules {border-top:1px solid var(--line);padding-top:15px;margin-top:17px}
+#dagModules>summary {gap:8px;font-size:14px;color:var(--accent-strong)}
+#dagModules details[open] summary svg,#dagModules[open]>summary svg:last-child {transform:rotate(180deg)}
+.dag-groups {margin-top:14px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,295px),1fr));gap:6px 18px;align-items:start}
+.dag-group {border-bottom:1px solid var(--line)}
+.dag-group summary {padding:10px 0;gap:8px;font-size:13px}
+.dag-group summary span:first-child {color:var(--ink);overflow-wrap:anywhere}
+.dag-group .num {margin-left:auto;color:var(--accent-strong)}
+.dag-group-items {display:grid;grid-template-columns:repeat(auto-fit,minmax(50px,1fr));gap:5px;padding-bottom:12px}
+.dag-group-items button {display:flex;align-items:center;justify-content:center;gap:5px;min-height:33px;border-radius:5px;font:12px var(--mono);background:var(--soft)}
+.dag-group-items button:hover {background:var(--wash);color:var(--accent-strong)}
+@container (max-width:690px) {
+  #dagFlow {flex-direction:column;padding:14px 10px;gap:28px}
+  #dagFlow .dag-stage {flex-direction:row;justify-content:center;gap:7px;width:100%;max-width:none}
+  #dagFlow .dag-item {padding:8px 9px;flex:1;max-width:210px;gap:1px}
+  #dagFlow .dag-item .num {font-size:12px}
+  #dagFlow .dag-name {font-size:11px;line-height:1.4}
+  #dagFlow .dag-result {font-size:11px}
+  #dagFlow.dag-many .dag-stage {display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+  #dagFlow.dag-many .dag-item {display:grid;max-width:none;grid-template-columns:minmax(0,1fr)}
+  #dagFlow.dag-many .dag-item:only-child {grid-column:1/-1;max-width:205px;justify-self:center}
+  #dagFlow.dag-many svg {display:none}
+  #dagFlow.dag-many .dag-stage {position:relative}
+  #dagFlow.dag-many .dag-stage+.dag-stage::before {content:"↓";position:absolute;top:-27px;left:50%;transform:translateX(-50%);font-size:18px;color:var(--accent)}
+  .dag-stats {grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:840px) {
+  #graphView {margin:0}
+  .graph .graphTools .tools {flex:auto}
+  .graphTools #targetNode {flex:1}
+  #graphModel {flex:auto}
+}
+@media(max-width:640px) {
+  #graphView,#graphMode {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));width:100%}
+  #graphView button,#graphMode button {padding-inline:0;min-height:33px;font-size:11px;line-height:1.2;white-space:normal}
+  .dag-group summary,.dag-group-items button {min-height:42px}
+  #dagLens .dag-heading {gap:2px}
+}
